@@ -8,7 +8,7 @@ O que faz:
   1. Clona o repositório do site em uma pasta temporária.
   2. Substitui o conteúdo do repositório por:
        - app.py e requirements.txt de  output/streamlit/
-       - tabelas (.csv) e LEIA-ME (.txt) de  claude_PMI_SCWEAT/
+       - tabelas (.csv) e LEIA-ME (.txt) da execução E1–E4 (variável DADOS)
          (sem embeddings, sem pastas iniciadas por "_" e sem .json)
   3. Faz commit e push na branch main. O Streamlit Cloud atualiza o app
      sozinho em 1-2 minutos. Não crie outro app no Streamlit.

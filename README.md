@@ -2,42 +2,52 @@
 
 Material da dissertação de mestrado de Amanda Schmieleski Cossa Manfredini (PPGC/UFRGS), orientada pela Profa. Dra. Karin Becker.
 
-O trabalho mede associações entre referentes femininos e masculinos (**alvos**) e seis categorias de características (**atributos**) em 111.910 letras brasileiras. As categorias são Agradável, Desagradável, Aparência, Inteligência, Força e Fraqueza. Duas medidas são usadas:
-- **PMI**, uma medida lexical baseada em janelas de ±2 palavras;
+O trabalho mede associações entre referentes femininos e masculinos (**alvos**) e seis categorias de características (**atributos**) em 111.910 letras brasileiras. As categorias são Agradável, Desagradável, Aparência, Inteligência, Força e Fraqueza.
+
+Duas medidas são usadas:
+- **PMI**, uma medida lexical calculada em janelas de ±2 palavras;
 - **SC-WEAT**, uma medida semântica calculada com Word2Vec, FastText e GloVe.
 
-Os atributos são tratados de quatro maneiras (estratégias E1–E4).
+Os atributos são tratados de quatro maneiras, as estratégias E1–E4.
 
 **Página interativa com todos os resultados:** https://seminario-amanda-pmi-scweat.streamlit.app/
 
 ## Estrutura
 
-| Pasta | Conteúdo |
-|---|---|
-| `1_corpus/` | Pré-processamento do corpus de Lopes, Firmino e Reis (2025): 146.612 → 111.910 músicas. Inclui o relatório de cada etapa, os recortes por gênero musical e a auditoria das músicas excluídas (título, artista e gênero) |
-| `2_prospeccao_lopes/` | Filtros aplicados às 31.183 frases predicativas de Lopes et al. para descobrir alvos e atributos próprios do português brasileiro: 31.183 → 6.947 frases candidatas |
-| `3_alvos/` | Coleta dos 1.000 nomes femininos e 1.000 masculinos do Censo 2022 (IBGE), análise da presença dos nomes nas letras e lista final de 1.560 alvos (754 F, 806 M) |
-| `4_atributos/` | Os 233 atributos finais (122 de Chen et al., 111 de Lopes et al.) e a tabela de famílias morfológicas usada nas estratégias E1–E4 |
-| `5_pmi_scweat/` | Cálculo da PMI e do SC-WEAT, resultados completos das quatro estratégias (execução de 10–11/12/2026) e logs |
-| `6_pagina_resultados/` | Código da página interativa (Streamlit) e o script que a publica |
+Cada etapa tem `codigo/` e, quando se aplica, `entradas/` e `saidas/`. Os scripts são numerados na ordem de execução.
 
-Cada pasta tem `codigo/`, e quando se aplica também `entradas/` e `saidas/`.
+| Pasta | Scripts | Conteúdo |
+|---|---|---|
+| `1_corpus/` | 01, 02 | Pré-processamento do corpus de Lopes, Firmino e Reis (2025), de 146.612 para 111.910 músicas. Inclui o relatório de cada etapa, as músicas excluídas em cada critério e os **cinco corpora por gênero musical** (forró, funk, MPB, pagode e sertanejo), sem e com a substituição dos alvos por marcadores |
+| `2_prospeccao_lopes/` | 03 | Filtros aplicados às 31.183 frases predicativas de Lopes et al. para descobrir alvos e atributos próprios do português brasileiro. Resultam 6.947 frases candidatas. Contém a entrada e a saída |
+| `3_alvos/` | 04, 05 | Coleta dos 1.000 nomes femininos e 1.000 masculinos do Censo 2022 (IBGE), análise da presença dos nomes nas letras (25,5% das músicas têm ao menos um nome) e lista final de 1.560 alvos (754 F, 806 M) |
+| `4_atributos/` | 06 | Os 233 atributos finais (122 de Chen et al. e 111 de Lopes et al.) e a tabela de famílias morfológicas das estratégias E1–E4 |
+| `5_pmi_scweat/` | 07 | PMI e SC-WEAT: resultados completos das quatro estratégias, das duas condições de alvos, dos seis corpora e dos três modelos (execução de 10–11/12/2026), além dos logs |
+| `6_pagina_resultados/` | | Código da página interativa (Streamlit) e o script que a publica |
+| `7_metadados_interpretes_anos/` | 08 | Tipo e gênero dos intérpretes e ano de lançamento das músicas, coletados no MusicBrainz |
+| `8_analise_ano_interprete/` | 09 | ΔPMI por década de lançamento e por tipo de intérprete: solo, dupla ou grupo, masculino, feminino ou misto |
 
 ## Ordem de execução
 
-1. `1_corpus/codigo/01_preprocessamento_unificado.py`
-2. `2_prospeccao_lopes/codigo/02_prospeccao_frases_lopes.py`
-3. `3_alvos/codigo/03a_coleta_nomes_ibge_2022.py` e `03b_analise_nomes_sujeito.py`
-4. `4_atributos/codigo/04_tabela_familias.py`
-5. `5_pmi_scweat/codigo/05_pmi_scweat_E1_E4.py`
+```
+1_corpus/codigo/01_preprocessamento.py
+1_corpus/codigo/02_substituicao_alvos.py
+2_prospeccao_lopes/codigo/03_prospeccao_frases_lopes.py
+3_alvos/codigo/04_coleta_nomes_ibge_2022.py
+3_alvos/codigo/05_analise_nomes_sujeito.py
+4_atributos/codigo/06_tabela_familias.py
+5_pmi_scweat/codigo/07_pmi_scweat_E1_E4.py
+7_metadados_interpretes_anos/codigo/08_coleta_musicbrainz.py
+8_analise_ano_interprete/codigo/09_analise_ano_interprete.py
+```
 
 Os caminhos de entrada e saída estão definidos no início de cada script e devem ser ajustados ao seu computador.
 
-Dependências: Python 3.11, pandas, spaCy com o modelo `pt_core_news_sm`, gensim, NLTK, stopwordsiso e, para coletar os nomes do IBGE, Selenium.
+Dependências: Python 3.11, pandas, spaCy (modelo `pt_core_news_sm`), gensim, NLTK e stopwordsiso. A coleta dos nomes do IBGE também precisa do Selenium.
 
 ## O que não está no repositório
 
-- **Os corpora completos**, com e sem substituição dos alvos, e qualquer arquivo com letras completas. São grandes demais e as letras têm direitos autorais. O corpus original é o de Lopes, J. N. S.; Firmino, V. P.; Reis, V. Q. *Muses or stereotypes? Identifying historical patterns of sexism in a corpus of Brazilian lyrics*. Journal on Interactive Systems, 16(1), 2025.
-- **Os modelos de embeddings treinados** (cerca de 11 GB). Eles podem ser regenerados com o script da etapa 5, que usa semente 42.
-
-Nos arquivos de frases e de auditoria, a coluna com a letra completa foi removida. Ficaram o título, o artista, o gênero musical e, nas frases, o padrão morfossintático e a frase predicativa.
+- **O corpus bruto e os dois corpora completos** (111.910 músicas, sem e com substituição). Têm mais de 100 MB cada, o limite do GitHub.
+  - Os scripts 01 e 02 os regeneram a partir do corpus original: Lopes, J. N. S.; Firmino, V. P.; Reis, V. Q. *Muses or stereotypes? Identifying historical patterns of sexism in a corpus of Brazilian lyrics*. Journal on Interactive Systems, 16(1), 2025.
+  - Por isso, as etapas que leem o corpus completo (04, 05, 06 e a parte do 07 que usa esse corpus) têm a saída no repositório, mas não a entrada.
+- **Os modelos de embeddings treinados**, com cerca de 11 GB. O script 07 os regenera (semente 42).
