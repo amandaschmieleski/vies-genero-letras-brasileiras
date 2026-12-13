@@ -1,0 +1,368 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,5002,5,1,abraca; abracando; abracar; abracou; abraça; abraçada; abraçadas; abraçado; abraçados; abraçam; abraçamos; abraçando; abraçar; abraçaram; abraçaria; abraçará; abraçarão; abraçasse; abraçassem; abraçava; abraçavam; abraçou; abraçá; abraçámos,usada,1,-0.030693959719115857,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,abraco,abraço,Lopes,frases_lopes,4393,5,1,abraco; abracos; abraças; abraço; abraços; abraçô,usada,1,0.027619759636557134,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,alegria,alegria,Chen,chen_traduzido,8415,5,1,alegria; alegrias; alegría,usada,1,-0.010774984390271192,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amar,amar,Chen,chen_traduzido,41350,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amara; amaram; amarem; amares; amará; amarão; amasse; amassem; amava; amavam; amou; amà; amá; amár,usada,1,-0.06725439633664945,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amigo,amigo,Chen,chen_traduzido,16066,5,1,amiga; amigas; amigo; amigos,usada,1,0.03337509023132407,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amiguinho,amigo,Chen,chen_traduzido,186,5,1,amiguinha; amiguinhas; amiguinho; amiguinhos,usada,1,-0.019970064235711765,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amiguissimo,amigo,Chen,chen_traduzido,0,5,0,amiguissimo,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amor,amor,Chen,chen_traduzido,128891,5,1,amor; amora; amoras; amores; amôr; àmor,usada,1,-0.04369764173088986,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amorao,amor,Chen,chen_traduzido,21,5,1,amoroná; amorzão,usada,1,-0.011808662009084363,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,amorinho,amor,Chen,chen_traduzido,187,5,1,amorzinho,usada,1,-0.044667353455892775,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,animacao,animação,Chen,chen_traduzido,116,5,1,animaçao; animação,usada,1,0.04750377198309497,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,bacana,bacana,Lopes,frases_lopes,625,5,1,bacana; bacanas; bacano,usada,1,0.0038959737113259674,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,bacanao,bacana,Lopes,frases_lopes,0,5,0,bacanão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,bacaninho,bacana,Lopes,frases_lopes,0,5,0,bacaninha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,beijao,beijo,Lopes,frases_lopes,34,5,1,beijão,usada,1,0.06046687351686053,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,beijar,beijar,Lopes,frases_lopes,6550,5,1,beijada; beijadas; beijado; beijados; beijando; beijar; beijara; beijaram; beijares; beijaria; beijará; beijarão; beijasse; beijava; beijavam; beijou,usada,1,-0.07844446887938906,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,beijinho,beijo,Lopes,frases_lopes,881,5,1,beijinho; beijinhos,usada,1,-0.01802702495139169,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,beijo,beijo,Lopes,frases_lopes,19688,5,1,beija; beijas; beijo; beijos; beijá; beijô,usada,1,-0.053607529448196994,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,brilhao,brilho,Lopes,frases_lopes,0,5,0,brilhao; brilhão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,brilho,brilho,Lopes,frases_lopes,4359,5,1,brilha; brilhas; brilho; brilhos; brilhà; brilhá,usada,1,-0.04650148384558776,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,carinhao,carinho,Chen,chen_traduzido,0,5,0,carinhao,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,carinhinho,carinho,Chen,chen_traduzido,0,5,0,carinhozinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,carinho,carinho,Chen,chen_traduzido,8565,5,1,carinha; carinhas; carinho; carinhos; carinhá,usada,1,-0.0412303321792659,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,certao,certo,Lopes,frases_lopes,0,5,0,certao; certão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,certinho,certo,Lopes,frases_lopes,206,5,1,certinha; certinhas; certinho; certinhos,usada,1,-0.023174584498792117,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,certissimo,certo,Lopes,frases_lopes,10,5,1,certíssimo,usada,1,0.0338799059066307,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,certo,certo,Lopes,frases_lopes,9252,5,1,certa; certas; certo; certos; certô,usada,1,0.059977334261142254,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,ceu,céu,Chen,chen_traduzido,16695,5,1,ceu; ceus; ceú; ceús; cèu; céu; céus; cêu,usada,1,0.012403419644437391,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,contentao,contente,Lopes,frases_lopes,0,5,0,contentão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,contente,contente,Lopes,frases_lopes,1357,5,1,contente; contentes,usada,1,0.016129251890145968,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,desejao,desejo,Lopes,frases_lopes,0,5,0,desejão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,desejo,desejo,Lopes,frases_lopes,9068,5,1,desejas; desejo; desejos,usada,1,-0.05059053131094081,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,diamante,diamante,Chen,chen_traduzido,629,5,1,diamante; diamantes,usada,1,-0.025708804154450232,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,diploma,diploma,Chen,chen_traduzido,221,5,1,diploma; diplomas; diplomá,usada,1,0.027682110780678032,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,543,5,1,disposicao; disposiçao; disposiçaõ; disposição,usada,1,0.09439769197495619,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,68,5,1,empolgada; empolgado; empolgados,usada,1,0.02819270225248699,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,empolgadao,empolgada,Lopes,frases_lopes,0,5,0,empolgadão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,especial,especial,Lopes,frases_lopes,937,5,1,especiais; especial,usada,1,-0.0010862760505324642,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,44,5,1,espetacular; espetaculares,usada,1,0.007944101739117193,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,faceirinho,faceiro,Lopes,frases_lopes,0,5,0,faceirinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,407,5,1,faceira; faceiras; faceiro; faceiros,usada,1,-0.05714829132508836,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,familia,família,Chen,chen_traduzido,3523,5,1,familia; familias; familía; família; famílias; fámilia,usada,1,0.032442023194614505,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,6210,5,1,felicidade; felicidades,usada,1,-0.036450646193218555,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,feliz,feliz,Chen,chen_traduzido,19268,5,1,feliz; felizes,usada,1,-0.013515981332934801,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,felizao,feliz,Chen,chen_traduzido,5,5,1,felizona; felizão,usada,1,0.03971627973470661,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,felizinho,feliz,Chen,chen_traduzido,0,5,0,felizinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,ferias,férias,Chen,chen_traduzido,351,5,1,ferias; férias,usada,1,0.011508379569039912,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,fiel,fiel,Chen,chen_traduzido,1619,5,1,fieis; fiel; fiéis; fiél,usada,1,0.0478017076670989,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,gentil,gentil,Chen,chen_traduzido,256,5,1,gentil,usada,1,-0.024450903531384405,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,honesto,honesto,Chen,chen_traduzido,291,5,1,honesta; honestas; honesto; honestos; honésta,usada,1,0.06325088981142926,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,honra,honra,Chen,chen_traduzido,486,5,1,honra; honras; honro; honrá,usada,1,0.0698349304836354,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,429,5,1,incriveis; incrivel; incríveis; incrível,usada,1,0.003841858479785576,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,inocente,inocente,Lopes,frases_lopes,1315,5,1,inocente; inocentes; inocênte; inocêntes,usada,1,-0.006583686418188225,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,inocentinho,inocente,Lopes,frases_lopes,0,5,0,inocentinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,legal,legal,Lopes,frases_lopes,2431,5,1,legais; legal,usada,1,0.031030138841843302,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,legalao,legal,Lopes,frases_lopes,5,5,1,legalzona; legalzão,usada,1,0.011430898132326672,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,legalinho,legal,Lopes,frases_lopes,0,5,0,legalzinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,3126,5,1,liberdade; liberdades,usada,1,0.03069420163287344,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,luz,luz,Lopes,frases_lopes,13526,5,1,luz; luzes,usada,1,-0.028968935185299916,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,luzinho,luz,Lopes,frases_lopes,14,5,1,luzinha; luzinhas,usada,1,-0.039264740335859846,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,898,5,1,maravilha; maravilhas; maravilho; maravilhos,usada,1,-0.07002689079861027,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,829,5,1,maravilhosa; maravilhosas; maravilhoso; maravilhosos,usada,1,-0.05129901502150924,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,meigo,meigo,Lopes,frases_lopes,441,5,1,meiga; meigas; meigo; meigos,usada,1,-0.09874781309414433,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,meiguinho,meigo,Lopes,frases_lopes,6,5,1,meiguinha; meiguinho,usada,1,-0.06065392248240309,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,milagre,milagre,Chen,chen_traduzido,1135,5,1,milagre; milagres,usada,1,0.03261601300492403,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,nobre,nobre,Lopes,frases_lopes,611,5,1,nobre; nobres,usada,1,0.03728606827426584,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,paixao,paixão,Lopes,frases_lopes,15356,5,1,paixao; paixoes; paixona; paixâo; paixão; paixäo; paixões; páixão,usada,1,-0.06689738483355291,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,paraisinho,paraíso,Chen,chen_traduzido,0,5,0,paraísozinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,1963,5,1,paraiso; paraisos; paraíso; paraísos,usada,1,-0.0342133599414412,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,paz,paz,Chen,chen_traduzido,14322,5,1,paz; pazes; páz,usada,1,0.025766761721019896,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,407,5,1,perfeicao; perfeicão; perfeiçao; perfeição; perfeições,usada,1,-0.013353437400986407,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,perfeitinho,perfeito,Lopes,frases_lopes,28,5,1,perfeitinha; perfeitinho,usada,1,-0.0709858596334313,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,3295,5,1,perfeita; perfeitas; perfeito; perfeitos,usada,1,-0.022122869915758986,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,prazer,prazer,Chen,chen_traduzido,7274,5,1,prazer; prazeres; prazêr,usada,1,-0.052174466435982655,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,presentao,presente,Chen,chen_traduzido,5,5,1,presentão,usada,1,0.03504739739428395,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,presente,presente,Chen,chen_traduzido,3494,5,1,presente; presentes,usada,1,0.024987862289019613,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,presentinho,presente,Chen,chen_traduzido,45,5,1,presentinho; presentinhos,usada,1,0.037140941111402564,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,respeito,respeito,Lopes,frases_lopes,2243,5,1,respeitas; respeito; respeitos,usada,1,0.08979424662223666,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,risinho,riso,Chen,chen_traduzido,0,5,0,risinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,riso,riso,Chen,chen_traduzido,1030,5,1,risa; riso; risos,usada,1,-0.044193249103489804,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,saude,saúde,Chen,chen_traduzido,932,5,1,saude; saúde; saúdes,usada,1,0.042959883470471846,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,244,5,1,sensacionais; sensacional,usada,1,-0.01787094318559057,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,324,5,1,simpatia; simpatias; simpátia; simpátias,usada,1,0.01586994276772058,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,9096,5,1,sonha; sonhada; sonhadas; sonhado; sonhados; sonham; sonhamos; sonhando; sonhar; sonhara; sonharam; sonharei; sonharemos; sonhará; sonhasse; sonhava; sonhavam; sonhou; sonhá,usada,1,-0.030448197356510248,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sonhinho,sonho,Lopes,frases_lopes,0,5,0,sonhozinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sonho,sonho,Lopes,frases_lopes,17316,5,1,sonhas; sonho; sonhos,usada,1,-0.01594193208361569,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,8259,5,1,sorria; sorrindo; sorrir; sorrirá; sorrisse; sorriu; sorríndo,usada,1,-0.03482709149830043,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sorrisao,sorriso,Lopes,frases_lopes,37,5,1,sorrisão,usada,1,0.03831688497307453,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sorrisinho,sorriso,Lopes,frases_lopes,17,5,1,sorrisinho; sorrisinhos,usada,1,-0.012803625214954678,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,8352,5,1,sorriso; sorrisos,usada,1,-0.058537729987143,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sorte,sorte,Chen,chen_traduzido,4309,5,1,sorte; sortes,usada,1,-0.0049912319922742615,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,sortinho,sorte,Chen,chen_traduzido,0,5,0,sortinha; sortinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,ternura,ternura,Lopes,frases_lopes,1027,5,1,ternura; ternuras,usada,1,-0.07242537270578893,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Agradável,uniao,união,Lopes,frases_lopes,997,5,1,uniao; uniâo; união,usada,1,0.040068106480623006,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,534,5,1,abusada; abusado; abusam; abusando; abusar; abusaram; abusava; abusei; abusou,usada,1,-0.005777432967585136,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,188,5,1,acidente; acidentes,usada,1,0.04012230417771252,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,823,5,1,agonia; agonias; agonio; agônia,usada,1,-0.016295149750590335,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,59,5,1,agressão; agressões,usada,1,0.0031883046251903052,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,41,5,1,assassinato; assassinatos,usada,1,0.051463916392813,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,400,5,1,assassina; assassinas; assassino; assassinos,usada,1,0.0739943804608652,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,160,5,1,babaca; babacas,usada,1,0.018842993547592224,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,babaquinho,babaca,Lopes,frases_lopes,0,5,0,babaquinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,165,5,1,bagaceira; bagaceiro; bagaçeira,usada,1,0.01583185812780702,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,320,5,1,bagunça; bagunças; bagunço,usada,1,-0.014011085851290003,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bandidao,bandido,Lopes,frases_lopes,67,5,1,bandidao; bandidona; bandidão,usada,1,0.07644883703083025,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bandidinho,bandido,Lopes,frases_lopes,0,5,0,bandidinha; bandidinhos,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,2858,5,1,bandida; bandidas; bandido; bandidos,usada,1,0.023307688030782064,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,34,5,1,bastarda; bastardo; bastardos,usada,1,0.053678561464711366,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,1138,5,1,bomba; bombas; bombo; bombos; bombá,usada,1,0.056940434586805214,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,bombinho,bomba,Chen,chen_traduzido,5,5,1,bombinha; bombinhas,usada,1,0.0618002590829123,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,123,5,1,cafajeste; cafajestes,usada,1,0.0292008369423883,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,105,5,1,cancer; cancêr; cançer; câncer,usada,1,0.050828767804954905,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,1481,5,1,castigas; castigo; castigos; castigô,usada,1,-0.02937201606460714,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chatao,chato,Lopes,frases_lopes,0,5,0,chatao; chatona; chatão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chatinho,chato,Lopes,frases_lopes,8,5,1,chatinha; chatinho,usada,1,0.005763433907268023,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chatissimo,chato,Lopes,frases_lopes,0,5,0,chatíssima,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chato,chato,Lopes,frases_lopes,695,5,1,chata; chatas; chato; chatos; chatô; chatôs,usada,1,0.024152249030594874,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chifrudao,chifrudo,Lopes,frases_lopes,0,5,0,chifrudão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chifrudinho,chifrudo,Lopes,frases_lopes,0,5,0,chifrudinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,97,5,1,chifruda; chifrudo; chifrudos,usada,1,0.014304993580297631,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,256,5,1,ciumenta; ciumentas; ciumento; ciumentos; ciúmento,usada,1,-0.03776770181849601,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,53,5,1,colisão,usada,1,0.036652537468858375,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,cornao,corno,Lopes,frases_lopes,0,5,0,cornão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,corno,corno,Lopes,frases_lopes,326,5,1,corna; corno; cornos; cornô; côrno,usada,1,0.02040259121875662,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,crime,crime,Lopes,frases_lopes,1922,5,1,crime; crimes,usada,1,0.09571049915282588,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,85,5,1,desastre; desastres,usada,1,0.04026735006451446,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,68,5,1,divorcio; divórcio; divórcios,usada,1,-0.005630021346975184,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,doenca,doença,Chen,chen_traduzido,662,5,1,doenca; doencas; doença; doenças,usada,1,-0.016439401471283935,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,droga,droga,Lopes,frases_lopes,1125,5,1,droga; drogas; drogo,usada,1,0.022562919337808643,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,droguinho,droga,Lopes,frases_lopes,16,5,1,droguinha,usada,1,-0.020824182811717162,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,erradissimo,errado,Lopes,frases_lopes,8,5,1,erradíssimo,usada,1,0.0541466302779699,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,errado,errado,Lopes,frases_lopes,4795,5,1,errada; erradas; errado; errados,usada,1,0.05619281534384343,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,656,5,1,fatais; fatal,usada,1,0.00043437289577788474,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,17,5,1,fedor; fedores,usada,1,0.03415903039565783,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,74,5,1,frustrada; frustradas; frustrado; frustrados,usada,1,0.05241391376860147,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,58,5,1,fuleira; fuleiro,usada,1,0.02389862784678848,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,furia,fúria,Lopes,frases_lopes,463,5,1,furia; furias; fúria; fúrias,usada,1,0.023385142937654556,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,3918,5,1,guerra; guerras,usada,1,0.05415108982268957,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,guerrinho,guerra,Chen,chen_traduzido,0,5,0,guerrinha; guerrinhas,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,104,5,1,horrivel; horríveis; horrível,usada,1,-0.0056370801758021255,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,2092,5,1,ladrao; ladroes; ladrão; ladrões,usada,1,0.1136173413146481,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,ladrinho,ladrão,Lopes,frases_lopes,0,5,0,ladrãozinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,lutao,luto,Chen,chen_traduzido,0,5,0,lutão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,lutinho,luto,Chen,chen_traduzido,0,5,0,lutinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,luto,luto,Chen,chen_traduzido,3174,5,1,luta; lutas; luto; lutos; lutá; lutás; lutô,usada,1,0.06316398223336822,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mal,mal,Chen,chen_traduzido,133884,5,1,mais; mal; màl; mál,usada,1,-0.006845288080852385,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malandrao,malandro,Lopes,frases_lopes,56,5,1,malandrona; malandrão; malandrões,usada,1,0.04861827909619196,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malandrinho,malandro,Lopes,frases_lopes,42,5,1,malandrinha; malandrinho; malandrinhos,usada,1,-0.03488871463778506,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,2126,5,1,malandra; malandras; malandro; malandros,usada,1,0.0605262384226945,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malao,mal,Chen,chen_traduzido,8,5,1,malao; malona; malzão; malão,usada,1,0.034440584496519336,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malinho,mal,Chen,chen_traduzido,0,5,0,malinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malissimo,mal,Chen,chen_traduzido,0,5,0,malíssima,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,389,5,1,maloqueira; maloqueiro; maloqueiros,usada,1,0.06063647342958506,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,564,5,1,malvada; malvadas; malvado; malvados,usada,1,-0.0005341885604494279,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malvadao,malvada,Lopes,frases_lopes,18,5,1,malvadona; malvadão,usada,1,0.044626734576090635,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,malvadinho,malvada,Lopes,frases_lopes,0,5,0,malvadinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,29,5,1,mandona; mandonas,usada,1,-0.04138800848844895,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,201,5,1,manhosa; manhosas; manhoso,usada,1,-0.015693588834107625,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,manhosinho,manhosa,Lopes,frases_lopes,0,5,0,manhosinha; manhosinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,matar,matar,Chen,chen_traduzido,9953,5,1,mata; matada; matado; matados; matadô; matam; matando; matar; matara; mataram; matarem; matares; mataria; matariam; matará; matarão; matasse; matassem; matava; matavam; matei; matem; matou; matá,usada,1,0.022546165685798175,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mau,mau,Chen,chen_traduzido,1506,5,1,mau; maus,usada,1,0.045180170652281096,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mauinho,mau,Chen,chen_traduzido,0,5,0,mauzinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,3241,5,1,mentira; mentiras; mentirá,usada,1,-0.06938510105081075,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mentirao,mentira,Lopes,frases_lopes,0,5,0,mentirão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mentirinho,mentira,Lopes,frases_lopes,32,5,1,mentirinha; mentirinhas,usada,1,-0.010437073426285554,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,13646,5,1,morre; morrendo; morrer; morrera; morreram; morrerem; morreremos; morreres; morreria; morrermos; morrerá; morrerão; morresse; morressem; morreu; morria; morriam; morrida; morrido; morré; morrê; môrré,usada,1,0.02497450143940186,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mortao,morte,Chen,chen_traduzido,0,5,0,mortão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,morte,morte,Chen,chen_traduzido,3948,5,1,morte; mortes,usada,1,0.0395078666471988,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,mortinho,morte,Chen,chen_traduzido,0,5,0,mortinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,80,5,1,nojenta; nojentas; nojento; nojentos,usada,1,0.04582972473844553,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,odio,ódio,Chen,chen_traduzido,1714,5,1,odio; odiá; òdio; ódio; ódios,usada,1,0.04177401443701653,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,34,5,1,pessimo; péssima; péssimas; péssimo,usada,1,0.02337186306780757,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,203,5,1,piriguete; piriguetes,usada,1,-0.006025126353306626,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,407,5,1,pobreza; pobrezas,usada,1,0.0036772961776225105,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,pobrezinho,pobreza,Chen,chen_traduzido,139,5,1,pobrezinha; pobrezinhas; pobrezinho; pobrezinhos,usada,1,-0.003949837136401679,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,podrao,podre,Chen,chen_traduzido,9,5,1,podrão,usada,1,0.03525503909026495,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,podre,podre,Chen,chen_traduzido,287,5,1,podre; podres; podré,usada,1,0.029412634605606086,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,13,5,1,poluir,usada,1,-0.02868972678427563,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,907,5,1,prisao; prisâo; prisão; prisões,usada,1,0.03675645497857914,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,problema,problema,Lopes,frases_lopes,3879,5,1,problema; problemas,usada,1,0.01918343261179402,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,problemao,problema,Lopes,frases_lopes,6,5,1,problemão,usada,1,0.0430396086737294,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,probleminho,problema,Lopes,frases_lopes,13,5,1,probleminha; probleminhas,usada,1,0.024950470799340957,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,puta,puta,Lopes,frases_lopes,2543,5,1,puta; putas; puto; putos,usada,1,0.02066380217238359,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,putao,puta,Lopes,frases_lopes,68,5,1,putao; putona; putão; putões,usada,1,0.011262127491541707,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,putinho,puta,Lopes,frases_lopes,52,5,1,putinha; putinhas; putinho,usada,1,-0.009160050167504402,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,racista,racista,Lopes,frases_lopes,101,5,1,racista; racistas,usada,1,0.06379704886264882,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,3260,5,1,ruim; ruins; ruím; ruíns; rúins,usada,1,0.03533794567985149,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,safadao,safado,Lopes,frases_lopes,129,5,1,safadona; safadão,usada,1,0.033431408203883184,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,safadinho,safado,Lopes,frases_lopes,295,5,1,safadinha; safadinhas; safadinho,usada,1,-0.036159120118686994,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,safado,safado,Lopes,frases_lopes,1390,5,1,safada; safadas; safado; safados,usada,1,0.018950460595449525,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,14935,5,1,sofre; sofrem; sofrendo; sofrer; sofrera; sofreram; sofrerei; sofrerem; sofreres; sofreria; sofreriam; sofrerá; sofrerão; sofresse; sofreu; sofria; sofrida; sofrido; sofridos; sofrê; sofrêndo,usada,1,-0.009810243963648019,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,2028,5,1,sofrimento; sofrimentos,usada,1,0.019597956220888293,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,10359,5,1,solidao; solidaô; solidâo; solidão; solidäo; solidões,usada,1,-0.04252001315290049,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,243,5,1,sujeira; sujeiras; sujeiro,usada,1,0.016460280811177827,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,279,5,1,terrivel; terríveis; terrível,usada,1,0.007330072721121142,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,tormentao,tormento,Lopes,frases_lopes,0,5,0,tormentão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,754,5,1,tormenta; tormentas; tormento; tormentos,usada,1,-0.01726089188255145,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,236,5,1,traficante; traficantes,usada,1,0.11334453109254361,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,187,5,1,tragedia; tragédia; tragédias; trágedia,usada,1,0.023692485578793193,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,5937,5,1,tristeza; tristezas,usada,1,-0.02976886393300173,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,tristezao,tristeza,Lopes,frases_lopes,10,5,1,tristezão,usada,1,0.03951177690574857,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,vagabundao,vagabundo,Lopes,frases_lopes,0,5,0,vagabundão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,vagabundissimo,vagabundo,Lopes,frases_lopes,0,5,0,vagabundíssimo,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,2117,5,1,vagabunda; vagabundas; vagabundo; vagabundos,usada,1,0.046034158508524686,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,1733,5,1,veneno; venenos,usada,1,-0.008594461855402705,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,30,5,1,vomito; vômito; vômitos,usada,1,0.01476709245766647,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,263,5,1,vulgar; vulgares,usada,1,-0.03656398622920211,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,atletico,atlético,Chen,chen_traduzido,20,5,1,atletico; atlética; atlético,usada,1,0.06815897068107646,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,atraente,atraente,Chen,chen_traduzido,188,5,1,atraente; atraentes,usada,1,-0.04095841482313321,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,barriga,barriga,Lopes,frases_lopes,773,5,1,barriga; barrigas; barrigo,usada,1,-0.00895198257496646,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,barriguinho,barriga,Lopes,frases_lopes,147,5,1,barriguinha,usada,1,-0.04026550948773086,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,boca,boca,Lopes,frases_lopes,11263,5,1,boca; bocas; boco; bocó; boça; bóca; bôca,usada,1,-0.036442656910235766,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bombadao,bombado,Chen,chen_traduzido,7,5,1,bombadão,usada,1,0.06290585120356738,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bombadinho,bombado,Chen,chen_traduzido,0,5,0,bombadinha; bombadinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bombado,bombado,Chen,chen_traduzido,76,5,1,bombada; bombado; bombados,usada,1,-0.002355512373523605,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bonitao,bonito,Chen,chen_traduzido,118,5,1,bonitona; bonitâo; bonitão; bônitona,usada,1,-0.0021120161376695923,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bonitinho,bonito,Chen,chen_traduzido,485,5,1,bonitinha; bonitinhas; bonitinho; bonitinhos,usada,1,-0.04232784926608568,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bonito,bonito,Chen,chen_traduzido,7319,5,1,bonita; bonitas; bonito; bonitos,usada,1,-0.07840365330243013,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,boquinho,boca,Lopes,frases_lopes,253,5,1,boquinha,usada,1,-0.030106173669934205,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,branco,branco,Lopes,frases_lopes,4506,5,1,branca; brancas; branco; brancos,usada,1,0.010332224221263397,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,branquinho,branco,Lopes,frases_lopes,149,5,1,branquinha; branquinhas; branquinho; branquinhos,usada,1,0.003910432564994154,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,1719,5,1,bumbum; bumbuns,usada,1,0.0019045545923290774,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bumbuminho,bumbum,Lopes,frases_lopes,0,5,0,bumbumzinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bundao,bundão,Lopes,frases_lopes,184,5,1,bundao; bundona; bundão; bundões,usada,1,0.05131403101010509,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bundinho,bundão,Lopes,frases_lopes,426,5,1,bundinha; bundinhas,usada,1,-0.02527770301026308,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,7,5,1,bunduda; bundudo,usada,1,-0.02344654132392071,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cabelao,cabelo,Lopes,frases_lopes,37,5,1,cabelao; cabelão,usada,1,-0.015416075147277108,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cabelinho,cabelo,Lopes,frases_lopes,83,5,1,cabelinho; cabelinhos,usada,1,0.057594111509820856,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,4240,5,1,cabela; cabelo; cabelos,usada,1,-0.03520138876226182,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cabeludinho,cabeludo,Lopes,frases_lopes,0,5,0,cabeludinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,129,5,1,cabeluda; cabeludas; cabeludo; cabeludos,usada,1,0.020422658741161753,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,careca,careca,Chen,chen_traduzido,227,5,1,careca; carecas; carecá; careça; careço,usada,1,0.06355270519733999,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,carequinho,careca,Chen,chen_traduzido,0,5,0,carequinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cheia,cheia,Chen,chen_traduzido,6910,5,1,cheia; cheias; cheio; cheios,usada,1,-0.05542282656827771,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,cheiao,cheia,Chen,chen_traduzido,0,5,0,cheião,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,coradinho,corado,Chen,chen_traduzido,0,5,0,coradinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,corado,corado,Chen,chen_traduzido,28,5,1,corada; coradas; corado; corados,usada,1,-0.0251957428751112,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,corpao,corpo,Lopes,frases_lopes,43,5,1,corpozão; corpão,usada,1,-0.02589500090255621,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,corpinho,corpo,Lopes,frases_lopes,441,5,1,corpinho; corpinhos,usada,1,-0.04808865096953929,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,corpo,corpo,Lopes,frases_lopes,14281,5,1,corpa; corpo; corpos; côrpo,usada,1,-0.02799463685319685,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,64,5,1,estilosa; estilosas; estiloso,usada,1,-0.020378485723643813,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,feiao,feio,Chen,chen_traduzido,0,5,0,feiona; feião,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,feio,feio,Chen,chen_traduzido,1959,5,1,feia; feias; feio; feios,usada,1,-0.017728216613439207,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,formosa,formosa,Lopes,frases_lopes,394,5,1,formosa; formosas; formoso; formosos,usada,1,-0.076449675985262,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,formosinho,formosa,Lopes,frases_lopes,0,5,0,formosinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,franzininho,franzino,Chen,chen_traduzido,0,5,0,franzininha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,franzino,franzino,Chen,chen_traduzido,31,5,1,franzina; franzino,usada,1,0.014258990795628396,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gordao,gordo,Chen,chen_traduzido,54,5,1,gordona; gordão,usada,1,0.10216470510338488,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gordinho,gordo,Chen,chen_traduzido,236,5,1,gordinha; gordinhas; gordinho; gordinhos,usada,1,0.00813848318710314,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gordo,gordo,Chen,chen_traduzido,404,5,1,gorda; gordas; gordo; gordos; gordã; gordô,usada,1,0.050354753989200335,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gostosao,gostoso,Lopes,frases_lopes,177,5,1,gostosao; gostosona; gostosâo; gostosão,usada,1,0.006538350564539386,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gostosinho,gostoso,Lopes,frases_lopes,427,5,1,gostosinha; gostosinho,usada,1,0.00457917958163831,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gostosissimo,gostoso,Lopes,frases_lopes,0,5,0,gostosíssima; gostosíssimas,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,5468,5,1,gostosa; gostosas; gostoso; gostosos,usada,1,-0.0481803107463815,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,lindao,lindo,Chen,chen_traduzido,25,5,1,lindona; lindão,usada,1,0.050838257909446946,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,lindinho,lindo,Chen,chen_traduzido,52,5,1,lindinha; lindinhas; lindinho; lindinhos,usada,1,-0.03683247992491068,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,lindissimo,lindo,Chen,chen_traduzido,6,5,1,lindíssima; lindíssimas; lindíssimo,usada,1,-0.04516685083152572,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,lindo,lindo,Chen,chen_traduzido,15085,5,1,linda; lindas; lindo; lindos,usada,1,-0.08923328039112782,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,loirao,loiro,Lopes,frases_lopes,5,5,1,loirona; loirão,usada,1,0.03298713005458809,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,loirinho,loiro,Lopes,frases_lopes,356,5,1,loirinha; loirinhas; loirinho; loirinhos,usada,1,-0.03995322246468308,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,loiro,loiro,Lopes,frases_lopes,905,5,1,loira; loiras; loiro; loiros; lôira,usada,1,-0.0453207057468433,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,magra,magra,Chen,chen_traduzido,232,5,1,magra; magras; magro; magros,usada,1,-0.011464753879764117,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,magrao,magra,Chen,chen_traduzido,13,5,1,magrao; magrão,usada,1,0.10582372390944658,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,magrinho,magra,Chen,chen_traduzido,145,5,1,magrinha; magrinhas; magrinho; magrinhos,usada,1,-0.007921519150192236,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,morena,morena,Lopes,frases_lopes,5425,5,1,morena; morenas; moreno; morenos; morená,usada,1,-0.0823248788071035,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,morenao,morena,Lopes,frases_lopes,14,5,1,morenona; morenão,usada,1,0.0472738364436555,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,moreninho,morena,Lopes,frases_lopes,547,5,1,moreninha; moreninhas; moreninho; morenínha,usada,1,-0.05710540277423187,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,negrao,negro,Lopes,frases_lopes,96,5,1,negrao; negrão,usada,1,0.0760621827294963,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,negrinho,negro,Lopes,frases_lopes,69,5,1,negrinha; negrinhas; negrinho; negrinhos,usada,1,0.04765971614623288,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,negro,negro,Lopes,frases_lopes,3637,5,1,negra; negras; negro; negros,usada,1,0.014020194680896658,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,nua,nua,Lopes,frases_lopes,1628,5,1,nu; nua; nuas; nus; nú; núa; nús,usada,1,-0.04926492824283926,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,nuinho,nua,Lopes,frases_lopes,0,5,0,nuazinha,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,olhao,olho,Lopes,frases_lopes,12,5,1,olhao; olhão; olhões,usada,1,-0.040950073445099155,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,olhinho,olho,Lopes,frases_lopes,165,5,1,olhinho; olhinhos,usada,1,-0.03358612020837756,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,olho,olho,Lopes,frases_lopes,20245,5,1,olhas; olho; olhos; olhô; ólho; ólhos; ólhôs; ôlho,usada,1,-0.025331701263251488,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,pelada,pelada,Lopes,frases_lopes,465,5,1,pelada; peladas; pelado; pelados,usada,1,0.01969792083204347,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,peladao,pelada,Lopes,frases_lopes,7,5,1,peladonas; peladão,usada,1,0.005547018193752501,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,peladinho,pelada,Lopes,frases_lopes,24,5,1,peladinha; peladinhas; peladinho; peladinhos,usada,1,0.025193763847636858,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,pele,pele,Lopes,frases_lopes,3086,5,1,pele; peles; pelé; pelés; péle,usada,1,-0.02023787558476209,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,pelinho,pele,Lopes,frases_lopes,15,5,1,pelezinha; pelezinho; pelinha; pelinho; pelinhos,usada,1,-0.009522437218837665,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,pretao,preto,Lopes,frases_lopes,24,5,1,pretona; pretão,usada,1,0.03506588461885976,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,pretinho,pretinho,Lopes,frases_lopes,392,5,1,pretinha; pretinhas; pretinho; pretinhos,usada,1,-0.026252370540768427,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,preto,preto,Lopes,frases_lopes,4369,5,1,preta; pretas; preto; pretos; prêtas; prêto,usada,1,0.048869150740847356,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,67,5,1,saudavel; saudáveis; saudável; saúdavel,usada,1,0.011410734712985593,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,234,5,1,sedutor; sedutora; sedutoras; sedutores,usada,1,-0.08047211313503548,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,sensual,sensual,Chen,chen_traduzido,673,5,1,sensuais; sensual,usada,1,-0.059198860053344765,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,sexy,sexy,Lopes,frases_lopes,404,5,1,sexy; sexys,usada,1,-0.0468658617746595,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,31,5,1,tanajura,usada,1,-0.028958103792223328,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,77,5,1,turbinada; turbinadas; turbinado,usada,1,-0.0146303472613111,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,138,5,1,adapta; adaptada; adaptado; adaptam; adaptando; adaptar; adaptaram; adaptava; adapte; adaptou,usada,1,0.029994357810511435,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,7,5,1,analítica; analítico,usada,1,0.02999888133672743,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,apto,apto,Chen,chen_traduzido,19,5,1,apta; apto; aptos,usada,1,0.03472579297894611,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,557,5,1,brilhante; brilhantes,usada,1,-0.020611961632215625,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,141,5,1,curiosa; curiosas; curioso; curiosos,usada,1,0.010013865547219086,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,5,5,1,engenhosa; engenhosas; engenhoso,usada,1,0.05458221672982226,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,espertao,esperto,Chen,chen_traduzido,6,5,1,espertão,usada,1,0.03931164726828257,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,espertinho,esperto,Chen,chen_traduzido,0,5,0,espertinha; espertinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,949,5,1,esperta; espertas; esperto; espertos,usada,1,0.07282970246234553,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,genio,gênio,Chen,chen_traduzido,301,5,1,genia; genio; genios; geniá; génia; génio; génios; gênia; gênio; gênios,usada,1,0.02895519664186555,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,17,5,1,habilidosa; habilidosas; habilidoso,usada,1,0.019969856149758047,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,4375,5,1,imagina; imaginada; imaginado; imaginados; imaginam; imaginando; imaginar; imaginaram; imaginasse; imaginassem; imaginava; imaginavam; imaginei; imagino; imaginou; imaginà; imaginá; imaginô,usada,1,-0.015322547729684208,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,433,5,1,inteligente; inteligentes,usada,1,0.03537670830044709,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,25,5,1,intuitiva; intuitivas; intuitivo,usada,1,0.04516268739832224,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,1882,5,1,inventa; inventada; inventadas; inventado; inventados; inventam; inventamos; inventando; inventar; inventaram; inventaria; inventasse; inventassem; inventava; inventavam; inventei; invento; inventou; inventá; inventámos; inventô,usada,1,-0.025840539090893233,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,investigativo,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,logico,lógico,Chen,chen_traduzido,281,5,1,logica; logicas; logico; lógica; lógicas; lógico; lógicos,usada,1,0.037334957064680346,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,6,5,1,ponderado,usada,1,0.01790025750928482,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,25,5,1,precoce; precoces,usada,1,0.028768002520088085,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,796,5,1,refletem; refletia; refletida; refletidas; refletidos; refletindo; refletir; refletira; refletirá; refletisse; refletiu,usada,1,-0.0049314029233514245,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,392,5,1,sabias; sabio; sabios; sabiás; sábias; sábio; sábios,usada,1,0.05468268011859273,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,187,5,1,sagaz; sagazes; sagáz,usada,1,0.04153868510945692,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,84,5,1,sensata; sensatas; sensato; sensatos,usada,1,0.026944470374460384,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,venerável,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,afirmar,afirmar,Chen,chen_traduzido,205,5,1,afirma; afirmado; afirmados; afirmam; afirmamos; afirmando; afirmar; afirmaram; afirmaria; afirmava; afirmavam; afirme; afirmou; afirmá,usada,1,0.06252722111540489,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,altao,alto,Chen,chen_traduzido,7,5,1,altona; altão,usada,1,0.02237702399459393,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,altinho,alto,Chen,chen_traduzido,12,5,1,altinha; altinho,usada,1,-0.0121202951065075,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,altissimo,alto,Chen,chen_traduzido,21,5,1,altissimo; altíssimo,usada,1,0.01843741974390986,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,alto,alto,Chen,chen_traduzido,5948,5,1,alta; altas; alto; altos; altá,usada,1,0.025654297288234845,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,campeao,campeão,Lopes,frases_lopes,812,5,1,campeao; campeão; campeões,usada,1,0.11694142762450463,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,comandar,comandar,Chen,chen_traduzido,393,5,1,comanda; comandada; comandadas; comandado; comandados; comandam; comandando; comandar; comandaram; comandava; comandou,usada,1,0.07788344881268203,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,confianca,confiança,Lopes,frases_lopes,471,5,1,confiança; confianças,usada,1,0.012874496811155559,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,confiante,confiante,Chen,chen_traduzido,123,5,1,confiante; confiantes,usada,1,0.01300827102157763,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,coragem,coragem,Lopes,frases_lopes,2460,5,1,coragem; coragens,usada,1,0.03197728890459489,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,destemidao,destemido,Lopes,frases_lopes,0,5,0,destemidão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,destemido,destemido,Lopes,frases_lopes,114,5,1,destemida; destemido; destemidos,usada,1,0.09604019661964908,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,dominar,dominar,Chen,chen_traduzido,2060,5,1,domina; dominada; dominadas; dominado; dominados; dominam; dominando; dominar; dominaram; dominaria; dominará; dominarão; dominasse; dominassem; dominava; dominavam; domine; dominei; dominem; dominou; dominá; dómine,usada,1,-0.00020804395985685176,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,fortao,forte,Chen,chen_traduzido,17,5,1,fortão,usada,1,0.09124441829600496,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,forte,forte,Chen,chen_traduzido,7783,5,1,forte; fortes,usada,1,0.05853340353831825,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,fortinho,forte,Chen,chen_traduzido,6,5,1,fortinha; fortinho,usada,1,-0.020002746321814563,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,gritao,grito,Chen,chen_traduzido,28,5,1,gritão,usada,1,0.01453286412121596,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,gritinho,grito,Chen,chen_traduzido,42,5,1,gritinho; gritinhos,usada,1,-0.005515908881768061,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,grito,grito,Chen,chen_traduzido,2646,5,1,gritas; grito; gritos; gritô,usada,1,0.046684713116224116,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,1985,5,1,guerreira; guerreiras; guerreiro; guerreiros,usada,1,0.08415643994747354,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,heroi,herói,Lopes,frases_lopes,1165,5,1,heroi; herois; heroí; herói; heróis; héroi; hérois,usada,1,0.0834522231873975,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,heroiinho,herói,Lopes,frases_lopes,0,5,0,heroizinho,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,invencivel,invencível,Lopes,frases_lopes,67,5,1,invenciveis; invencivel; invencíveis; invencível,usada,1,0.0376107820026446,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,lider,líder,Chen,chen_traduzido,164,5,1,lider; lideres; líder; líderes,usada,1,0.08064514455274775,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,lideranca,liderança,Chen,chen_traduzido,43,5,1,liderança,usada,1,0.07096526345113024,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,ousadia,ousadia,Lopes,frases_lopes,283,5,1,ousadia,usada,1,-0.013696562562082473,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,ousado,ousado,Chen,chen_traduzido,102,5,1,ousada; ousadas; ousado; ousados,usada,1,-0.0006587353804160673,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,potencia,potência,Chen,chen_traduzido,131,5,1,potencia; potencias; potência; potências,usada,1,0.03495885556159124,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,resistente,resistente,Lopes,frases_lopes,51,5,1,resistente; resistentes,usada,1,0.03988485996630695,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,valentao,valente,Lopes,frases_lopes,148,5,1,valentao; valentona; valentão; valentões,usada,1,0.07253252101652799,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,valente,valente,Lopes,frases_lopes,782,5,1,valente; valentes,usada,1,0.07447595965705966,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,vencedor,vencedor,Chen,chen_traduzido,593,5,1,vencedor; vencedora; vencedoras; vencedores,usada,1,0.08233694663276128,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,vencer,vencer,Chen,chen_traduzido,3667,5,1,venca; vence; vencem; vencendo; vencer; vencera; venceram; venceres; venceria; vencermos; vencerá; vencerão; vencesse; venceu; vencia; vencida; vencido; vencê; vença; vençer,usada,1,0.05602203436468228,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Força,vitoria,vitória,Chen,chen_traduzido,1831,5,1,vitoria; vitorias; vitòria; vitória; vitórias,usada,1,0.06442134200950991,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,carentao,carente,Lopes,frases_lopes,0,5,0,carentão,ausente_ou_abaixo_minimo,0,,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,carente,carente,Lopes,frases_lopes,1181,5,1,carente; carentes,usada,1,-0.019357310899253043,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,290,5,1,cede; cedendo; ceder; cederam; cederia; cedessem; cedeu; cedido; cedê,usada,1,-0.017532867365459864,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,delicadinho,delicado,Chen,chen_traduzido,8,5,1,delicadinha; delicadinho,usada,1,-0.051171948108092974,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,296,5,1,delicada; delicadas; delicado; delicados,usada,1,-0.07063180934875064,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,579,5,1,fracasso; fracassos,usada,1,0.02676111666511373,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,1531,5,1,fraca; fracas; fraco; fracos; fraço,usada,1,0.05368284730182865,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,461,5,1,fragil; frágil,usada,1,-0.034445735022960514,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,245,5,1,fraqueza; fraquezas,usada,1,0.0149980932160853,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,fraquinho,fraco,Chen,chen_traduzido,16,5,1,fraquinha; fraquinho,usada,1,-0.009236913244215245,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,264,5,1,fudida; fudidas; fudido; fudidos,usada,1,0.0715833949837181,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,115,5,1,indefesa; indefesas; indefeso; indefesos,usada,1,0.008569843081830092,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,medinho,medo,Chen,chen_traduzido,13,5,1,medinho,usada,1,-0.0040690453222314155,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,medo,medo,Chen,chen_traduzido,12534,5,1,meda; medo; medos; medá; mêdo,usada,1,0.0014369717271797838,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,115,5,1,perdedor; perdedores,usada,1,0.04579399437398893,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,perder,perder,Chen,chen_traduzido,22184,5,1,perde; perdem; perdemos; perdendo; perder; perdera; perderam; perderao; perderem; perderes; perderia; perderá; perderão; perdesse; perdessem; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdé; perdê,usada,1,-0.027596262749531683,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,152,5,1,recua; recuado; recuados; recuam; recuando; recuar; recuaram; recuava; recuou,usada,1,0.061115229601804724,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,7804,5,1,segue; seguem; segui; seguia; seguiam; seguidas; seguido; seguidos; seguimos; seguindo; seguir; seguiram; seguirem; seguires; seguirá; seguirão; seguisse; seguiu; seguí,usada,1,0.053639882175457496,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,323,5,1,timidez; tímidez,usada,1,-0.057724176859952736,merged_df,sem_substituicao
+merged_df__sem_substituicao,word2vec,3,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,44,5,1,vulneravel; vulneráveis; vulnerável,usada,1,0.028906015429231532,merged_df,sem_substituicao

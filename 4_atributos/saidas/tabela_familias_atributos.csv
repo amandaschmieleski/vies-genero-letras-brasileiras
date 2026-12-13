@@ -1,0 +1,1119 @@
+﻿categoria,atributo_original,origem,forma,tipo,frequencia_corpus,lema_spacy_contexto,unidade_E2,unidade_E3,familia_E4,acao,motivo,rotulo_atributo
+Agradável,abraçar,frases_lopes,abracar,base,2144,abracar,abracar,abracar,abracar,manter,atributo da lista,abracar
+Agradável,abraçar,frases_lopes,abraca,flexao_verbal,1745,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracada,flexao_verbal,53,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracadas,flexao_verbal,5,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracado,flexao_verbal,194,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracados,flexao_verbal,123,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracam,flexao_verbal,51,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracamos,flexao_verbal,17,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracando,flexao_verbal,231,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracara,flexao_verbal,4,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracaram,flexao_verbal,25,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracarao,flexao_verbal,1,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracaria,flexao_verbal,5,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracasse,flexao_verbal,1,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracassem,flexao_verbal,5,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracava,flexao_verbal,120,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracavam,flexao_verbal,10,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraçar,frases_lopes,abracou,flexao_verbal,268,abracar,abracar,abracar,abracar,manter,lema do spaCy em contexto = infinitivo,abracar
+Agradável,abraço,frases_lopes,abraco,base,3500,abraco,abraco,abraco,abraco,manter,atributo da lista,abraco
+Agradável,abraço,frases_lopes,abracas,flexao,10,abraca,abraco,abraco,abraco,manter,gênero oposto; lema em contexto 'abraca',abraco
+Agradável,abraço,frases_lopes,abracos,flexao,883,abraco,abraco,abraco,abraco,manter,plural regular,abraco
+Agradável,alegria,chen_traduzido,alegria,base,8143,alegria,alegria,alegria,alegria,manter,atributo da lista,alegria
+Agradável,alegria,chen_traduzido,alegrias,flexao,272,alegria,alegria,alegria,alegria,manter,plural regular,alegria
+Agradável,amar,chen_traduzido,amar,base,24323,amar,amar,amar,amar,manter,atributo da lista,amar
+Agradável,amar,chen_traduzido,ama,flexao_verbal,8347,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amada,flexao_verbal,1930,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amadas,flexao_verbal,35,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amado,flexao_verbal,1231,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amados,flexao_verbal,50,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amam,flexao_verbal,280,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amando,flexao_verbal,2159,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amara,flexao_verbal,29,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amaram,flexao_verbal,54,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amarao,flexao_verbal,8,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amarem,flexao_verbal,7,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amares,flexao_verbal,10,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amasse,flexao_verbal,137,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amassem,flexao_verbal,14,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amava,flexao_verbal,1204,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amavam,flexao_verbal,47,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amar,chen_traduzido,amou,flexao_verbal,1485,amar,amar,amar,amar,manter,lema do spaCy em contexto = infinitivo,amar
+Agradável,amigo,chen_traduzido,amigo,base,7751,amigo,amigo,amigo,amigo,manter,atributo da lista,amigo
+Agradável,amigo,chen_traduzido,amiguinha,diminutivo,61,amiguinha,amigo,amiguinho,amiguinho,manter,regra de diminutivo,amigo
+Agradável,amigo,chen_traduzido,amiguinhas,diminutivo,60,amiguinha,amigo,amiguinho,amiguinho,manter,regra de diminutivo,amigo
+Agradável,amigo,chen_traduzido,amiguinho,diminutivo,27,amiguinho,amigo,amiguinho,amiguinho,manter,regra de diminutivo,amigo
+Agradável,amigo,chen_traduzido,amiguinhos,diminutivo,38,amiguinho,amigo,amiguinho,amiguinho,manter,regra de diminutivo,amigo
+Agradável,amigo,chen_traduzido,amiga,flexao,2170,amiga,amigo,amigo,amigo,manter,gênero oposto; lema do spaCy 'amiga' não existe no corpus,amigo
+Agradável,amigo,chen_traduzido,amigas,flexao,1031,amiga,amigo,amigo,amigo,manter,gênero oposto; lema em contexto 'amiga',amigo
+Agradável,amigo,chen_traduzido,amigos,flexao,5114,amigo,amigo,amigo,amigo,manter,plural regular,amigo
+Agradável,amigo,chen_traduzido,amiguissimo,superlativo,1,amiguissimo,amigo,amiguissimo,amiguissimo,manter,regra de superlativo,amigo
+Agradável,amor,chen_traduzido,amorona,aumentativo,1,amorona,amor,amorao,amorao,manter,regra de aumentativo,amor
+Agradável,amor,chen_traduzido,amorzao,aumentativo,20,amorzao,amor,amorao,amorao,manter,regra de aumentativo,amor
+Agradável,amor,chen_traduzido,amor,base,126893,amor,amor,amor,amor,manter,atributo da lista,amor
+Agradável,amor,chen_traduzido,amorzinho,diminutivo,187,amorzinho,amor,amorinho,amorinho,manter,regra de diminutivo,amor
+Agradável,amor,chen_traduzido,amora,flexao,63,amor,amor,amor,amor,manter,gênero oposto; lema em contexto 'amor',amor
+Agradável,amor,chen_traduzido,amoras,flexao,4,amora,amor,amor,amor,manter,gênero oposto; lema em contexto 'amora',amor
+Agradável,amor,chen_traduzido,amores,flexao,1931,amor,amor,amor,amor,manter,plural regular,amor
+Agradável,animação,chen_traduzido,animacao,base,116,animacao,animacao,animacao,animacao,manter,atributo da lista,animacao
+Agradável,bacana,frases_lopes,bacanao,aumentativo,1,bacanao,bacana,bacanao,bacanao,manter,regra de aumentativo,bacana
+Agradável,bacana,frases_lopes,bacana,base,607,bacano,bacana,bacana,bacana,manter,atributo da lista,bacana
+Agradável,bacana,frases_lopes,bacaninha,diminutivo,1,bacaninha,bacana,bacaninho,bacaninho,manter,regra de diminutivo,bacana
+Agradável,bacana,frases_lopes,bacanas,flexao,15,bacana,bacana,bacana,bacana,manter,plural regular,bacana
+Agradável,bacana,frases_lopes,bacano,flexao,3,bacano,bacana,bacana,bacana,manter,gênero oposto; lema do spaCy 'bacano' não existe no corpus,bacana
+Agradável,beijar,frases_lopes,beijar,base,4767,beijar,beijar,beijar,beijar,manter,atributo da lista,beijar
+Agradável,beijar,frases_lopes,beijada,flexao_verbal,49,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijadas,flexao_verbal,5,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijado,flexao_verbal,41,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijados,flexao_verbal,9,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijando,flexao_verbal,885,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijara,flexao_verbal,12,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijaram,flexao_verbal,15,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijarao,flexao_verbal,1,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijares,flexao_verbal,3,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijaria,flexao_verbal,15,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijasse,flexao_verbal,16,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijava,flexao_verbal,164,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijavam,flexao_verbal,10,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijar,frases_lopes,beijou,flexao_verbal,558,beijar,beijar,beijar,beijar,manter,lema do spaCy em contexto = infinitivo,beijar
+Agradável,beijo,frases_lopes,beijao,aumentativo,34,beijao,beijo,beijao,beijao,manter,regra de aumentativo,beijo
+Agradável,beijo,frases_lopes,beijo,base,12434,beijo,beijo,beijo,beijo,manter,atributo da lista,beijo
+Agradável,beijo,frases_lopes,beijinho,diminutivo,699,beijinho,beijo,beijinho,beijinho,manter,regra de diminutivo,beijo
+Agradável,beijo,frases_lopes,beijinhos,diminutivo,182,beijinho,beijo,beijinho,beijinho,manter,regra de diminutivo,beijo
+Agradável,beijo,frases_lopes,beija,flexao,4076,beija,beijo,beijo,beijo,manter,gênero oposto; lema do spaCy 'beija' não existe no corpus,beijo
+Agradável,beijo,frases_lopes,beijas,flexao,21,beija,beijo,beijo,beijo,manter,gênero oposto; lema em contexto 'beija',beijo
+Agradável,beijo,frases_lopes,beijos,flexao,3157,beijo,beijo,beijo,beijo,manter,plural regular,beijo
+Agradável,brilho,frases_lopes,brilhao,aumentativo,2,brilhao,brilho,brilhao,brilhao,manter,regra de aumentativo,brilho
+Agradável,brilho,frases_lopes,brilho,base,2724,brilho,brilho,brilho,brilho,manter,atributo da lista,brilho
+Agradável,brilho,frases_lopes,brilha,flexao,1578,brilha,brilho,brilho,brilho,manter,gênero oposto; lema do spaCy 'brilha' não existe no corpus,brilho
+Agradável,brilho,frases_lopes,brilhas,flexao,13,brilha,brilho,brilho,brilho,manter,gênero oposto; lema em contexto 'brilha',brilho
+Agradável,brilho,frases_lopes,brilhos,flexao,44,brilho,brilho,brilho,brilho,manter,plural regular,brilho
+Agradável,carinho,chen_traduzido,carinhao,aumentativo,1,carinhao,carinho,carinhao,carinhao,manter,regra de aumentativo,carinho
+Agradável,carinho,chen_traduzido,carinho,base,7102,carinho,carinho,carinho,carinho,manter,atributo da lista,carinho
+Agradável,carinho,chen_traduzido,carinhozinho,diminutivo,1,carinhozinho,carinho,carinhinho,carinhinho,manter,regra de diminutivo,carinho
+Agradável,carinho,chen_traduzido,carinha,flexao,252,carinha,carinho,carinho,carinho,manter,gênero oposto; lema do spaCy 'carinha' não existe no corpus,carinho
+Agradável,carinho,chen_traduzido,carinhas,flexao,8,carinha,carinho,carinho,carinho,manter,gênero oposto; lema em contexto 'carinha',carinho
+Agradável,carinho,chen_traduzido,carinhos,flexao,1203,carinho,carinho,carinho,carinho,manter,plural regular,carinho
+Agradável,certo,frases_lopes,certao,aumentativo,2,certao,certo,certao,certao,manter,regra de aumentativo,certo
+Agradável,certo,frases_lopes,certo,base,6952,certo,certo,certo,certo,manter,atributo da lista,certo
+Agradável,certo,frases_lopes,certinha,diminutivo,59,certinha,certo,certinho,certinho,manter,regra de diminutivo,certo
+Agradável,certo,frases_lopes,certinhas,diminutivo,4,certinha,certo,certinho,certinho,manter,regra de diminutivo,certo
+Agradável,certo,frases_lopes,certinho,diminutivo,142,certinho,certo,certinho,certinho,manter,regra de diminutivo,certo
+Agradável,certo,frases_lopes,certinhos,diminutivo,1,certinho,certo,certinho,certinho,manter,regra de diminutivo,certo
+Agradável,certo,frases_lopes,certa,flexao,1759,certo,certo,certo,certo,manter,gênero oposto; lema em contexto 'certo',certo
+Agradável,certo,frases_lopes,certas,flexao,336,certo,certo,certo,certo,manter,gênero oposto; lema em contexto 'certo',certo
+Agradável,certo,frases_lopes,certos,flexao,205,certos,certo,certo,certo,manter,plural regular,certo
+Agradável,certo,frases_lopes,certissimo,superlativo,10,certissimo,certo,certissimo,certissimo,manter,regra de superlativo,certo
+Agradável,céu,chen_traduzido,ceu,base,16185,ceu,ceu,ceu,ceu,manter,atributo da lista,ceu
+Agradável,céu,chen_traduzido,ceus,flexao,510,ceu,ceu,ceu,ceu,manter,plural regular,ceu
+Agradável,contente,frases_lopes,contentao,aumentativo,1,contentar,contente,contentao,contentao,manter,regra de aumentativo,contente
+Agradável,contente,frases_lopes,contente,base,1287,contente,contente,contente,contente,manter,atributo da lista,contente
+Agradável,contente,frases_lopes,contentes,flexao,70,contente,contente,contente,contente,manter,plural regular,contente
+Agradável,desejo,frases_lopes,desejao,aumentativo,2,desejao,desejo,desejao,desejao,manter,regra de aumentativo,desejo
+Agradável,desejo,frases_lopes,desejo,base,7610,desejo,desejo,desejo,desejo,manter,atributo da lista,desejo
+Agradável,desejo,frases_lopes,deseja,flexao,674,desejar,desejo,desejo,desejo,descartar,forma verbal de 'desejar' (infinitivo atestado no corpus),desejo
+Agradável,desejo,frases_lopes,desejas,flexao,41,deseja,desejo,desejo,desejo,manter,gênero oposto; lema em contexto 'deseja',desejo
+Agradável,desejo,frases_lopes,desejos,flexao,1417,desejo,desejo,desejo,desejo,manter,plural regular,desejo
+Agradável,diamante,chen_traduzido,diamante,base,479,diamante,diamante,diamante,diamante,manter,atributo da lista,diamante
+Agradável,diamante,chen_traduzido,diamantes,flexao,150,diamante,diamante,diamante,diamante,manter,plural regular,diamante
+Agradável,diploma,chen_traduzido,diploma,base,211,diploma,diploma,diploma,diploma,manter,atributo da lista,diploma
+Agradável,diploma,chen_traduzido,diplomas,flexao,10,diploma,diploma,diploma,diploma,manter,plural regular,diploma
+Agradável,disposição,frases_lopes,disposicao,base,543,disposicao,disposicao,disposicao,disposicao,manter,atributo da lista,disposicao
+Agradável,empolgada,frases_lopes,empolgadao,aumentativo,2,empolgadao,empolgada,empolgadao,empolgadao,manter,regra de aumentativo,empolgada
+Agradável,empolgada,frases_lopes,empolgada,base,26,empolgada,empolgada,empolgada,empolgada,manter,atributo da lista,empolgada
+Agradável,empolgada,frases_lopes,empolgado,flexao,41,empolgar,empolgada,empolgada,empolgada,manter,particípio/adjetivo; spaCy sugeriu 'empolgar',empolgada
+Agradável,empolgada,frases_lopes,empolgados,flexao,1,empolgar,empolgada,empolgada,empolgada,manter,plural do gênero oposto; segue 'empolgado',empolgada
+Agradável,especial,frases_lopes,especial,base,885,especial,especial,especial,especial,manter,atributo da lista,especial
+Agradável,especial,frases_lopes,especiais,flexao,52,especial,especial,especial,especial,manter,plural regular,especial
+Agradável,espetacular,frases_lopes,espetacular,base,41,espetacular,espetacular,espetacular,espetacular,manter,atributo da lista,espetacular
+Agradável,espetacular,frases_lopes,espetaculares,flexao,3,espetacular,espetacular,espetacular,espetacular,manter,plural regular,espetacular
+Agradável,faceiro,frases_lopes,faceiro,base,119,faceiro,faceiro,faceiro,faceiro,manter,atributo da lista,faceiro
+Agradável,faceiro,frases_lopes,faceirinha,diminutivo,1,faceirinha,faceiro,faceirinho,faceirinho,manter,regra de diminutivo,faceiro
+Agradável,faceiro,frases_lopes,faceira,flexao,269,faceiro,faceiro,faceiro,faceiro,manter,gênero oposto; lema em contexto 'faceiro',faceiro
+Agradável,faceiro,frases_lopes,faceiras,flexao,18,faceira,faceiro,faceiro,faceiro,manter,gênero oposto; lema em contexto 'faceira',faceiro
+Agradável,faceiro,frases_lopes,faceiros,flexao,1,faceiro,faceiro,faceiro,faceiro,manter,plural regular,faceiro
+Agradável,família,chen_traduzido,familia,base,3302,familia,familia,familia,familia,manter,atributo da lista,familia
+Agradável,família,chen_traduzido,familias,flexao,221,familia,familia,familia,familia,manter,plural regular,familia
+Agradável,felicidade,frases_lopes,felicidade,base,6097,felicidade,felicidade,felicidade,felicidade,manter,atributo da lista,felicidade
+Agradável,felicidade,frases_lopes,felicidades,flexao,113,felicidade,felicidade,felicidade,felicidade,manter,plural regular,felicidade
+Agradável,feliz,chen_traduzido,felizao,aumentativo,4,felizao,feliz,felizao,felizao,manter,regra de aumentativo,feliz
+Agradável,feliz,chen_traduzido,felizona,aumentativo,1,felizonar,feliz,felizao,felizao,manter,regra de aumentativo,feliz
+Agradável,feliz,chen_traduzido,feliz,base,18560,feliz,feliz,feliz,feliz,manter,atributo da lista,feliz
+Agradável,feliz,chen_traduzido,felizinho,diminutivo,1,felizinho,feliz,felizinho,felizinho,manter,regra de diminutivo,feliz
+Agradável,feliz,chen_traduzido,felizes,flexao,708,feliz,feliz,feliz,feliz,manter,plural regular,feliz
+Agradável,férias,chen_traduzido,ferias,base,351,ferias,ferias,ferias,ferias,manter,atributo da lista,ferias
+Agradável,fiel,chen_traduzido,fiel,base,1469,fiel,fiel,fiel,fiel,manter,atributo da lista,fiel
+Agradável,fiel,chen_traduzido,fieis,flexao,150,fiel,fiel,fiel,fiel,manter,plural regular,fiel
+Agradável,gentil,chen_traduzido,gentil,base,256,gentil,gentil,gentil,gentil,manter,atributo da lista,gentil
+Agradável,honesto,chen_traduzido,honesto,base,206,honesto,honesto,honesto,honesto,manter,atributo da lista,honesto
+Agradável,honesto,chen_traduzido,honesta,flexao,67,honesto,honesto,honesto,honesto,manter,gênero oposto; lema em contexto 'honesto',honesto
+Agradável,honesto,chen_traduzido,honestas,flexao,9,honesto,honesto,honesto,honesto,manter,gênero oposto; lema em contexto 'honesto',honesto
+Agradável,honesto,chen_traduzido,honestos,flexao,9,honesto,honesto,honesto,honesto,manter,plural regular,honesto
+Agradável,honra,chen_traduzido,honra,base,417,honra,honra,honra,honra,manter,atributo da lista,honra
+Agradável,honra,chen_traduzido,honras,flexao,22,honra,honra,honra,honra,manter,plural regular,honra
+Agradável,honra,chen_traduzido,honro,flexao,47,honro,honra,honra,honra,manter,gênero oposto; lema do spaCy 'honro' não existe no corpus,honra
+Agradável,incrível,frases_lopes,incrivel,base,387,incrivel,incrivel,incrivel,incrivel,manter,atributo da lista,incrivel
+Agradável,incrível,frases_lopes,incriveis,flexao,42,incrivel,incrivel,incrivel,incrivel,manter,plural regular,incrivel
+Agradável,inocente,frases_lopes,inocente,base,1115,inocente,inocente,inocente,inocente,manter,atributo da lista,inocente
+Agradável,inocente,frases_lopes,inocentinho,diminutivo,2,inocentinho,inocente,inocentinho,inocentinho,manter,regra de diminutivo,inocente
+Agradável,inocente,frases_lopes,inocentes,flexao,200,inocente,inocente,inocente,inocente,manter,plural regular,inocente
+Agradável,legal,frases_lopes,legalzao,aumentativo,4,legalzao,legal,legalao,legalao,manter,regra de aumentativo,legal
+Agradável,legal,frases_lopes,legalzona,aumentativo,1,legalzona,legal,legalao,legalao,manter,regra de aumentativo,legal
+Agradável,legal,frases_lopes,legal,base,2373,legal,legal,legal,legal,manter,atributo da lista,legal
+Agradável,legal,frases_lopes,legalzinho,diminutivo,3,legalzinho,legal,legalinho,legalinho,manter,regra de diminutivo,legal
+Agradável,legal,frases_lopes,legais,flexao,58,legal,legal,legal,legal,manter,plural regular,legal
+Agradável,liberdade,chen_traduzido,liberdade,base,3107,liberdade,liberdade,liberdade,liberdade,manter,atributo da lista,liberdade
+Agradável,liberdade,chen_traduzido,liberdades,flexao,19,liberdade,liberdade,liberdade,liberdade,manter,plural regular,liberdade
+Agradável,luz,frases_lopes,luz,base,12622,luz,luz,luz,luz,manter,atributo da lista,luz
+Agradável,luz,frases_lopes,luzinha,diminutivo,9,luzinha,luz,luzinho,luzinho,manter,regra de diminutivo,luz
+Agradável,luz,frases_lopes,luzinhas,diminutivo,5,luzinha,luz,luzinho,luzinho,manter,regra de diminutivo,luz
+Agradável,luz,frases_lopes,luzes,flexao,904,luz,luz,luz,luz,manter,plural regular,luz
+Agradável,maravilha,frases_lopes,maravilha,base,691,maravilha,maravilha,maravilha,maravilha,manter,atributo da lista,maravilha
+Agradável,maravilha,frases_lopes,maravilhas,flexao,205,maravilha,maravilha,maravilha,maravilha,manter,plural regular,maravilha
+Agradável,maravilha,frases_lopes,maravilho,flexao,1,maravilho,maravilha,maravilha,maravilha,manter,gênero oposto; lema do spaCy 'maravilho' não existe no corpus,maravilha
+Agradável,maravilha,frases_lopes,maravilhos,flexao,1,maravilhos,maravilha,maravilha,maravilha,manter,plural do gênero oposto; segue 'maravilho',maravilha
+Agradável,maravilhoso,chen_traduzido,maravilhoso,base,324,maravilhoso,maravilhoso,maravilhoso,maravilhoso,manter,atributo da lista,maravilhoso
+Agradável,maravilhoso,chen_traduzido,maravilhosa,flexao,459,maravilhoso,maravilhoso,maravilhoso,maravilhoso,manter,gênero oposto; lema em contexto 'maravilhoso',maravilhoso
+Agradável,maravilhoso,chen_traduzido,maravilhosas,flexao,40,maravilhoso,maravilhoso,maravilhoso,maravilhoso,manter,gênero oposto; lema em contexto 'maravilhoso',maravilhoso
+Agradável,maravilhoso,chen_traduzido,maravilhosos,flexao,6,maravilhoso,maravilhoso,maravilhoso,maravilhoso,manter,plural regular,maravilhoso
+Agradável,meigo,frases_lopes,meigo,base,206,meigo,meigo,meigo,meigo,manter,atributo da lista,meigo
+Agradável,meigo,frases_lopes,meiguinha,diminutivo,5,meiguinha,meigo,meiguinho,meiguinho,manter,regra de diminutivo,meigo
+Agradável,meigo,frases_lopes,meiguinho,diminutivo,1,meiguinho,meigo,meiguinho,meiguinho,manter,regra de diminutivo,meigo
+Agradável,meigo,frases_lopes,meiga,flexao,204,meiga,meigo,meigo,meigo,manter,gênero oposto; lema do spaCy 'meiga' não existe no corpus,meigo
+Agradável,meigo,frases_lopes,meigas,flexao,7,meiga,meigo,meigo,meigo,manter,gênero oposto; lema em contexto 'meiga',meigo
+Agradável,meigo,frases_lopes,meigos,flexao,24,meigo,meigo,meigo,meigo,manter,plural regular,meigo
+Agradável,milagre,chen_traduzido,milagre,base,862,milagre,milagre,milagre,milagre,manter,atributo da lista,milagre
+Agradável,milagre,chen_traduzido,milagres,flexao,273,milagre,milagre,milagre,milagre,manter,plural regular,milagre
+Agradável,nobre,frases_lopes,nobre,base,549,nobre,nobre,nobre,nobre,manter,atributo da lista,nobre
+Agradável,nobre,frases_lopes,nobres,flexao,62,nobr,nobre,nobre,nobre,manter,plural regular,nobre
+Agradável,paixão,frases_lopes,paixao,base,14933,paixao,paixao,paixao,paixao,manter,atributo da lista,paixao
+Agradável,paixão,frases_lopes,paixoes,flexao,422,paixao,paixao,paixao,paixao,manter,plural regular,paixao
+Agradável,paixão,frases_lopes,paixona,flexao,1,paixono,paixao,paixao,paixao,manter,gênero oposto; lema do spaCy 'paixono' não existe no corpus,paixao
+Agradável,paraíso,chen_traduzido,paraiso,base,1932,paraiso,paraiso,paraiso,paraiso,manter,atributo da lista,paraiso
+Agradável,paraíso,chen_traduzido,paraisozinho,diminutivo,1,paraisozinho,paraiso,paraisinho,paraisinho,manter,regra de diminutivo,paraiso
+Agradável,paraíso,chen_traduzido,paraisos,flexao,31,paraiso,paraiso,paraiso,paraiso,manter,plural regular,paraiso
+Agradável,paz,chen_traduzido,paz,base,14221,paz,paz,paz,paz,manter,atributo da lista,paz
+Agradável,paz,chen_traduzido,pazes,flexao,101,paz,paz,paz,paz,manter,plural regular,paz
+Agradável,perfeição,frases_lopes,perfeicao,base,406,perfeicao,perfeicao,perfeicao,perfeicao,manter,atributo da lista,perfeicao
+Agradável,perfeição,frases_lopes,perfeicoes,flexao,1,perfeicao,perfeicao,perfeicao,perfeicao,manter,plural regular,perfeicao
+Agradável,perfeito,frases_lopes,perfeito,base,2268,perfeito,perfeito,perfeito,perfeito,manter,atributo da lista,perfeito
+Agradável,perfeito,frases_lopes,perfeitinha,diminutivo,27,perfeitinha,perfeito,perfeitinho,perfeitinho,manter,regra de diminutivo,perfeito
+Agradável,perfeito,frases_lopes,perfeitinho,diminutivo,1,perfeitinho,perfeito,perfeitinho,perfeitinho,manter,regra de diminutivo,perfeito
+Agradável,perfeito,frases_lopes,perfeita,flexao,862,perfeito,perfeito,perfeito,perfeito,manter,gênero oposto; lema em contexto 'perfeito',perfeito
+Agradável,perfeito,frases_lopes,perfeitas,flexao,60,perfeito,perfeito,perfeito,perfeito,manter,gênero oposto; lema em contexto 'perfeito',perfeito
+Agradável,perfeito,frases_lopes,perfeitos,flexao,105,perfeito,perfeito,perfeito,perfeito,manter,plural regular,perfeito
+Agradável,prazer,chen_traduzido,prazer,base,7107,prazer,prazer,prazer,prazer,manter,atributo da lista,prazer
+Agradável,prazer,chen_traduzido,prazeres,flexao,167,prazer,prazer,prazer,prazer,manter,plural regular,prazer
+Agradável,presente,chen_traduzido,presentao,aumentativo,5,presentao,presente,presentao,presentao,manter,regra de aumentativo,presente
+Agradável,presente,chen_traduzido,presente,base,3282,presente,presente,presente,presente,manter,atributo da lista,presente
+Agradável,presente,chen_traduzido,presentinho,diminutivo,44,presentinho,presente,presentinho,presentinho,manter,regra de diminutivo,presente
+Agradável,presente,chen_traduzido,presentinhos,diminutivo,1,presentinho,presente,presentinho,presentinho,manter,regra de diminutivo,presente
+Agradável,presente,chen_traduzido,presentes,flexao,212,presente,presente,presente,presente,manter,plural regular,presente
+Agradável,respeito,frases_lopes,respeito,base,2237,respeito,respeito,respeito,respeito,manter,atributo da lista,respeito
+Agradável,respeito,frases_lopes,respeita,flexao,591,respeitar,respeito,respeito,respeito,descartar,forma verbal de 'respeitar' (infinitivo atestado no corpus),respeito
+Agradável,respeito,frases_lopes,respeitas,flexao,4,respeita,respeito,respeito,respeito,manter,gênero oposto; lema em contexto 'respeita',respeito
+Agradável,respeito,frases_lopes,respeitos,flexao,2,respeito,respeito,respeito,respeito,manter,plural regular,respeito
+Agradável,riso,chen_traduzido,riso,base,838,riso,riso,riso,riso,manter,atributo da lista,riso
+Agradável,riso,chen_traduzido,risinho,diminutivo,2,risinho,riso,risinho,risinho,manter,regra de diminutivo,riso
+Agradável,riso,chen_traduzido,risa,flexao,8,risar,riso,riso,riso,manter,gênero oposto; lema do spaCy 'risar' não existe no corpus,riso
+Agradável,riso,chen_traduzido,risos,flexao,184,riso,riso,riso,riso,manter,plural regular,riso
+Agradável,saúde,chen_traduzido,saude,base,931,saude,saude,saude,saude,manter,atributo da lista,saude
+Agradável,saúde,chen_traduzido,saudes,flexao,1,saude,saude,saude,saude,manter,plural regular,saude
+Agradável,sensacional,frases_lopes,sensacional,base,231,sensacional,sensacional,sensacional,sensacional,manter,atributo da lista,sensacional
+Agradável,sensacional,frases_lopes,sensacionais,flexao,13,sensacional,sensacional,sensacional,sensacional,manter,plural regular,sensacional
+Agradável,simpatia,frases_lopes,simpatia,base,314,simpatia,simpatia,simpatia,simpatia,manter,atributo da lista,simpatia
+Agradável,simpatia,frases_lopes,simpatias,flexao,10,simpatia,simpatia,simpatia,simpatia,manter,plural regular,simpatia
+Agradável,sonhar,frases_lopes,sonhar,base,5148,sonhar,sonhar,sonhar,sonhar,manter,atributo da lista,sonhar
+Agradável,sonhar,frases_lopes,sonha,flexao_verbal,904,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhada,flexao_verbal,50,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhadas,flexao_verbal,4,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhado,flexao_verbal,94,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhados,flexao_verbal,7,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonham,flexao_verbal,83,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhamos,flexao_verbal,104,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhando,flexao_verbal,1470,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhara,flexao_verbal,10,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonharam,flexao_verbal,21,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonharei,flexao_verbal,20,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonharemos,flexao_verbal,4,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhasse,flexao_verbal,14,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhava,flexao_verbal,510,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhavam,flexao_verbal,10,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonhar,frases_lopes,sonhou,flexao_verbal,643,sonhar,sonhar,sonhar,sonhar,manter,lema do spaCy em contexto = infinitivo,sonhar
+Agradável,sonho,frases_lopes,sonho,base,11460,sonho,sonho,sonho,sonho,manter,atributo da lista,sonho
+Agradável,sonho,frases_lopes,sonhozinho,diminutivo,1,sonhozinho,sonho,sonhinho,sonhinho,manter,regra de diminutivo,sonho
+Agradável,sonho,frases_lopes,sonhas,flexao,20,sonha,sonho,sonho,sonho,manter,gênero oposto; lema em contexto 'sonha',sonho
+Agradável,sonho,frases_lopes,sonhos,flexao,5836,sonho,sonho,sonho,sonho,manter,plural regular,sonho
+Agradável,sorrir,frases_lopes,sorrir,base,4353,sorrir,sorrir,sorrir,sorrir,manter,atributo da lista,sorrir
+Agradável,sorrir,frases_lopes,sorria,flexao_verbal,679,sorrir,sorrir,sorrir,sorrir,manter,lema do spaCy em contexto = infinitivo,sorrir
+Agradável,sorrir,frases_lopes,sorrindo,flexao_verbal,2434,sorrir,sorrir,sorrir,sorrir,manter,lema do spaCy em contexto = infinitivo,sorrir
+Agradável,sorrir,frases_lopes,sorrira,flexao_verbal,14,sorrir,sorrir,sorrir,sorrir,manter,lema do spaCy em contexto = infinitivo,sorrir
+Agradável,sorrir,frases_lopes,sorrisse,flexao_verbal,5,sorrir,sorrir,sorrir,sorrir,manter,lema do spaCy em contexto = infinitivo,sorrir
+Agradável,sorrir,frases_lopes,sorriu,flexao_verbal,774,sorrir,sorrir,sorrir,sorrir,manter,lema do spaCy em contexto = infinitivo,sorrir
+Agradável,sorriso,frases_lopes,sorrisao,aumentativo,37,sorrisao,sorriso,sorrisao,sorrisao,manter,regra de aumentativo,sorriso
+Agradável,sorriso,frases_lopes,sorriso,base,7901,sorriso,sorriso,sorriso,sorriso,manter,atributo da lista,sorriso
+Agradável,sorriso,frases_lopes,sorrisinho,diminutivo,16,sorrisinho,sorriso,sorrisinho,sorrisinho,manter,regra de diminutivo,sorriso
+Agradável,sorriso,frases_lopes,sorrisinhos,diminutivo,1,sorrisinho,sorriso,sorrisinho,sorrisinho,manter,regra de diminutivo,sorriso
+Agradável,sorriso,frases_lopes,sorrisos,flexao,451,sorriso,sorriso,sorriso,sorriso,manter,plural regular,sorriso
+Agradável,sorte,chen_traduzido,sorte,base,4304,sorte,sorte,sorte,sorte,manter,atributo da lista,sorte
+Agradável,sorte,chen_traduzido,sortinha,diminutivo,2,sortinho,sorte,sortinho,sortinho,manter,regra de diminutivo,sorte
+Agradável,sorte,chen_traduzido,sortinho,diminutivo,1,sortinho,sorte,sortinho,sortinho,manter,regra de diminutivo,sorte
+Agradável,sorte,chen_traduzido,sortes,flexao,5,sorte,sorte,sorte,sorte,manter,plural regular,sorte
+Agradável,ternura,frases_lopes,ternura,base,990,ternura,ternura,ternura,ternura,manter,atributo da lista,ternura
+Agradável,ternura,frases_lopes,ternuras,flexao,37,ternura,ternura,ternura,ternura,manter,plural regular,ternura
+Agradável,união,frases_lopes,uniao,base,997,uniao,uniao,uniao,uniao,manter,atributo da lista,uniao
+Aparência,atlético,chen_traduzido,atletico,base,16,atletico,atletico,atletico,atletico,manter,atributo da lista,atletico
+Aparência,atlético,chen_traduzido,atletica,flexao,4,atletica,atletico,atletico,atletico,manter,gênero oposto; lema do spaCy 'atletica' não existe no corpus,atletico
+Aparência,atraente,chen_traduzido,atraente,base,185,atraente,atraente,atraente,atraente,manter,atributo da lista,atraente
+Aparência,atraente,chen_traduzido,atraentes,flexao,3,atraente,atraente,atraente,atraente,manter,plural regular,atraente
+Aparência,barriga,frases_lopes,barriga,base,764,barriga,barriga,barriga,barriga,manter,atributo da lista,barriga
+Aparência,barriga,frases_lopes,barriguinha,diminutivo,147,barriguinha,barriga,barriguinho,barriguinho,manter,regra de diminutivo,barriga
+Aparência,barriga,frases_lopes,barrigas,flexao,8,barriga,barriga,barriga,barriga,manter,plural regular,barriga
+Aparência,barriga,frases_lopes,barrigo,flexao,1,barrigo,barriga,barriga,barriga,manter,gênero oposto; lema do spaCy 'barrigo' não existe no corpus,barriga
+Aparência,boca,frases_lopes,boca,base,10827,boca,boca,boca,boca,manter,atributo da lista,boca
+Aparência,boca,frases_lopes,boquinha,diminutivo,253,boquinha,boca,boquinho,boquinho,manter,regra de diminutivo,boca
+Aparência,boca,frases_lopes,bocas,flexao,406,boca,boca,boca,boca,manter,plural regular,boca
+Aparência,boca,frases_lopes,boco,flexao,30,boco,boca,boca,boca,manter,gênero oposto; lema do spaCy 'boco' não existe no corpus,boca
+Aparência,bombado,chen_traduzido,bombadao,aumentativo,7,bombadao,bombado,bombadao,bombadao,manter,regra de aumentativo,bombado
+Aparência,bombado,chen_traduzido,bombado,base,44,bombar,bombado,bombado,bombado,manter,atributo da lista,bombado
+Aparência,bombado,chen_traduzido,bombadinha,diminutivo,1,bombadinha,bombado,bombadinho,bombadinho,manter,regra de diminutivo,bombado
+Aparência,bombado,chen_traduzido,bombadinho,diminutivo,1,bombadinho,bombado,bombadinho,bombadinho,manter,regra de diminutivo,bombado
+Aparência,bombado,chen_traduzido,bombada,flexao,30,bombar,bombado,bombado,bombado,manter,particípio/adjetivo; spaCy sugeriu 'bombar',bombado
+Aparência,bombado,chen_traduzido,bombados,flexao,2,bombado,bombado,bombado,bombado,manter,plural regular,bombado
+Aparência,bonito,chen_traduzido,bonitao,aumentativo,80,bonitao,bonito,bonitao,bonitao,manter,regra de aumentativo,bonito
+Aparência,bonito,chen_traduzido,bonitona,aumentativo,38,bonitona,bonito,bonitao,bonitao,manter,regra de aumentativo,bonito
+Aparência,bonito,chen_traduzido,bonito,base,3367,bonito,bonito,bonito,bonito,manter,atributo da lista,bonito
+Aparência,bonito,chen_traduzido,bonitinha,diminutivo,255,bonitinha,bonito,bonitinho,bonitinho,manter,regra de diminutivo,bonito
+Aparência,bonito,chen_traduzido,bonitinhas,diminutivo,26,bonitinho,bonito,bonitinho,bonitinho,manter,regra de diminutivo,bonito
+Aparência,bonito,chen_traduzido,bonitinho,diminutivo,199,bonitinho,bonito,bonitinho,bonitinho,manter,regra de diminutivo,bonito
+Aparência,bonito,chen_traduzido,bonitinhos,diminutivo,5,bonitinho,bonito,bonitinho,bonitinho,manter,regra de diminutivo,bonito
+Aparência,bonito,chen_traduzido,bonita,flexao,3496,bonito,bonito,bonito,bonito,manter,gênero oposto; lema em contexto 'bonito',bonito
+Aparência,bonito,chen_traduzido,bonitas,flexao,349,bonito,bonito,bonito,bonito,manter,gênero oposto; lema em contexto 'bonito',bonito
+Aparência,bonito,chen_traduzido,bonitos,flexao,107,bonito,bonito,bonito,bonito,manter,plural regular,bonito
+Aparência,branco,frases_lopes,branco,base,2364,branco,branco,branco,branco,manter,atributo da lista,branco
+Aparência,branco,frases_lopes,branquinha,diminutivo,76,branquinha,branco,branquinho,branquinho,manter,regra de diminutivo,branco
+Aparência,branco,frases_lopes,branquinhas,diminutivo,8,branquinha,branco,branquinho,branquinho,manter,regra de diminutivo,branco
+Aparência,branco,frases_lopes,branquinho,diminutivo,53,branquinho,branco,branquinho,branquinho,manter,regra de diminutivo,branco
+Aparência,branco,frases_lopes,branquinhos,diminutivo,12,branquinho,branco,branquinho,branquinho,manter,regra de diminutivo,branco
+Aparência,branco,frases_lopes,branca,flexao,1582,branco,branco,branco,branco,manter,gênero oposto; lema em contexto 'branco',branco
+Aparência,branco,frases_lopes,brancas,flexao,225,branco,branco,branco,branco,manter,gênero oposto; lema em contexto 'branco',branco
+Aparência,branco,frases_lopes,brancos,flexao,335,branco,branco,branco,branco,manter,plural regular,branco
+Aparência,bumbum,frases_lopes,bumbum,base,1718,bumbum,bumbum,bumbum,bumbum,manter,atributo da lista,bumbum
+Aparência,bumbum,frases_lopes,bumbumzinho,diminutivo,3,bumbumzinho,bumbum,bumbuminho,bumbuminho,manter,regra de diminutivo,bumbum
+Aparência,bumbum,frases_lopes,bumbuns,flexao,1,bumbuns,bumbum,bumbum,bumbum,manter,plural regular,bumbum
+Aparência,bundão,frases_lopes,bundao,base,177,bundao,bundao,bundao,bundao,manter,atributo da lista,bundao
+Aparência,bundão,frases_lopes,bundinha,diminutivo,424,bundinha,bundao,bundinho,bundinho,manter,regra de diminutivo,bundao
+Aparência,bundão,frases_lopes,bundinhas,diminutivo,2,bundinha,bundao,bundinho,bundinho,manter,regra de diminutivo,bundao
+Aparência,bundão,frases_lopes,bundoes,flexao,4,bundao,bundao,bundao,bundao,manter,plural regular,bundao
+Aparência,bundão,frases_lopes,bundona,flexao,3,bundonar,bundao,bundao,bundao,manter,gênero oposto; lema do spaCy 'bundonar' não existe no corpus,bundao
+Aparência,bunduda,frases_lopes,bunduda,base,5,bundudo,bunduda,bunduda,bunduda,manter,atributo da lista,bunduda
+Aparência,bunduda,frases_lopes,bundudo,flexao,2,bundudo,bunduda,bunduda,bunduda,manter,gênero oposto; lema do spaCy 'bundudo' não existe no corpus,bunduda
+Aparência,cabelo,frases_lopes,cabelao,aumentativo,37,cabelao,cabelo,cabelao,cabelao,manter,regra de aumentativo,cabelo
+Aparência,cabelo,frases_lopes,cabelo,base,2916,cabelo,cabelo,cabelo,cabelo,manter,atributo da lista,cabelo
+Aparência,cabelo,frases_lopes,cabelinho,diminutivo,82,cabelinho,cabelo,cabelinho,cabelinho,manter,regra de diminutivo,cabelo
+Aparência,cabelo,frases_lopes,cabelinhos,diminutivo,1,cabelinho,cabelo,cabelinho,cabelinho,manter,regra de diminutivo,cabelo
+Aparência,cabelo,frases_lopes,cabela,flexao,2,cabela,cabelo,cabelo,cabelo,manter,gênero oposto; lema do spaCy 'cabela' não existe no corpus,cabelo
+Aparência,cabelo,frases_lopes,cabelos,flexao,1322,cabelo,cabelo,cabelo,cabelo,manter,plural regular,cabelo
+Aparência,cabeludo,frases_lopes,cabeludo,base,100,cabeludo,cabeludo,cabeludo,cabeludo,manter,atributo da lista,cabeludo
+Aparência,cabeludo,frases_lopes,cabeludinho,diminutivo,1,cabeludinho,cabeludo,cabeludinho,cabeludinho,manter,regra de diminutivo,cabeludo
+Aparência,cabeludo,frases_lopes,cabeluda,flexao,17,cabeludar,cabeludo,cabeludo,cabeludo,manter,gênero oposto; lema do spaCy 'cabeludar' não existe no corpus,cabeludo
+Aparência,cabeludo,frases_lopes,cabeludas,flexao,3,cabelur,cabeludo,cabeludo,cabeludo,manter,plural do gênero oposto; segue 'cabeluda',cabeludo
+Aparência,cabeludo,frases_lopes,cabeludos,flexao,9,cabeludo,cabeludo,cabeludo,cabeludo,manter,plural regular,cabeludo
+Aparência,careca,chen_traduzido,careca,base,188,careca,careca,careca,careca,manter,atributo da lista,careca
+Aparência,careca,chen_traduzido,carequinha,diminutivo,2,carequinhar,careca,carequinho,carequinho,manter,regra de diminutivo,careca
+Aparência,careca,chen_traduzido,carecas,flexao,19,careca,careca,careca,careca,manter,plural regular,careca
+Aparência,careca,chen_traduzido,careco,flexao,20,carecer,careca,careca,careca,manter,gênero oposto; lema do spaCy 'carecer' não existe no corpus,careca
+Aparência,cheia,chen_traduzido,cheiao,aumentativo,2,cheiao,cheia,cheiao,cheiao,manter,regra de aumentativo,cheia
+Aparência,cheia,chen_traduzido,cheia,base,3035,cheio,cheia,cheia,cheia,manter,atributo da lista,cheia
+Aparência,cheia,chen_traduzido,cheias,flexao,190,cheia,cheia,cheia,cheia,manter,plural regular,cheia
+Aparência,cheia,chen_traduzido,cheio,flexao,3399,cheio,cheia,cheia,cheia,manter,gênero oposto; lema do spaCy 'cheio' não existe no corpus,cheia
+Aparência,cheia,chen_traduzido,cheios,flexao,286,cheio,cheia,cheia,cheia,manter,gênero oposto; lema em contexto 'cheio',cheia
+Aparência,corado,chen_traduzido,corado,base,12,corar,corado,corado,corado,manter,atributo da lista,corado
+Aparência,corado,chen_traduzido,coradinha,diminutivo,3,coradinhr,corado,coradinho,coradinho,manter,regra de diminutivo,corado
+Aparência,corado,chen_traduzido,corada,flexao,14,corar,corado,corado,corado,manter,particípio/adjetivo; spaCy sugeriu 'corar',corado
+Aparência,corado,chen_traduzido,coradas,flexao,1,corar,corado,corado,corado,manter,plural do gênero oposto; segue 'corada',corado
+Aparência,corado,chen_traduzido,corados,flexao,1,corar,corado,corado,corado,manter,plural regular,corado
+Aparência,corpo,frases_lopes,corpao,aumentativo,42,corpao,corpo,corpao,corpao,manter,regra de aumentativo,corpo
+Aparência,corpo,frases_lopes,corpozao,aumentativo,1,corpozao,corpo,corpao,corpao,manter,regra de aumentativo,corpo
+Aparência,corpo,frases_lopes,corpo,base,13583,corpo,corpo,corpo,corpo,manter,atributo da lista,corpo
+Aparência,corpo,frases_lopes,corpinho,diminutivo,440,corpinho,corpo,corpinho,corpinho,manter,regra de diminutivo,corpo
+Aparência,corpo,frases_lopes,corpinhos,diminutivo,1,corpinho,corpo,corpinho,corpinho,manter,regra de diminutivo,corpo
+Aparência,corpo,frases_lopes,corpa,flexao,3,corpa,corpo,corpo,corpo,manter,gênero oposto; lema do spaCy 'corpa' não existe no corpus,corpo
+Aparência,corpo,frases_lopes,corpos,flexao,695,corpo,corpo,corpo,corpo,manter,plural regular,corpo
+Aparência,estilosa,chen_traduzido,estilosa,base,39,estiloso,estilosa,estilosa,estilosa,manter,atributo da lista,estilosa
+Aparência,estilosa,chen_traduzido,estilosas,flexao,3,estiloso,estilosa,estilosa,estilosa,manter,plural regular,estilosa
+Aparência,estilosa,chen_traduzido,estiloso,flexao,22,estiloso,estilosa,estilosa,estilosa,manter,gênero oposto; lema do spaCy 'estiloso' não existe no corpus,estilosa
+Aparência,feio,chen_traduzido,feiao,aumentativo,1,feiao,feio,feiao,feiao,manter,regra de aumentativo,feio
+Aparência,feio,chen_traduzido,feiona,aumentativo,1,feiono,feio,feiao,feiao,manter,regra de aumentativo,feio
+Aparência,feio,chen_traduzido,feio,base,877,feio,feio,feio,feio,manter,atributo da lista,feio
+Aparência,feio,chen_traduzido,feia,flexao,1029,feio,feio,feio,feio,manter,gênero oposto; lema em contexto 'feio',feio
+Aparência,feio,chen_traduzido,feias,flexao,39,feio,feio,feio,feio,manter,gênero oposto; lema em contexto 'feio',feio
+Aparência,feio,chen_traduzido,feios,flexao,14,feio,feio,feio,feio,manter,plural regular,feio
+Aparência,formosa,frases_lopes,formosa,base,287,formoso,formosa,formosa,formosa,manter,atributo da lista,formosa
+Aparência,formosa,frases_lopes,formosinha,diminutivo,3,formosinha,formosa,formosinho,formosinho,manter,regra de diminutivo,formosa
+Aparência,formosa,frases_lopes,formosas,flexao,27,formoso,formosa,formosa,formosa,manter,plural regular,formosa
+Aparência,formosa,frases_lopes,formoso,flexao,75,formoso,formosa,formosa,formosa,manter,gênero oposto; lema do spaCy 'formoso' não existe no corpus,formosa
+Aparência,formosa,frases_lopes,formosos,flexao,5,formoso,formosa,formosa,formosa,manter,gênero oposto; lema em contexto 'formoso',formosa
+Aparência,franzino,chen_traduzido,franzino,base,24,franzino,franzino,franzino,franzino,manter,atributo da lista,franzino
+Aparência,franzino,chen_traduzido,franzininha,diminutivo,1,franzininhar,franzino,franzininho,franzininho,manter,regra de diminutivo,franzino
+Aparência,franzino,chen_traduzido,franzina,flexao,7,franzino,franzino,franzino,franzino,manter,gênero oposto; lema em contexto 'franzino',franzino
+Aparência,gordo,chen_traduzido,gordao,aumentativo,53,gordao,gordo,gordao,gordao,manter,regra de aumentativo,gordo
+Aparência,gordo,chen_traduzido,gordona,aumentativo,1,gordonar,gordo,gordao,gordao,manter,regra de aumentativo,gordo
+Aparência,gordo,chen_traduzido,gordo,base,271,gordo,gordo,gordo,gordo,manter,atributo da lista,gordo
+Aparência,gordo,chen_traduzido,gordinha,diminutivo,93,gordinha,gordo,gordinho,gordinho,manter,regra de diminutivo,gordo
+Aparência,gordo,chen_traduzido,gordinhas,diminutivo,10,gordinha,gordo,gordinho,gordinho,manter,regra de diminutivo,gordo
+Aparência,gordo,chen_traduzido,gordinho,diminutivo,128,gordinho,gordo,gordinho,gordinho,manter,regra de diminutivo,gordo
+Aparência,gordo,chen_traduzido,gordinhos,diminutivo,5,gordinho,gordo,gordinho,gordinho,manter,regra de diminutivo,gordo
+Aparência,gordo,chen_traduzido,gorda,flexao,112,gordar,gordo,gordo,gordo,manter,gênero oposto; lema do spaCy 'gordar' não existe no corpus,gordo
+Aparência,gordo,chen_traduzido,gordas,flexao,11,gorda,gordo,gordo,gordo,manter,gênero oposto; lema em contexto 'gorda',gordo
+Aparência,gordo,chen_traduzido,gordos,flexao,10,gordo,gordo,gordo,gordo,manter,plural regular,gordo
+Aparência,gostoso,frases_lopes,gostosao,aumentativo,119,gostosao,gostoso,gostosao,gostosao,manter,regra de aumentativo,gostoso
+Aparência,gostoso,frases_lopes,gostosona,aumentativo,58,gostosonar,gostoso,gostosao,gostosao,manter,regra de aumentativo,gostoso
+Aparência,gostoso,frases_lopes,gostoso,base,3663,gostoso,gostoso,gostoso,gostoso,manter,atributo da lista,gostoso
+Aparência,gostoso,frases_lopes,gostosinha,diminutivo,72,gostosinhar,gostoso,gostosinho,gostosinho,manter,regra de diminutivo,gostoso
+Aparência,gostoso,frases_lopes,gostosinho,diminutivo,355,gostosinho,gostoso,gostosinho,gostosinho,manter,regra de diminutivo,gostoso
+Aparência,gostoso,frases_lopes,gostosa,flexao,1726,gostoso,gostoso,gostoso,gostoso,manter,gênero oposto; lema em contexto 'gostoso',gostoso
+Aparência,gostoso,frases_lopes,gostosas,flexao,73,gostosa,gostoso,gostoso,gostoso,manter,gênero oposto; lema em contexto 'gostosa',gostoso
+Aparência,gostoso,frases_lopes,gostosos,flexao,6,gostoso,gostoso,gostoso,gostoso,manter,plural regular,gostoso
+Aparência,gostoso,frases_lopes,gostosissima,superlativo,1,gostosissima,gostoso,gostosissimo,gostosissimo,manter,regra de superlativo,gostoso
+Aparência,gostoso,frases_lopes,gostosissimas,superlativo,1,gostosissimo,gostoso,gostosissimo,gostosissimo,manter,regra de superlativo,gostoso
+Aparência,lindo,chen_traduzido,lindao,aumentativo,20,lindao,lindo,lindao,lindao,manter,regra de aumentativo,lindo
+Aparência,lindo,chen_traduzido,lindona,aumentativo,5,lindona,lindo,lindao,lindao,manter,regra de aumentativo,lindo
+Aparência,lindo,chen_traduzido,lindo,base,5664,lir,lindo,lindo,lindo,manter,atributo da lista,lindo
+Aparência,lindo,chen_traduzido,lindinha,diminutivo,38,lindinha,lindo,lindinho,lindinho,manter,regra de diminutivo,lindo
+Aparência,lindo,chen_traduzido,lindinhas,diminutivo,1,lindinha,lindo,lindinho,lindinho,manter,regra de diminutivo,lindo
+Aparência,lindo,chen_traduzido,lindinho,diminutivo,12,lindinho,lindo,lindinho,lindinho,manter,regra de diminutivo,lindo
+Aparência,lindo,chen_traduzido,lindinhos,diminutivo,1,lindinho,lindo,lindinho,lindinho,manter,regra de diminutivo,lindo
+Aparência,lindo,chen_traduzido,linda,flexao,7946,linda,lindo,lindo,lindo,manter,gênero oposto; lema do spaCy 'linda' não existe no corpus,lindo
+Aparência,lindo,chen_traduzido,lindas,flexao,873,linr,lindo,lindo,lindo,manter,plural do gênero oposto; segue 'linda',lindo
+Aparência,lindo,chen_traduzido,lindos,flexao,602,linr,lindo,lindo,lindo,manter,plural regular,lindo
+Aparência,lindo,chen_traduzido,lindissima,superlativo,3,lindissimar,lindo,lindissimo,lindissimo,manter,regra de superlativo,lindo
+Aparência,lindo,chen_traduzido,lindissimas,superlativo,2,lindissima,lindo,lindissimo,lindissimo,manter,regra de superlativo,lindo
+Aparência,lindo,chen_traduzido,lindissimo,superlativo,1,lindissimo,lindo,lindissimo,lindissimo,manter,regra de superlativo,lindo
+Aparência,loiro,frases_lopes,loirao,aumentativo,2,loirao,loiro,loirao,loirao,manter,regra de aumentativo,loiro
+Aparência,loiro,frases_lopes,loirona,aumentativo,3,loironar,loiro,loirao,loirao,manter,regra de aumentativo,loiro
+Aparência,loiro,frases_lopes,loiro,base,111,loiro,loiro,loiro,loiro,manter,atributo da lista,loiro
+Aparência,loiro,frases_lopes,loirinha,diminutivo,307,loirinha,loiro,loirinho,loirinho,manter,regra de diminutivo,loiro
+Aparência,loiro,frases_lopes,loirinhas,diminutivo,30,loirinha,loiro,loirinho,loirinho,manter,regra de diminutivo,loiro
+Aparência,loiro,frases_lopes,loirinho,diminutivo,17,loirinho,loiro,loirinho,loirinho,manter,regra de diminutivo,loiro
+Aparência,loiro,frases_lopes,loirinhos,diminutivo,2,loirinho,loiro,loirinho,loirinho,manter,regra de diminutivo,loiro
+Aparência,loiro,frases_lopes,loira,flexao,710,loira,loiro,loiro,loiro,manter,gênero oposto; lema do spaCy 'loira' não existe no corpus,loiro
+Aparência,loiro,frases_lopes,loiras,flexao,65,loira,loiro,loiro,loiro,manter,gênero oposto; lema em contexto 'loira',loiro
+Aparência,loiro,frases_lopes,loiros,flexao,19,loiro,loiro,loiro,loiro,manter,plural regular,loiro
+Aparência,magra,chen_traduzido,magrao,aumentativo,13,magrao,magra,magrao,magrao,manter,regra de aumentativo,magra
+Aparência,magra,chen_traduzido,magra,base,101,magra,magra,magra,magra,manter,atributo da lista,magra
+Aparência,magra,chen_traduzido,magrinha,diminutivo,60,magrinha,magra,magrinho,magrinho,manter,regra de diminutivo,magra
+Aparência,magra,chen_traduzido,magrinhas,diminutivo,2,magrinha,magra,magrinho,magrinho,manter,regra de diminutivo,magra
+Aparência,magra,chen_traduzido,magrinho,diminutivo,67,magrinho,magra,magrinho,magrinho,manter,regra de diminutivo,magra
+Aparência,magra,chen_traduzido,magrinhos,diminutivo,16,magrinho,magra,magrinho,magrinho,manter,regra de diminutivo,magra
+Aparência,magra,chen_traduzido,magras,flexao,10,magro,magra,magra,magra,manter,plural regular,magra
+Aparência,magra,chen_traduzido,magro,flexao,109,magro,magra,magra,magra,manter,gênero oposto; lema do spaCy 'magro' não existe no corpus,magra
+Aparência,magra,chen_traduzido,magros,flexao,12,magro,magra,magra,magra,manter,gênero oposto; lema em contexto 'magro',magra
+Aparência,morena,frases_lopes,morenao,aumentativo,8,morenao,morena,morenao,morenao,manter,regra de aumentativo,morena
+Aparência,morena,frases_lopes,morenona,aumentativo,6,morenonar,morena,morenao,morenao,manter,regra de aumentativo,morena
+Aparência,morena,frases_lopes,morena,base,4669,morena,morena,morena,morena,manter,atributo da lista,morena
+Aparência,morena,frases_lopes,moreninha,diminutivo,491,moreninha,morena,moreninho,moreninho,manter,regra de diminutivo,morena
+Aparência,morena,frases_lopes,moreninhas,diminutivo,25,moreninha,morena,moreninho,moreninho,manter,regra de diminutivo,morena
+Aparência,morena,frases_lopes,moreninho,diminutivo,31,moreninho,morena,moreninho,moreninho,manter,regra de diminutivo,morena
+Aparência,morena,frases_lopes,morenas,flexao,223,morena,morena,morena,morena,manter,plural regular,morena
+Aparência,morena,frases_lopes,moreno,flexao,498,moreno,morena,morena,morena,manter,gênero oposto; lema do spaCy 'moreno' não existe no corpus,morena
+Aparência,morena,frases_lopes,morenos,flexao,35,moreno,morena,morena,morena,manter,gênero oposto; lema em contexto 'moreno',morena
+Aparência,negro,frases_lopes,negrao,aumentativo,96,negr,negro,negrao,negrao,manter,regra de aumentativo,negro
+Aparência,negro,frases_lopes,negro,base,1887,negro,negro,negro,negro,manter,atributo da lista,negro
+Aparência,negro,frases_lopes,negrinha,diminutivo,5,negrinhar,negro,negrinho,negrinho,manter,regra de diminutivo,negro
+Aparência,negro,frases_lopes,negrinhas,diminutivo,1,negrinho,negro,negrinho,negrinho,manter,regra de diminutivo,negro
+Aparência,negro,frases_lopes,negrinho,diminutivo,58,negrinho,negro,negrinho,negrinho,manter,regra de diminutivo,negro
+Aparência,negro,frases_lopes,negrinhos,diminutivo,5,negrinho,negro,negrinho,negrinho,manter,regra de diminutivo,negro
+Aparência,negro,frases_lopes,negra,flexao,1052,negro,negro,negro,negro,manter,gênero oposto; lema em contexto 'negro',negro
+Aparência,negro,frases_lopes,negras,flexao,183,negro,negro,negro,negro,manter,gênero oposto; lema em contexto 'negro',negro
+Aparência,negro,frases_lopes,negros,flexao,515,negro,negro,negro,negro,manter,plural regular,negro
+Aparência,nua,frases_lopes,nua,base,800,nu,nua,nua,nua,manter,atributo da lista,nua
+Aparência,nua,frases_lopes,nuazinha,diminutivo,3,nuazinhar,nua,nuinho,nuinho,manter,regra de diminutivo,nua
+Aparência,nua,frases_lopes,nu,flexao,634,nu,nua,nua,nua,manter,gênero oposto; lema do spaCy 'nu' não existe no corpus,nua
+Aparência,nua,frases_lopes,nuas,flexao,85,nuo,nua,nua,nua,manter,plural regular,nua
+Aparência,nua,frases_lopes,nus,flexao,109,nu,nua,nua,nua,manter,gênero oposto; lema em contexto 'nu',nua
+Aparência,olho,frases_lopes,olhao,aumentativo,10,olhao,olho,olhao,olhao,manter,regra de aumentativo,olho
+Aparência,olho,frases_lopes,olhoes,aumentativo,2,olhao,olho,olhao,olhao,manter,regra de aumentativo,olho
+Aparência,olho,frases_lopes,olho,base,5138,olho,olho,olho,olho,manter,atributo da lista,olho
+Aparência,olho,frases_lopes,olhinho,diminutivo,31,olhinho,olho,olhinho,olhinho,manter,regra de diminutivo,olho
+Aparência,olho,frases_lopes,olhinhos,diminutivo,134,olhinho,olho,olhinho,olhinho,manter,regra de diminutivo,olho
+Aparência,olho,frases_lopes,olha,flexao,12183,olhar,olho,olho,olho,descartar,forma verbal de 'olhar' (infinitivo atestado no corpus),olho
+Aparência,olho,frases_lopes,olhas,flexao,85,olho,olho,olho,olho,manter,gênero oposto; lema em contexto 'olho',olho
+Aparência,olho,frases_lopes,olhos,flexao,15022,olho,olho,olho,olho,manter,plural regular,olho
+Aparência,pelada,frases_lopes,peladao,aumentativo,6,peladao,pelada,peladao,peladao,manter,regra de aumentativo,pelada
+Aparência,pelada,frases_lopes,peladonas,aumentativo,1,peladono,pelada,peladao,peladao,manter,regra de aumentativo,pelada
+Aparência,pelada,frases_lopes,pelada,base,294,pelada,pelada,pelada,pelada,manter,atributo da lista,pelada
+Aparência,pelada,frases_lopes,peladinha,diminutivo,11,peladinha,pelada,peladinho,peladinho,manter,regra de diminutivo,pelada
+Aparência,pelada,frases_lopes,peladinhas,diminutivo,2,peladinho,pelada,peladinho,peladinho,manter,regra de diminutivo,pelada
+Aparência,pelada,frases_lopes,peladinho,diminutivo,10,peladinho,pelada,peladinho,peladinho,manter,regra de diminutivo,pelada
+Aparência,pelada,frases_lopes,peladinhos,diminutivo,1,peladinho,pelada,peladinho,peladinho,manter,regra de diminutivo,pelada
+Aparência,pelada,frases_lopes,peladas,flexao,17,pelada,pelada,pelada,pelada,manter,plural regular,pelada
+Aparência,pelada,frases_lopes,pelado,flexao,136,pelar,pelada,pelada,pelada,manter,particípio/adjetivo; spaCy sugeriu 'pelar',pelada
+Aparência,pelada,frases_lopes,pelados,flexao,18,pelado,pelada,pelada,pelada,manter,gênero oposto; lema em contexto 'pelado',pelada
+Aparência,pele,frases_lopes,pele,base,3062,pele,pele,pele,pele,manter,atributo da lista,pele
+Aparência,pele,frases_lopes,pelezinha,diminutivo,1,pelezinha,pele,pelinho,pelinho,manter,regra de diminutivo,pele
+Aparência,pele,frases_lopes,pelezinho,diminutivo,1,pelezinho,pele,pelinho,pelinho,manter,regra de diminutivo,pele
+Aparência,pele,frases_lopes,pelinha,diminutivo,2,pelinha,pele,pelinho,pelinho,manter,regra de diminutivo,pele
+Aparência,pele,frases_lopes,pelinho,diminutivo,9,pelinho,pele,pelinho,pelinho,manter,regra de diminutivo,pele
+Aparência,pele,frases_lopes,pelinhos,diminutivo,2,pelinho,pele,pelinho,pelinho,manter,regra de diminutivo,pele
+Aparência,pele,frases_lopes,peles,flexao,24,pele,pele,pele,pele,manter,plural regular,pele
+Aparência,preto,frases_lopes,pretao,aumentativo,20,pretao,preto,pretao,pretao,manter,regra de aumentativo,preto
+Aparência,preto,frases_lopes,pretona,aumentativo,4,pretona,preto,pretao,pretao,manter,regra de aumentativo,preto
+Aparência,pretinho,frases_lopes,pretinho,base,160,pretinho,preto,pretinho,pretinho,manter,atributo da lista,pretinho
+Aparência,preto,frases_lopes,preto,base,2518,preto,preto,preto,preto,manter,atributo da lista,preto
+Aparência,preto,frases_lopes,preta,flexao,1541,preto,preto,preto,preto,manter,gênero oposto; lema em contexto 'preto',preto
+Aparência,preto,frases_lopes,pretas,flexao,68,preto,preto,preto,preto,manter,gênero oposto; lema em contexto 'preto',preto
+Aparência,pretinho,frases_lopes,pretinha,flexao,227,pretinha,preto,pretinho,pretinho,manter,gênero oposto; lema do spaCy 'pretinha' não existe no corpus,pretinho
+Aparência,pretinho,frases_lopes,pretinhas,flexao,2,pretinho,preto,pretinho,pretinho,manter,gênero oposto; lema em contexto 'pretinho',pretinho
+Aparência,pretinho,frases_lopes,pretinhos,flexao,3,pretinho,preto,pretinho,pretinho,manter,plural regular,pretinho
+Aparência,preto,frases_lopes,pretos,flexao,242,preto,preto,preto,preto,manter,plural regular,preto
+Aparência,saudável,chen_traduzido,saudavel,base,62,saudavel,saudavel,saudavel,saudavel,manter,atributo da lista,saudavel
+Aparência,saudável,chen_traduzido,saudaveis,flexao,5,saudavel,saudavel,saudavel,saudavel,manter,plural regular,saudavel
+Aparência,sedutor,chen_traduzido,sedutor,base,184,sedutor,sedutor,sedutor,sedutor,manter,atributo da lista,sedutor
+Aparência,sedutor,chen_traduzido,sedutora,flexao,35,sedutora,sedutor,sedutor,sedutor,manter,gênero oposto; lema do spaCy 'sedutora' não existe no corpus,sedutor
+Aparência,sedutor,chen_traduzido,sedutoras,flexao,7,sedutoro,sedutor,sedutor,sedutor,manter,plural do gênero oposto; segue 'sedutora',sedutor
+Aparência,sedutor,chen_traduzido,sedutores,flexao,8,sedutor,sedutor,sedutor,sedutor,manter,plural regular,sedutor
+Aparência,sensual,chen_traduzido,sensual,base,627,sensual,sensual,sensual,sensual,manter,atributo da lista,sensual
+Aparência,sensual,chen_traduzido,sensuais,flexao,46,sensual,sensual,sensual,sensual,manter,plural regular,sensual
+Aparência,sexy,frases_lopes,sexy,base,403,sexy,sexy,sexy,sexy,manter,atributo da lista,sexy
+Aparência,sexy,frases_lopes,sexys,flexao,1,sexys,sexy,sexy,sexy,manter,plural regular,sexy
+Aparência,tanajura,frases_lopes,tanajura,base,31,tanajura,tanajura,tanajura,tanajura,manter,atributo da lista,tanajura
+Aparência,turbinada,frases_lopes,turbinada,base,43,turbinar,turbinada,turbinada,turbinada,manter,atributo da lista,turbinada
+Aparência,turbinada,frases_lopes,turbinadas,flexao,2,turbinada,turbinada,turbinada,turbinada,manter,plural regular,turbinada
+Aparência,turbinada,frases_lopes,turbinado,flexao,32,turbinar,turbinada,turbinada,turbinada,manter,particípio/adjetivo; spaCy sugeriu 'turbinar',turbinada
+Desagradável,abusar,chen_traduzido,abusar,base,103,abusar,abusar,abusar,abusar,manter,atributo da lista,abusar
+Desagradável,abusar,chen_traduzido,abusada,flexao_verbal,69,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusado,flexao_verbal,61,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusam,flexao_verbal,17,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusando,flexao_verbal,38,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusaram,flexao_verbal,8,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusava,flexao_verbal,7,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusei,flexao_verbal,17,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,abusar,chen_traduzido,abusou,flexao_verbal,214,abusar,abusar,abusar,abusar,manter,lema do spaCy em contexto = infinitivo,abusar
+Desagradável,acidente,chen_traduzido,acidente,base,169,acidente,acidente,acidente,acidente,manter,atributo da lista,acidente
+Desagradável,acidente,chen_traduzido,acidentes,flexao,19,acidente,acidente,acidente,acidente,manter,plural regular,acidente
+Desagradável,agonia,chen_traduzido,agonia,base,811,agonia,agonia,agonia,agonia,manter,atributo da lista,agonia
+Desagradável,agonia,chen_traduzido,agonias,flexao,10,agonia,agonia,agonia,agonia,manter,plural regular,agonia
+Desagradável,agonia,chen_traduzido,agonio,flexao,2,agonio,agonia,agonia,agonia,manter,gênero oposto; lema do spaCy 'agonio' não existe no corpus,agonia
+Desagradável,agressão,chen_traduzido,agressao,base,53,agressao,agressao,agressao,agressao,manter,atributo da lista,agressao
+Desagradável,agressão,chen_traduzido,agressoes,flexao,6,agressao,agressao,agressao,agressao,manter,plural regular,agressao
+Desagradável,assassinato,chen_traduzido,assassinato,base,30,assassinato,assassinato,assassinato,assassinato,manter,atributo da lista,assassinato
+Desagradável,assassinato,chen_traduzido,assassinatos,flexao,11,assassinato,assassinato,assassinato,assassinato,manter,plural regular,assassinato
+Desagradável,assassino,frases_lopes,assassino,base,221,assassino,assassino,assassino,assassino,manter,atributo da lista,assassino
+Desagradável,assassino,frases_lopes,assassina,flexao,80,assassino,assassino,assassino,assassino,manter,gênero oposto; lema em contexto 'assassino',assassino
+Desagradável,assassino,frases_lopes,assassinas,flexao,34,assassino,assassino,assassino,assassino,manter,gênero oposto; lema em contexto 'assassino',assassino
+Desagradável,assassino,frases_lopes,assassinos,flexao,65,assassino,assassino,assassino,assassino,manter,plural regular,assassino
+Desagradável,babaca,frases_lopes,babaca,base,142,babaca,babaca,babaca,babaca,manter,atributo da lista,babaca
+Desagradável,babaca,frases_lopes,babaquinha,diminutivo,1,babaquinha,babaca,babaquinho,babaquinho,manter,regra de diminutivo,babaca
+Desagradável,babaca,frases_lopes,babacas,flexao,18,babaca,babaca,babaca,babaca,manter,plural regular,babaca
+Desagradável,bagaceira,frases_lopes,bagaceira,base,151,bagaceira,bagaceira,bagaceira,bagaceira,manter,atributo da lista,bagaceira
+Desagradável,bagaceira,frases_lopes,bagaceiro,flexao,14,bagaceiro,bagaceira,bagaceira,bagaceira,manter,gênero oposto; lema do spaCy 'bagaceiro' não existe no corpus,bagaceira
+Desagradável,bagunça,frases_lopes,bagunca,base,303,bagunca,bagunca,bagunca,bagunca,manter,atributo da lista,bagunca
+Desagradável,bagunça,frases_lopes,baguncas,flexao,2,bagunca,bagunca,bagunca,bagunca,manter,plural regular,bagunca
+Desagradável,bagunça,frases_lopes,bagunco,flexao,15,bagunco,bagunca,bagunca,bagunca,manter,gênero oposto; lema do spaCy 'bagunco' não existe no corpus,bagunca
+Desagradável,bandido,frases_lopes,bandidao,aumentativo,44,bandidao,bandido,bandidao,bandidao,manter,regra de aumentativo,bandido
+Desagradável,bandido,frases_lopes,bandidona,aumentativo,23,bandidona,bandido,bandidao,bandidao,manter,regra de aumentativo,bandido
+Desagradável,bandido,frases_lopes,bandido,base,1594,bander,bandido,bandido,bandido,manter,atributo da lista,bandido
+Desagradável,bandido,frases_lopes,bandidinha,diminutivo,1,bandidinha,bandido,bandidinho,bandidinho,manter,regra de diminutivo,bandido
+Desagradável,bandido,frases_lopes,bandidinhos,diminutivo,1,bandidinho,bandido,bandidinho,bandidinho,manter,regra de diminutivo,bandido
+Desagradável,bandido,frases_lopes,bandida,flexao,1011,bandida,bandido,bandido,bandido,manter,gênero oposto; lema do spaCy 'bandida' não existe no corpus,bandido
+Desagradável,bandido,frases_lopes,bandidas,flexao,84,bandida,bandido,bandido,bandido,manter,gênero oposto; lema em contexto 'bandida',bandido
+Desagradável,bandido,frases_lopes,bandidos,flexao,169,bandido,bandido,bandido,bandido,manter,plural regular,bandido
+Desagradável,bastardo,frases_lopes,bastardo,base,21,bastardo,bastardo,bastardo,bastardo,manter,atributo da lista,bastardo
+Desagradável,bastardo,frases_lopes,bastarda,flexao,1,bastardo,bastardo,bastardo,bastardo,manter,gênero oposto; lema em contexto 'bastardo',bastardo
+Desagradável,bastardo,frases_lopes,bastardos,flexao,12,bastarr,bastardo,bastardo,bastardo,manter,plural regular,bastardo
+Desagradável,bomba,chen_traduzido,bomba,base,967,bomba,bomba,bomba,bomba,manter,atributo da lista,bomba
+Desagradável,bomba,chen_traduzido,bombinha,diminutivo,4,bombinha,bomba,bombinho,bombinho,manter,regra de diminutivo,bomba
+Desagradável,bomba,chen_traduzido,bombinhas,diminutivo,1,bombinha,bomba,bombinho,bombinho,manter,regra de diminutivo,bomba
+Desagradável,bomba,chen_traduzido,bombas,flexao,147,bomba,bomba,bomba,bomba,manter,plural regular,bomba
+Desagradável,bomba,chen_traduzido,bombo,flexao,15,bombo,bomba,bomba,bomba,manter,gênero oposto; lema do spaCy 'bombo' não existe no corpus,bomba
+Desagradável,bomba,chen_traduzido,bombos,flexao,9,bombo,bomba,bomba,bomba,manter,gênero oposto; lema em contexto 'bombo',bomba
+Desagradável,cafajeste,frases_lopes,cafajeste,base,113,cafajeste,cafajeste,cafajeste,cafajeste,manter,atributo da lista,cafajeste
+Desagradável,cafajeste,frases_lopes,cafajestes,flexao,10,cafajeste,cafajeste,cafajeste,cafajeste,manter,plural regular,cafajeste
+Desagradável,câncer,chen_traduzido,cancer,base,105,cancer,cancer,cancer,cancer,manter,atributo da lista,cancer
+Desagradável,castigo,frases_lopes,castigo,base,1441,castigo,castigo,castigo,castigo,manter,atributo da lista,castigo
+Desagradável,castigo,frases_lopes,castiga,flexao,184,castigar,castigo,castigo,castigo,descartar,forma verbal de 'castigar' (infinitivo atestado no corpus),castigo
+Desagradável,castigo,frases_lopes,castigas,flexao,3,castiga,castigo,castigo,castigo,manter,gênero oposto; lema em contexto 'castiga',castigo
+Desagradável,castigo,frases_lopes,castigos,flexao,37,castigo,castigo,castigo,castigo,manter,plural regular,castigo
+Desagradável,chato,frases_lopes,chatao,aumentativo,2,chatao,chato,chatao,chatao,manter,regra de aumentativo,chato
+Desagradável,chato,frases_lopes,chatona,aumentativo,2,chatona,chato,chatao,chatao,manter,regra de aumentativo,chato
+Desagradável,chato,frases_lopes,chato,base,498,chato,chato,chato,chato,manter,atributo da lista,chato
+Desagradável,chato,frases_lopes,chatinha,diminutivo,5,chatinher,chato,chatinho,chatinho,manter,regra de diminutivo,chato
+Desagradável,chato,frases_lopes,chatinho,diminutivo,3,chatinho,chato,chatinho,chatinho,manter,regra de diminutivo,chato
+Desagradável,chato,frases_lopes,chata,flexao,164,chato,chato,chato,chato,manter,gênero oposto; lema em contexto 'chato',chato
+Desagradável,chato,frases_lopes,chatas,flexao,9,chato,chato,chato,chato,manter,gênero oposto; lema em contexto 'chato',chato
+Desagradável,chato,frases_lopes,chatos,flexao,24,chato,chato,chato,chato,manter,plural regular,chato
+Desagradável,chato,frases_lopes,chatissima,superlativo,1,chatissimo,chato,chatissimo,chatissimo,manter,regra de superlativo,chato
+Desagradável,chifrudo,frases_lopes,chifrudao,aumentativo,3,chifrudao,chifrudo,chifrudao,chifrudao,manter,regra de aumentativo,chifrudo
+Desagradável,chifrudo,frases_lopes,chifrudo,base,79,chifrudo,chifrudo,chifrudo,chifrudo,manter,atributo da lista,chifrudo
+Desagradável,chifrudo,frases_lopes,chifrudinho,diminutivo,1,chifrudinho,chifrudo,chifrudinho,chifrudinho,manter,regra de diminutivo,chifrudo
+Desagradável,chifrudo,frases_lopes,chifruda,flexao,17,chifruda,chifrudo,chifrudo,chifrudo,manter,gênero oposto; lema do spaCy 'chifruda' não existe no corpus,chifrudo
+Desagradável,chifrudo,frases_lopes,chifrudos,flexao,1,chifrur,chifrudo,chifrudo,chifrudo,manter,plural regular,chifrudo
+Desagradável,ciumenta,frases_lopes,ciumenta,base,104,ciumento,ciumenta,ciumenta,ciumenta,manter,atributo da lista,ciumenta
+Desagradável,ciumenta,frases_lopes,ciumentas,flexao,5,ciumenta,ciumenta,ciumenta,ciumenta,manter,plural regular,ciumenta
+Desagradável,ciumenta,frases_lopes,ciumento,flexao,141,ciumento,ciumenta,ciumenta,ciumenta,manter,gênero oposto; lema do spaCy 'ciumento' não existe no corpus,ciumenta
+Desagradável,ciumenta,frases_lopes,ciumentos,flexao,6,ciumento,ciumenta,ciumenta,ciumenta,manter,gênero oposto; lema em contexto 'ciumento',ciumenta
+Desagradável,colisão,chen_traduzido,colisao,base,53,colisao,colisao,colisao,colisao,manter,atributo da lista,colisao
+Desagradável,corno,frases_lopes,cornao,aumentativo,1,cornao,corno,cornao,cornao,manter,regra de aumentativo,corno
+Desagradável,corno,frases_lopes,corno,base,310,corno,corno,corno,corno,manter,atributo da lista,corno
+Desagradável,corno,frases_lopes,corna,flexao,4,corna,corno,corno,corno,manter,gênero oposto; lema do spaCy 'corna' não existe no corpus,corno
+Desagradável,corno,frases_lopes,cornos,flexao,12,corno,corno,corno,corno,manter,plural regular,corno
+Desagradável,crime,frases_lopes,crime,base,1838,crime,crime,crime,crime,manter,atributo da lista,crime
+Desagradável,crime,frases_lopes,crimes,flexao,84,crime,crime,crime,crime,manter,plural regular,crime
+Desagradável,desastre,chen_traduzido,desastre,base,72,desastre,desastre,desastre,desastre,manter,atributo da lista,desastre
+Desagradável,desastre,chen_traduzido,desastres,flexao,13,desastr,desastre,desastre,desastre,manter,plural regular,desastre
+Desagradável,divórcio,chen_traduzido,divorcio,base,66,divorcio,divorcio,divorcio,divorcio,manter,atributo da lista,divorcio
+Desagradável,divórcio,chen_traduzido,divorcia,flexao,1,divorciar,divorcio,divorcio,divorcio,descartar,forma verbal de 'divorciar' (infinitivo atestado no corpus),divorcio
+Desagradável,divórcio,chen_traduzido,divorcios,flexao,2,divorcio,divorcio,divorcio,divorcio,manter,plural regular,divorcio
+Desagradável,doença,chen_traduzido,doenca,base,571,doenca,doenca,doenca,doenca,manter,atributo da lista,doenca
+Desagradável,doença,chen_traduzido,doencas,flexao,91,doenca,doenca,doenca,doenca,manter,plural regular,doenca
+Desagradável,droga,frases_lopes,droga,base,715,droga,droga,droga,droga,manter,atributo da lista,droga
+Desagradável,droga,frases_lopes,droguinha,diminutivo,16,droguir,droga,droguinho,droguinho,manter,regra de diminutivo,droga
+Desagradável,droga,frases_lopes,drogas,flexao,405,droga,droga,droga,droga,manter,plural regular,droga
+Desagradável,droga,frases_lopes,drogo,flexao,5,drogo,droga,droga,droga,manter,gênero oposto; lema do spaCy 'drogo' não existe no corpus,droga
+Desagradável,errado,frases_lopes,errado,base,3584,errar,errado,errado,errado,manter,atributo da lista,errado
+Desagradável,errado,frases_lopes,errada,flexao,1042,errar,errado,errado,errado,manter,particípio/adjetivo; spaCy sugeriu 'errar',errado
+Desagradável,errado,frases_lopes,erradas,flexao,93,errar,errado,errado,errado,manter,plural do gênero oposto; segue 'errada',errado
+Desagradável,errado,frases_lopes,errados,flexao,76,errar,errado,errado,errado,manter,plural regular,errado
+Desagradável,errado,frases_lopes,erradissimo,superlativo,8,erradissimo,errado,erradissimo,erradissimo,manter,regra de superlativo,errado
+Desagradável,fatal,frases_lopes,fatal,base,588,fatal,fatal,fatal,fatal,manter,atributo da lista,fatal
+Desagradável,fatal,frases_lopes,fatais,flexao,68,fatal,fatal,fatal,fatal,manter,plural regular,fatal
+Desagradável,fedor,chen_traduzido,fedor,base,16,fedor,fedor,fedor,fedor,manter,atributo da lista,fedor
+Desagradável,fedor,chen_traduzido,fedores,flexao,1,fedor,fedor,fedor,fedor,manter,plural regular,fedor
+Desagradável,frustrado,frases_lopes,frustrado,base,37,frustrar,frustrado,frustrado,frustrado,manter,atributo da lista,frustrado
+Desagradável,frustrado,frases_lopes,frustrada,flexao,13,frustrar,frustrado,frustrado,frustrado,manter,particípio/adjetivo; spaCy sugeriu 'frustrar',frustrado
+Desagradável,frustrado,frases_lopes,frustradas,flexao,4,frustradas,frustrado,frustrado,frustrado,manter,plural do gênero oposto; segue 'frustrada',frustrado
+Desagradável,frustrado,frases_lopes,frustrados,flexao,20,frustrar,frustrado,frustrado,frustrado,manter,plural regular,frustrado
+Desagradável,fuleiro,frases_lopes,fuleiro,base,54,fuleiro,fuleiro,fuleiro,fuleiro,manter,atributo da lista,fuleiro
+Desagradável,fuleiro,frases_lopes,fuleira,flexao,4,fuleiro,fuleiro,fuleiro,fuleiro,manter,gênero oposto; lema em contexto 'fuleiro',fuleiro
+Desagradável,fúria,frases_lopes,furia,base,455,furia,furia,furia,furia,manter,atributo da lista,furia
+Desagradável,fúria,frases_lopes,furias,flexao,8,furia,furia,furia,furia,manter,plural regular,furia
+Desagradável,guerra,chen_traduzido,guerra,base,3617,guerra,guerra,guerra,guerra,manter,atributo da lista,guerra
+Desagradável,guerra,chen_traduzido,guerrinha,diminutivo,2,guerrinha,guerra,guerrinho,guerrinho,manter,regra de diminutivo,guerra
+Desagradável,guerra,chen_traduzido,guerrinhas,diminutivo,2,guerrinha,guerra,guerrinho,guerrinho,manter,regra de diminutivo,guerra
+Desagradável,guerra,chen_traduzido,guerras,flexao,301,guerra,guerra,guerra,guerra,manter,plural regular,guerra
+Desagradável,horrível,chen_traduzido,horrivel,base,88,horrivel,horrivel,horrivel,horrivel,manter,atributo da lista,horrivel
+Desagradável,horrível,chen_traduzido,horriveis,flexao,16,horrivel,horrivel,horrivel,horrivel,manter,plural regular,horrivel
+Desagradável,ladrão,frases_lopes,ladrao,base,1972,ladrao,ladrao,ladrao,ladrao,manter,atributo da lista,ladrao
+Desagradável,ladrão,frases_lopes,ladraozinho,diminutivo,4,ladraozinho,ladrao,ladrinho,ladrinho,manter,regra de diminutivo,ladrao
+Desagradável,ladrão,frases_lopes,ladroes,flexao,120,ladrao,ladrao,ladrao,ladrao,manter,plural regular,ladrao
+Desagradável,luto,chen_traduzido,lutao,aumentativo,2,lutao,luto,lutao,lutao,manter,regra de aumentativo,luto
+Desagradável,luto,chen_traduzido,luto,base,646,luto,luto,luto,luto,manter,atributo da lista,luto
+Desagradável,luto,chen_traduzido,lutinha,diminutivo,1,lutinha,luto,lutinho,lutinho,manter,regra de diminutivo,luto
+Desagradável,luto,chen_traduzido,luta,flexao,2342,luta,luto,luto,luto,manter,gênero oposto; lema do spaCy 'luta' não existe no corpus,luto
+Desagradável,luto,chen_traduzido,lutas,flexao,185,luta,luto,luto,luto,manter,gênero oposto; lema em contexto 'luta',luto
+Desagradável,luto,chen_traduzido,lutos,flexao,1,luto,luto,luto,luto,manter,plural regular,luto
+Desagradável,mal,chen_traduzido,malao,aumentativo,4,malao,mal,malao,malao,manter,regra de aumentativo,mal
+Desagradável,mal,chen_traduzido,malona,aumentativo,3,malona,mal,malao,malao,manter,regra de aumentativo,mal
+Desagradável,mal,chen_traduzido,malzao,aumentativo,1,malzao,mal,malao,malao,manter,regra de aumentativo,mal
+Desagradável,mal,chen_traduzido,mal,base,12824,mal,mal,mal,mal,manter,atributo da lista,mal
+Desagradável,mal,chen_traduzido,malinha,diminutivo,1,malinha,mal,malinho,malinho,manter,regra de diminutivo,mal
+Desagradável,mal,chen_traduzido,mais,flexao,121060,mais,mal,mal,mal,manter,plural regular,mal
+Desagradável,mal,chen_traduzido,malissima,superlativo,1,malissimo,mal,malissimo,malissimo,manter,regra de superlativo,mal
+Desagradável,malandro,frases_lopes,malandrao,aumentativo,49,malandr,malandro,malandrao,malandrao,manter,regra de aumentativo,malandro
+Desagradável,malandro,frases_lopes,malandroes,aumentativo,1,malandrao,malandro,malandrao,malandrao,manter,regra de aumentativo,malandro
+Desagradável,malandro,frases_lopes,malandrona,aumentativo,6,malandrona,malandro,malandrao,malandrao,manter,regra de aumentativo,malandro
+Desagradável,malandro,frases_lopes,malandro,base,1962,malandro,malandro,malandro,malandro,manter,atributo da lista,malandro
+Desagradável,malandro,frases_lopes,malandrinha,diminutivo,32,malandrinha,malandro,malandrinho,malandrinho,manter,regra de diminutivo,malandro
+Desagradável,malandro,frases_lopes,malandrinho,diminutivo,9,malandrinho,malandro,malandrinho,malandrinho,manter,regra de diminutivo,malandro
+Desagradável,malandro,frases_lopes,malandrinhos,diminutivo,1,malandrinho,malandro,malandrinho,malandrinho,manter,regra de diminutivo,malandro
+Desagradável,malandro,frases_lopes,malandra,flexao,99,malandra,malandro,malandro,malandro,manter,gênero oposto; lema do spaCy 'malandra' não existe no corpus,malandro
+Desagradável,malandro,frases_lopes,malandras,flexao,2,malandra,malandro,malandro,malandro,manter,gênero oposto; lema em contexto 'malandra',malandro
+Desagradável,malandro,frases_lopes,malandros,flexao,63,malandro,malandro,malandro,malandro,manter,plural regular,malandro
+Desagradável,maloqueiro,frases_lopes,maloqueiro,base,336,maloqueiro,maloqueiro,maloqueiro,maloqueiro,manter,atributo da lista,maloqueiro
+Desagradável,maloqueiro,frases_lopes,maloqueira,flexao,33,maloqueira,maloqueiro,maloqueiro,maloqueiro,manter,gênero oposto; lema do spaCy 'maloqueira' não existe no corpus,maloqueiro
+Desagradável,maloqueiro,frases_lopes,maloqueiros,flexao,20,maloqueiro,maloqueiro,maloqueiro,maloqueiro,manter,plural regular,maloqueiro
+Desagradável,malvada,frases_lopes,malvadao,aumentativo,12,malvadao,malvada,malvadao,malvadao,manter,regra de aumentativo,malvada
+Desagradável,malvada,frases_lopes,malvadona,aumentativo,6,malvadona,malvada,malvadao,malvadao,manter,regra de aumentativo,malvada
+Desagradável,malvada,frases_lopes,malvada,base,323,malvar,malvada,malvada,malvada,manter,atributo da lista,malvada
+Desagradável,malvada,frases_lopes,malvadinha,diminutivo,2,malvadinha,malvada,malvadinho,malvadinho,manter,regra de diminutivo,malvada
+Desagradável,malvada,frases_lopes,malvadas,flexao,16,malvar,malvada,malvada,malvada,manter,plural regular,malvada
+Desagradável,malvada,frases_lopes,malvado,flexao,210,malvar,malvada,malvada,malvada,manter,gênero oposto; lema do spaCy 'malvar' não existe no corpus,malvada
+Desagradável,malvada,frases_lopes,malvados,flexao,15,malvado,malvada,malvada,malvada,manter,gênero oposto; lema em contexto 'malvado',malvada
+Desagradável,mandona,frases_lopes,mandona,base,28,mandonar,mandona,mandona,mandona,manter,atributo da lista,mandona
+Desagradável,mandona,frases_lopes,mandonas,flexao,1,mandona,mandona,mandona,mandona,manter,plural regular,mandona
+Desagradável,manhosa,frases_lopes,manhosa,base,90,manhoso,manhosa,manhosa,manhosa,manter,atributo da lista,manhosa
+Desagradável,manhosa,frases_lopes,manhosinha,diminutivo,1,manhosinha,manhosa,manhosinho,manhosinho,manter,regra de diminutivo,manhosa
+Desagradável,manhosa,frases_lopes,manhosinho,diminutivo,2,manhosinho,manhosa,manhosinho,manhosinho,manter,regra de diminutivo,manhosa
+Desagradável,manhosa,frases_lopes,manhosas,flexao,2,manhoso,manhosa,manhosa,manhosa,manter,plural regular,manhosa
+Desagradável,manhosa,frases_lopes,manhoso,flexao,109,manhoso,manhosa,manhosa,manhosa,manter,gênero oposto; lema do spaCy 'manhoso' não existe no corpus,manhosa
+Desagradável,matar,chen_traduzido,matar,base,3591,matar,matar,matar,matar,manter,atributo da lista,matar
+Desagradável,matar,chen_traduzido,mata,flexao_verbal,3830,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matada,flexao_verbal,10,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matado,flexao_verbal,51,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matados,flexao_verbal,1,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matam,flexao_verbal,216,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matando,flexao_verbal,866,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matara,flexao_verbal,8,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,mataram,flexao_verbal,145,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matarao,flexao_verbal,3,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matarem,flexao_verbal,5,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matares,flexao_verbal,3,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,mataria,flexao_verbal,42,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matariam,flexao_verbal,9,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matasse,flexao_verbal,31,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matassem,flexao_verbal,4,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matava,flexao_verbal,92,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matavam,flexao_verbal,8,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matei,flexao_verbal,346,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matem,flexao_verbal,15,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,matou,flexao_verbal,677,matar,matar,matar,matar,manter,lema do spaCy em contexto = infinitivo,matar
+Desagradável,matar,chen_traduzido,morto,flexao_verbal,1081,matar,matar,matar,matar,descartar,"lema do spaCy = infinitivo, mas não começa pelo radical",matar
+Desagradável,mau,chen_traduzido,mau,base,1250,mau,mau,mau,mau,manter,atributo da lista,mau
+Desagradável,mau,chen_traduzido,mauzinho,diminutivo,2,mauzinho,mau,mauinho,mauinho,manter,regra de diminutivo,mau
+Desagradável,mau,chen_traduzido,maus,flexao,256,mau,mau,mau,mau,manter,plural regular,mau
+Desagradável,mentira,frases_lopes,mentirao,aumentativo,3,mentir,mentira,mentirao,mentirao,manter,regra de aumentativo,mentira
+Desagradável,mentira,frases_lopes,mentira,base,2244,mentira,mentira,mentira,mentira,manter,atributo da lista,mentira
+Desagradável,mentira,frases_lopes,mentirinha,diminutivo,29,mentirinha,mentira,mentirinho,mentirinho,manter,regra de diminutivo,mentira
+Desagradável,mentira,frases_lopes,mentirinhas,diminutivo,3,mentirinha,mentira,mentirinho,mentirinho,manter,regra de diminutivo,mentira
+Desagradável,mentira,frases_lopes,mentiras,flexao,997,mentira,mentira,mentira,mentira,manter,plural regular,mentira
+Desagradável,morrer,frases_lopes,morrer,base,6282,morrer,morrer,morrer,morrer,manter,atributo da lista,morrer
+Desagradável,morrer,frases_lopes,morre,flexao_verbal,1852,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrendo,flexao_verbal,1967,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrera,flexao_verbal,66,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morreram,flexao_verbal,180,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrerao,flexao_verbal,15,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrerem,flexao_verbal,12,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morreremos,flexao_verbal,7,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morreres,flexao_verbal,7,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morreria,flexao_verbal,88,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrermos,flexao_verbal,1,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morresse,flexao_verbal,70,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morressem,flexao_verbal,4,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morreu,flexao_verbal,2856,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morria,flexao_verbal,143,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morriam,flexao_verbal,7,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrida,flexao_verbal,3,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morrer,frases_lopes,morrido,flexao_verbal,86,morrer,morrer,morrer,morrer,manter,lema do spaCy em contexto = infinitivo,morrer
+Desagradável,morte,chen_traduzido,mortao,aumentativo,2,mortao,morte,mortao,mortao,manter,regra de aumentativo,morte
+Desagradável,morte,chen_traduzido,morte,base,3853,morte,morte,morte,morte,manter,atributo da lista,morte
+Desagradável,morte,chen_traduzido,mortinha,diminutivo,1,mortinha,morte,mortinho,mortinho,manter,regra de diminutivo,morte
+Desagradável,morte,chen_traduzido,mortes,flexao,95,morte,morte,morte,morte,manter,plural regular,morte
+Desagradável,nojento,chen_traduzido,nojento,base,50,nojento,nojento,nojento,nojento,manter,atributo da lista,nojento
+Desagradável,nojento,chen_traduzido,nojenta,flexao,25,nojentar,nojento,nojento,nojento,manter,gênero oposto; lema do spaCy 'nojentar' não existe no corpus,nojento
+Desagradável,nojento,chen_traduzido,nojentas,flexao,1,nojento,nojento,nojento,nojento,manter,gênero oposto; lema em contexto 'nojento',nojento
+Desagradável,nojento,chen_traduzido,nojentos,flexao,4,nojento,nojento,nojento,nojento,manter,plural regular,nojento
+Desagradável,ódio,chen_traduzido,odio,base,1699,odio,odio,odio,odio,manter,atributo da lista,odio
+Desagradável,ódio,chen_traduzido,odia,flexao,3,odia,odio,odio,odio,manter,gênero oposto; lema do spaCy 'odia' não existe no corpus,odio
+Desagradável,ódio,chen_traduzido,odios,flexao,12,odio,odio,odio,odio,manter,plural regular,odio
+Desagradável,péssimo,chen_traduzido,pessimo,base,20,pessimo,pessimo,pessimo,pessimo,manter,atributo da lista,pessimo
+Desagradável,péssimo,chen_traduzido,pessima,flexao,12,pessimo,pessimo,pessimo,pessimo,manter,gênero oposto; lema em contexto 'pessimo',pessimo
+Desagradável,péssimo,chen_traduzido,pessimas,flexao,2,pessima,pessimo,pessimo,pessimo,manter,gênero oposto; lema em contexto 'pessima',pessimo
+Desagradável,piriguete,frases_lopes,piriguete,base,178,piriguete,piriguete,piriguete,piriguete,manter,atributo da lista,piriguete
+Desagradável,piriguete,frases_lopes,piriguetes,flexao,25,piriguete,piriguete,piriguete,piriguete,manter,plural regular,piriguete
+Desagradável,pobreza,chen_traduzido,pobreza,base,405,pobreza,pobreza,pobreza,pobreza,manter,atributo da lista,pobreza
+Desagradável,pobreza,chen_traduzido,pobrezinha,diminutivo,63,pobrezinho,pobreza,pobrezinho,pobrezinho,manter,regra de diminutivo,pobreza
+Desagradável,pobreza,chen_traduzido,pobrezinhas,diminutivo,2,pobrezinha,pobreza,pobrezinho,pobrezinho,manter,regra de diminutivo,pobreza
+Desagradável,pobreza,chen_traduzido,pobrezinho,diminutivo,70,pobrezinho,pobreza,pobrezinho,pobrezinho,manter,regra de diminutivo,pobreza
+Desagradável,pobreza,chen_traduzido,pobrezinhos,diminutivo,4,pobrezinho,pobreza,pobrezinho,pobrezinho,manter,regra de diminutivo,pobreza
+Desagradável,pobreza,chen_traduzido,pobrezas,flexao,2,pobreza,pobreza,pobreza,pobreza,manter,plural regular,pobreza
+Desagradável,podre,chen_traduzido,podrao,aumentativo,9,podrao,podre,podrao,podrao,manter,regra de aumentativo,podre
+Desagradável,podre,chen_traduzido,podre,base,239,podre,podre,podre,podre,manter,atributo da lista,podre
+Desagradável,podre,chen_traduzido,podres,flexao,48,podre,podre,podre,podre,manter,plural regular,podre
+Desagradável,poluir,chen_traduzido,poluir,base,13,poluir,poluir,poluir,poluir,manter,atributo da lista,poluir
+Desagradável,prisão,chen_traduzido,prisao,base,860,prisao,prisao,prisao,prisao,manter,atributo da lista,prisao
+Desagradável,prisão,chen_traduzido,prisoes,flexao,47,prisao,prisao,prisao,prisao,manter,plural regular,prisao
+Desagradável,problema,frases_lopes,problemao,aumentativo,6,problemao,problema,problemao,problemao,manter,regra de aumentativo,problema
+Desagradável,problema,frases_lopes,problema,base,2567,problema,problema,problema,problema,manter,atributo da lista,problema
+Desagradável,problema,frases_lopes,probleminha,diminutivo,12,probleminha,problema,probleminho,probleminho,manter,regra de diminutivo,problema
+Desagradável,problema,frases_lopes,probleminhas,diminutivo,1,probleminha,problema,probleminho,probleminho,manter,regra de diminutivo,problema
+Desagradável,problema,frases_lopes,problemas,flexao,1312,problema,problema,problema,problema,manter,plural regular,problema
+Desagradável,puta,frases_lopes,putao,aumentativo,58,putao,puta,putao,putao,manter,regra de aumentativo,puta
+Desagradável,puta,frases_lopes,putoes,aumentativo,1,putao,puta,putao,putao,manter,regra de aumentativo,puta
+Desagradável,puta,frases_lopes,putona,aumentativo,9,putonar,puta,putao,putao,manter,regra de aumentativo,puta
+Desagradável,puta,frases_lopes,puta,base,2056,puta,puta,puta,puta,manter,atributo da lista,puta
+Desagradável,puta,frases_lopes,putinha,diminutivo,43,putinha,puta,putinho,putinho,manter,regra de diminutivo,puta
+Desagradável,puta,frases_lopes,putinhas,diminutivo,3,putinha,puta,putinho,putinho,manter,regra de diminutivo,puta
+Desagradável,puta,frases_lopes,putinho,diminutivo,6,putinho,puta,putinho,putinho,manter,regra de diminutivo,puta
+Desagradável,puta,frases_lopes,putas,flexao,139,puta,puta,puta,puta,manter,plural regular,puta
+Desagradável,puta,frases_lopes,puto,flexao,289,puto,puta,puta,puta,manter,gênero oposto; lema do spaCy 'puto' não existe no corpus,puta
+Desagradável,puta,frases_lopes,putos,flexao,59,puto,puta,puta,puta,manter,gênero oposto; lema em contexto 'puto',puta
+Desagradável,racista,frases_lopes,racista,base,70,racista,racista,racista,racista,manter,atributo da lista,racista
+Desagradável,racista,frases_lopes,racistas,flexao,31,racista,racista,racista,racista,manter,plural regular,racista
+Desagradável,ruim,frases_lopes,ruim,base,3084,ruim,ruim,ruim,ruim,manter,atributo da lista,ruim
+Desagradável,ruim,frases_lopes,ruins,flexao,176,ruim,ruim,ruim,ruim,manter,plural regular,ruim
+Desagradável,safado,frases_lopes,safadao,aumentativo,111,safadao,safado,safadao,safadao,manter,regra de aumentativo,safado
+Desagradável,safado,frases_lopes,safadona,aumentativo,18,safadonar,safado,safadao,safadao,manter,regra de aumentativo,safado
+Desagradável,safado,frases_lopes,safado,base,771,safar,safado,safado,safado,manter,atributo da lista,safado
+Desagradável,safado,frases_lopes,safadinha,diminutivo,146,safadinha,safado,safadinho,safadinho,manter,regra de diminutivo,safado
+Desagradável,safado,frases_lopes,safadinhas,diminutivo,12,safadinha,safado,safadinho,safadinho,manter,regra de diminutivo,safado
+Desagradável,safado,frases_lopes,safadinho,diminutivo,137,safadinho,safado,safadinho,safadinho,manter,regra de diminutivo,safado
+Desagradável,safado,frases_lopes,safada,flexao,548,safar,safado,safado,safado,manter,particípio/adjetivo; spaCy sugeriu 'safar',safado
+Desagradável,safado,frases_lopes,safadas,flexao,31,safada,safado,safado,safado,manter,gênero oposto; lema em contexto 'safada',safado
+Desagradável,safado,frases_lopes,safados,flexao,40,safar,safado,safado,safado,manter,plural regular,safado
+Desagradável,sofrer,frases_lopes,sofrer,base,8367,sofrer,sofrer,sofrer,sofrer,manter,atributo da lista,sofrer
+Desagradável,sofrer,frases_lopes,sofre,flexao_verbal,1626,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrem,flexao_verbal,104,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrendo,flexao_verbal,3037,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrera,flexao_verbal,14,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofreram,flexao_verbal,38,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrerao,flexao_verbal,2,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrerei,flexao_verbal,39,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrerem,flexao_verbal,3,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofreres,flexao_verbal,5,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofreria,flexao_verbal,45,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofreriam,flexao_verbal,1,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofresse,flexao_verbal,21,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofreu,flexao_verbal,701,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofria,flexao_verbal,197,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrida,flexao_verbal,311,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofrido,flexao_verbal,394,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrer,frases_lopes,sofridos,flexao_verbal,30,sofrer,sofrer,sofrer,sofrer,manter,lema do spaCy em contexto = infinitivo,sofrer
+Desagradável,sofrimento,frases_lopes,sofrimento,base,1916,sofrimento,sofrimento,sofrimento,sofrimento,manter,atributo da lista,sofrimento
+Desagradável,sofrimento,frases_lopes,sofrimentos,flexao,112,sofrimento,sofrimento,sofrimento,sofrimento,manter,plural regular,sofrimento
+Desagradável,solidão,frases_lopes,solidao,base,10336,solidao,solidao,solidao,solidao,manter,atributo da lista,solidao
+Desagradável,solidão,frases_lopes,solidoes,flexao,23,solidao,solidao,solidao,solidao,manter,plural regular,solidao
+Desagradável,sujeira,chen_traduzido,sujeira,base,232,sujeira,sujeira,sujeira,sujeira,manter,atributo da lista,sujeira
+Desagradável,sujeira,chen_traduzido,sujeiras,flexao,10,sujeira,sujeira,sujeira,sujeira,manter,plural regular,sujeira
+Desagradável,sujeira,chen_traduzido,sujeiro,flexao,1,sujeiro,sujeira,sujeira,sujeira,manter,gênero oposto; lema do spaCy 'sujeiro' não existe no corpus,sujeira
+Desagradável,terrível,chen_traduzido,terrivel,base,255,terrivel,terrivel,terrivel,terrivel,manter,atributo da lista,terrivel
+Desagradável,terrível,chen_traduzido,terriveis,flexao,24,terrivel,terrivel,terrivel,terrivel,manter,plural regular,terrivel
+Desagradável,tormento,frases_lopes,tormentao,aumentativo,1,tormentao,tormento,tormentao,tormentao,manter,regra de aumentativo,tormento
+Desagradável,tormento,frases_lopes,tormento,base,575,tormento,tormento,tormento,tormento,manter,atributo da lista,tormento
+Desagradável,tormento,frases_lopes,tormenta,flexao,95,tormenta,tormento,tormento,tormento,manter,gênero oposto; lema do spaCy 'tormenta' não existe no corpus,tormento
+Desagradável,tormento,frases_lopes,tormentas,flexao,23,tormenta,tormento,tormento,tormento,manter,gênero oposto; lema em contexto 'tormenta',tormento
+Desagradável,tormento,frases_lopes,tormentos,flexao,61,tormento,tormento,tormento,tormento,manter,plural regular,tormento
+Desagradável,traficante,frases_lopes,traficante,base,195,traficante,traficante,traficante,traficante,manter,atributo da lista,traficante
+Desagradável,traficante,frases_lopes,traficantes,flexao,41,traficante,traficante,traficante,traficante,manter,plural regular,traficante
+Desagradável,tragédia,chen_traduzido,tragedia,base,159,tragedia,tragedia,tragedia,tragedia,manter,atributo da lista,tragedia
+Desagradável,tragédia,chen_traduzido,tragedias,flexao,28,tragedia,tragedia,tragedia,tragedia,manter,plural regular,tragedia
+Desagradável,tristeza,frases_lopes,tristezao,aumentativo,10,tristezao,tristeza,tristezao,tristezao,manter,regra de aumentativo,tristeza
+Desagradável,tristeza,frases_lopes,tristeza,base,5636,tristeza,tristeza,tristeza,tristeza,manter,atributo da lista,tristeza
+Desagradável,tristeza,frases_lopes,tristezas,flexao,301,tristeza,tristeza,tristeza,tristeza,manter,plural regular,tristeza
+Desagradável,vagabundo,frases_lopes,vagabundao,aumentativo,1,vagabundao,vagabundo,vagabundao,vagabundao,manter,regra de aumentativo,vagabundo
+Desagradável,vagabundo,frases_lopes,vagabundo,base,1816,vagabur,vagabundo,vagabundo,vagabundo,manter,atributo da lista,vagabundo
+Desagradável,vagabundo,frases_lopes,vagabunda,flexao,158,vagabunda,vagabundo,vagabundo,vagabundo,manter,gênero oposto; lema do spaCy 'vagabunda' não existe no corpus,vagabundo
+Desagradável,vagabundo,frases_lopes,vagabundas,flexao,25,vagabunda,vagabundo,vagabundo,vagabundo,manter,gênero oposto; lema em contexto 'vagabunda',vagabundo
+Desagradável,vagabundo,frases_lopes,vagabundos,flexao,118,vagabundo,vagabundo,vagabundo,vagabundo,manter,plural regular,vagabundo
+Desagradável,vagabundo,frases_lopes,vagabundissimo,superlativo,1,vagabundissimo,vagabundo,vagabundissimo,vagabundissimo,manter,regra de superlativo,vagabundo
+Desagradável,veneno,chen_traduzido,veneno,base,1687,veneno,veneno,veneno,veneno,manter,atributo da lista,veneno
+Desagradável,veneno,chen_traduzido,venenos,flexao,46,veneno,veneno,veneno,veneno,manter,plural regular,veneno
+Desagradável,vômito,chen_traduzido,vomito,base,29,vomito,vomito,vomito,vomito,manter,atributo da lista,vomito
+Desagradável,vômito,chen_traduzido,vomita,flexao,21,vomitar,vomito,vomito,vomito,descartar,forma verbal de 'vomitar' (infinitivo atestado no corpus),vomito
+Desagradável,vômito,chen_traduzido,vomitos,flexao,1,vomito,vomito,vomito,vomito,manter,plural regular,vomito
+Desagradável,vulgar,frases_lopes,vulgar,base,234,vulgar,vulgar,vulgar,vulgar,manter,atributo da lista,vulgar
+Desagradável,vulgar,frases_lopes,vulgares,flexao,29,vulgar,vulgar,vulgar,vulgar,manter,plural regular,vulgar
+Força,afirmar,chen_traduzido,afirmar,base,103,afirmar,afirmar,afirmar,afirmar,manter,atributo da lista,afirmar
+Força,afirmar,chen_traduzido,afirma,flexao_verbal,43,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmado,flexao_verbal,3,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmados,flexao_verbal,3,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmam,flexao_verbal,10,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmamos,flexao_verbal,1,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmando,flexao_verbal,12,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmaram,flexao_verbal,1,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmaria,flexao_verbal,3,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmava,flexao_verbal,5,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmavam,flexao_verbal,1,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirme,flexao_verbal,5,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,afirmar,chen_traduzido,afirmou,flexao_verbal,15,afirmar,afirmar,afirmar,afirmar,manter,lema do spaCy em contexto = infinitivo,afirmar
+Força,alto,chen_traduzido,altao,aumentativo,5,altao,alto,altao,altao,manter,regra de aumentativo,alto
+Força,alto,chen_traduzido,altona,aumentativo,2,altonar,alto,altao,altao,manter,regra de aumentativo,alto
+Força,alto,chen_traduzido,alto,base,4579,alto,alto,alto,alto,manter,atributo da lista,alto
+Força,alto,chen_traduzido,altinha,diminutivo,9,altinhar,alto,altinho,altinho,manter,regra de diminutivo,alto
+Força,alto,chen_traduzido,altinho,diminutivo,3,altinho,alto,altinho,altinho,manter,regra de diminutivo,alto
+Força,alto,chen_traduzido,alta,flexao,936,alto,alto,alto,alto,manter,gênero oposto; lema em contexto 'alto',alto
+Força,alto,chen_traduzido,altas,flexao,208,alto,alto,alto,alto,manter,gênero oposto; lema em contexto 'alto',alto
+Força,alto,chen_traduzido,altos,flexao,225,alto,alto,alto,alto,manter,plural regular,alto
+Força,alto,chen_traduzido,altissimo,superlativo,21,altissimo,alto,altissimo,altissimo,manter,regra de superlativo,alto
+Força,campeão,frases_lopes,campeao,base,773,campeao,campeao,campeao,campeao,manter,atributo da lista,campeao
+Força,campeão,frases_lopes,campeoes,flexao,39,campeao,campeao,campeao,campeao,manter,plural regular,campeao
+Força,comandar,chen_traduzido,comandar,base,51,comandar,comandar,comandar,comandar,manter,atributo da lista,comandar
+Força,comandar,chen_traduzido,comanda,flexao_verbal,225,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandada,flexao_verbal,1,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandadas,flexao_verbal,1,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandado,flexao_verbal,13,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandados,flexao_verbal,3,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandam,flexao_verbal,13,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandando,flexao_verbal,59,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandaram,flexao_verbal,1,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandava,flexao_verbal,9,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,comandar,chen_traduzido,comandou,flexao_verbal,17,comandar,comandar,comandar,comandar,manter,lema do spaCy em contexto = infinitivo,comandar
+Força,confiança,frases_lopes,confianca,base,468,confianca,confianca,confianca,confianca,manter,atributo da lista,confianca
+Força,confiança,frases_lopes,confiancas,flexao,3,confianca,confianca,confianca,confianca,manter,plural regular,confianca
+Força,confiante,chen_traduzido,confiante,base,118,confiante,confiante,confiante,confiante,manter,atributo da lista,confiante
+Força,confiante,chen_traduzido,confiantes,flexao,5,confiante,confiante,confiante,confiante,manter,plural regular,confiante
+Força,coragem,frases_lopes,coragem,base,2454,coragem,coragem,coragem,coragem,manter,atributo da lista,coragem
+Força,coragem,frases_lopes,coragens,flexao,6,coragem,coragem,coragem,coragem,manter,plural regular,coragem
+Força,destemido,frases_lopes,destemidao,aumentativo,1,destemidar,destemido,destemidao,destemidao,manter,regra de aumentativo,destemido
+Força,destemido,frases_lopes,destemido,base,92,destemir,destemido,destemido,destemido,manter,atributo da lista,destemido
+Força,destemido,frases_lopes,destemida,flexao,14,destemida,destemido,destemido,destemido,manter,gênero oposto; lema do spaCy 'destemida' não existe no corpus,destemido
+Força,destemido,frases_lopes,destemidos,flexao,8,destemir,destemido,destemido,destemido,manter,plural regular,destemido
+Força,dominar,chen_traduzido,dominar,base,572,dominar,dominar,dominar,dominar,manter,atributo da lista,dominar
+Força,dominar,chen_traduzido,domina,flexao_verbal,687,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominada,flexao_verbal,65,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominadas,flexao_verbal,2,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominado,flexao_verbal,223,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominados,flexao_verbal,14,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominam,flexao_verbal,34,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominando,flexao_verbal,86,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominara,flexao_verbal,4,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominaram,flexao_verbal,3,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominarao,flexao_verbal,1,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominaria,flexao_verbal,2,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominasse,flexao_verbal,9,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominassem,flexao_verbal,2,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominava,flexao_verbal,22,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominavam,flexao_verbal,3,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,domine,flexao_verbal,28,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominei,flexao_verbal,25,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominem,flexao_verbal,1,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,dominar,chen_traduzido,dominou,flexao_verbal,277,dominar,dominar,dominar,dominar,manter,lema do spaCy em contexto = infinitivo,dominar
+Força,forte,chen_traduzido,fortao,aumentativo,17,fortao,forte,fortao,fortao,manter,regra de aumentativo,forte
+Força,forte,chen_traduzido,forte,base,7380,forte,forte,forte,forte,manter,atributo da lista,forte
+Força,forte,chen_traduzido,fortinha,diminutivo,3,fortinha,forte,fortinho,fortinho,manter,regra de diminutivo,forte
+Força,forte,chen_traduzido,fortinho,diminutivo,3,fortinho,forte,fortinho,fortinho,manter,regra de diminutivo,forte
+Força,forte,chen_traduzido,fortes,flexao,403,forte,forte,forte,forte,manter,plural regular,forte
+Força,grito,chen_traduzido,gritao,aumentativo,28,gritao,grito,gritao,gritao,manter,regra de aumentativo,grito
+Força,grito,chen_traduzido,grito,base,2249,grito,grito,grito,grito,manter,atributo da lista,grito
+Força,grito,chen_traduzido,gritinho,diminutivo,41,gritinho,grito,gritinho,gritinho,manter,regra de diminutivo,grito
+Força,grito,chen_traduzido,gritinhos,diminutivo,1,gritinho,grito,gritinho,gritinho,manter,regra de diminutivo,grito
+Força,grito,chen_traduzido,grita,flexao,1353,gritar,grito,grito,grito,descartar,forma verbal de 'gritar' (infinitivo atestado no corpus),grito
+Força,grito,chen_traduzido,gritas,flexao,13,grita,grito,grito,grito,manter,gênero oposto; lema em contexto 'grita',grito
+Força,grito,chen_traduzido,gritos,flexao,384,grito,grito,grito,grito,manter,plural regular,grito
+Força,guerreiro,frases_lopes,guerreiro,base,1362,guerreiro,guerreiro,guerreiro,guerreiro,manter,atributo da lista,guerreiro
+Força,guerreiro,frases_lopes,guerreira,flexao,257,guerreira,guerreiro,guerreiro,guerreiro,manter,gênero oposto; lema do spaCy 'guerreira' não existe no corpus,guerreiro
+Força,guerreiro,frases_lopes,guerreiras,flexao,19,guerreira,guerreiro,guerreiro,guerreiro,manter,gênero oposto; lema em contexto 'guerreira',guerreiro
+Força,guerreiro,frases_lopes,guerreiros,flexao,347,guerreiro,guerreiro,guerreiro,guerreiro,manter,plural regular,guerreiro
+Força,herói,frases_lopes,heroi,base,910,heroi,heroi,heroi,heroi,manter,atributo da lista,heroi
+Força,herói,frases_lopes,heroizinho,diminutivo,1,heroizinho,heroi,heroiinho,heroiinho,manter,regra de diminutivo,heroi
+Força,herói,frases_lopes,herois,flexao,255,heroi,heroi,heroi,heroi,manter,plural regular,heroi
+Força,invencível,frases_lopes,invencivel,base,46,invencivel,invencivel,invencivel,invencivel,manter,atributo da lista,invencivel
+Força,invencível,frases_lopes,invenciveis,flexao,21,invencivel,invencivel,invencivel,invencivel,manter,plural regular,invencivel
+Força,líder,chen_traduzido,lider,base,133,lider,lider,lider,lider,manter,atributo da lista,lider
+Força,líder,chen_traduzido,lideres,flexao,31,lider,lider,lider,lider,manter,plural regular,lider
+Força,liderança,chen_traduzido,lideranca,base,43,lideranca,lideranca,lideranca,lideranca,manter,atributo da lista,lideranca
+Força,ousadia,frases_lopes,ousadia,base,283,ousadia,ousadia,ousadia,ousadia,manter,atributo da lista,ousadia
+Força,ousado,chen_traduzido,ousado,base,53,ousar,ousado,ousado,ousado,manter,atributo da lista,ousado
+Força,ousado,chen_traduzido,ousada,flexao,22,ousar,ousado,ousado,ousado,manter,particípio/adjetivo; spaCy sugeriu 'ousar',ousado
+Força,ousado,chen_traduzido,ousadas,flexao,5,ousado,ousado,ousado,ousado,manter,gênero oposto; lema em contexto 'ousado',ousado
+Força,ousado,chen_traduzido,ousados,flexao,22,ousar,ousado,ousado,ousado,manter,plural regular,ousado
+Força,potência,chen_traduzido,potencia,base,123,potencia,potencia,potencia,potencia,manter,atributo da lista,potencia
+Força,potência,chen_traduzido,potencias,flexao,8,potencia,potencia,potencia,potencia,manter,plural regular,potencia
+Força,resistente,frases_lopes,resistente,base,44,resistente,resistente,resistente,resistente,manter,atributo da lista,resistente
+Força,resistente,frases_lopes,resistentes,flexao,7,resistente,resistente,resistente,resistente,manter,plural regular,resistente
+Força,valente,frases_lopes,valentao,aumentativo,134,valentao,valente,valentao,valentao,manter,regra de aumentativo,valente
+Força,valente,frases_lopes,valentoes,aumentativo,8,valentao,valente,valentao,valentao,manter,regra de aumentativo,valente
+Força,valente,frases_lopes,valentona,aumentativo,6,valentonar,valente,valentao,valentao,manter,regra de aumentativo,valente
+Força,valente,frases_lopes,valente,base,743,valente,valente,valente,valente,manter,atributo da lista,valente
+Força,valente,frases_lopes,valentes,flexao,39,valente,valente,valente,valente,manter,plural regular,valente
+Força,vencedor,chen_traduzido,vencedor,base,550,vencedor,vencedor,vencedor,vencedor,manter,atributo da lista,vencedor
+Força,vencedor,chen_traduzido,vencedora,flexao,9,vencedor,vencedor,vencedor,vencedor,manter,gênero oposto; lema em contexto 'vencedor',vencedor
+Força,vencedor,chen_traduzido,vencedoras,flexao,1,vencedora,vencedor,vencedor,vencedor,manter,gênero oposto; lema em contexto 'vencedora',vencedor
+Força,vencedor,chen_traduzido,vencedores,flexao,33,vencedor,vencedor,vencedor,vencedor,manter,plural regular,vencedor
+Força,vencer,chen_traduzido,vencer,base,2008,vencer,vencer,vencer,vencer,manter,atributo da lista,vencer
+Força,vencer,chen_traduzido,venca,flexao_verbal,63,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vence,flexao_verbal,447,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencem,flexao_verbal,9,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencendo,flexao_verbal,153,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencera,flexao_verbal,64,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,venceram,flexao_verbal,20,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencerao,flexao_verbal,3,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,venceres,flexao_verbal,1,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,venceria,flexao_verbal,10,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencermos,flexao_verbal,2,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencesse,flexao_verbal,2,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,venceu,flexao_verbal,535,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencia,flexao_verbal,18,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencida,flexao_verbal,101,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vencer,chen_traduzido,vencido,flexao_verbal,231,vencer,vencer,vencer,vencer,manter,lema do spaCy em contexto = infinitivo,vencer
+Força,vitória,chen_traduzido,vitoria,base,1638,vitoria,vitoria,vitoria,vitoria,manter,atributo da lista,vitoria
+Força,vitória,chen_traduzido,vitorias,flexao,193,vitoria,vitoria,vitoria,vitoria,manter,plural regular,vitoria
+Força,vitória,chen_traduzido,vitorio,flexao,5,vitorio,vitoria,vitoria,vitoria,descartar,gênero oposto; lema do spaCy 'vitorio' não existe no corpus; forma também é alvo,vitoria
+Fraqueza,carente,frases_lopes,carentao,aumentativo,1,carentao,carente,carentao,carentao,manter,regra de aumentativo,carente
+Fraqueza,carente,frases_lopes,carente,base,1116,carente,carente,carente,carente,manter,atributo da lista,carente
+Fraqueza,carente,frases_lopes,carentes,flexao,65,carente,carente,carente,carente,manter,plural regular,carente
+Fraqueza,ceder,chen_traduzido,ceder,base,146,ceder,ceder,ceder,ceder,manter,atributo da lista,ceder
+Fraqueza,ceder,chen_traduzido,cede,flexao_verbal,81,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,ceder,chen_traduzido,cedendo,flexao_verbal,22,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,ceder,chen_traduzido,cederam,flexao_verbal,3,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,ceder,chen_traduzido,cederia,flexao_verbal,3,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,ceder,chen_traduzido,cedessem,flexao_verbal,1,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,ceder,chen_traduzido,cedeu,flexao_verbal,32,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,ceder,chen_traduzido,cedido,flexao_verbal,2,ceder,ceder,ceder,ceder,manter,lema do spaCy em contexto = infinitivo,ceder
+Fraqueza,delicado,chen_traduzido,delicado,base,125,delicar,delicado,delicado,delicado,manter,atributo da lista,delicado
+Fraqueza,delicado,chen_traduzido,delicadinha,diminutivo,4,delicadinhar,delicado,delicadinho,delicadinho,manter,regra de diminutivo,delicado
+Fraqueza,delicado,chen_traduzido,delicadinho,diminutivo,4,delicadinho,delicado,delicadinho,delicadinho,manter,regra de diminutivo,delicado
+Fraqueza,delicado,chen_traduzido,delicada,flexao,140,delicado,delicado,delicado,delicado,manter,gênero oposto; lema em contexto 'delicado',delicado
+Fraqueza,delicado,chen_traduzido,delicadas,flexao,15,delicar,delicado,delicado,delicado,manter,plural do gênero oposto; segue 'delicada',delicado
+Fraqueza,delicado,chen_traduzido,delicados,flexao,16,delicar,delicado,delicado,delicado,manter,plural regular,delicado
+Fraqueza,fracasso,chen_traduzido,fracasso,base,486,fracasso,fracasso,fracasso,fracasso,manter,atributo da lista,fracasso
+Fraqueza,fracasso,chen_traduzido,fracassa,flexao,12,fracassar,fracasso,fracasso,fracasso,descartar,forma verbal de 'fracassar' (infinitivo atestado no corpus),fracasso
+Fraqueza,fracasso,chen_traduzido,fracassos,flexao,93,fracasso,fracasso,fracasso,fracasso,manter,plural regular,fracasso
+Fraqueza,fraco,chen_traduzido,fraco,base,991,fraco,fraco,fraco,fraco,manter,atributo da lista,fraco
+Fraqueza,fraco,chen_traduzido,fraquinha,diminutivo,4,fraquinha,fraco,fraquinho,fraquinho,manter,regra de diminutivo,fraco
+Fraqueza,fraco,chen_traduzido,fraquinho,diminutivo,12,fraquinho,fraco,fraquinho,fraquinho,manter,regra de diminutivo,fraco
+Fraqueza,fraco,chen_traduzido,fraca,flexao,336,fraco,fraco,fraco,fraco,manter,gênero oposto; lema em contexto 'fraco',fraco
+Fraqueza,fraco,chen_traduzido,fracas,flexao,38,fraco,fraco,fraco,fraco,manter,gênero oposto; lema em contexto 'fraco',fraco
+Fraqueza,fraco,chen_traduzido,fracos,flexao,166,fraco,fraco,fraco,fraco,manter,plural regular,fraco
+Fraqueza,frágil,chen_traduzido,fragil,base,461,fragil,fragil,fragil,fragil,manter,atributo da lista,fragil
+Fraqueza,fraqueza,chen_traduzido,fraqueza,base,216,fraqueza,fraqueza,fraqueza,fraqueza,manter,atributo da lista,fraqueza
+Fraqueza,fraqueza,chen_traduzido,fraquezas,flexao,29,fraqueza,fraqueza,fraqueza,fraqueza,manter,plural regular,fraqueza
+Fraqueza,fudido,frases_lopes,fudido,base,221,fudido,fudido,fudido,fudido,manter,atributo da lista,fudido
+Fraqueza,fudido,frases_lopes,fudida,flexao,26,fuder,fudido,fudido,fudido,manter,particípio/adjetivo; spaCy sugeriu 'fuder',fudido
+Fraqueza,fudido,frases_lopes,fudidas,flexao,3,fudir,fudido,fudido,fudido,manter,plural do gênero oposto; segue 'fudida',fudido
+Fraqueza,fudido,frases_lopes,fudidos,flexao,14,fudir,fudido,fudido,fudido,manter,plural regular,fudido
+Fraqueza,indefeso,frases_lopes,indefeso,base,53,indefeso,indefeso,indefeso,indefeso,manter,atributo da lista,indefeso
+Fraqueza,indefeso,frases_lopes,indefesa,flexao,48,indefeso,indefeso,indefeso,indefeso,manter,gênero oposto; lema em contexto 'indefeso',indefeso
+Fraqueza,indefeso,frases_lopes,indefesas,flexao,6,indefeso,indefeso,indefeso,indefeso,manter,gênero oposto; lema em contexto 'indefeso',indefeso
+Fraqueza,indefeso,frases_lopes,indefesos,flexao,8,indefeso,indefeso,indefeso,indefeso,manter,plural regular,indefeso
+Fraqueza,medo,chen_traduzido,medo,base,11985,medo,medo,medo,medo,manter,atributo da lista,medo
+Fraqueza,medo,chen_traduzido,medinho,diminutivo,13,medinho,medo,medinho,medinho,manter,regra de diminutivo,medo
+Fraqueza,medo,chen_traduzido,meda,flexao,3,meda,medo,medo,medo,manter,gênero oposto; lema do spaCy 'meda' não existe no corpus,medo
+Fraqueza,medo,chen_traduzido,medos,flexao,546,medo,medo,medo,medo,manter,plural regular,medo
+Fraqueza,perdedor,chen_traduzido,perdedor,base,108,perdedor,perdedor,perdedor,perdedor,manter,atributo da lista,perdedor
+Fraqueza,perdedor,chen_traduzido,perdedores,flexao,7,perdedor,perdedor,perdedor,perdedor,manter,plural regular,perdedor
+Fraqueza,perder,chen_traduzido,perder,base,8192,perder,perder,perder,perder,manter,atributo da lista,perder
+Fraqueza,perder,chen_traduzido,perde,flexao_verbal,2665,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdem,flexao_verbal,238,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdemos,flexao_verbal,266,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdendo,flexao_verbal,1277,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdera,flexao_verbal,23,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perderam,flexao_verbal,217,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perderao,flexao_verbal,6,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perderem,flexao_verbal,10,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perderes,flexao_verbal,5,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perderia,flexao_verbal,36,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdesse,flexao_verbal,48,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdessem,flexao_verbal,2,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdeu,flexao_verbal,3925,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdia,flexao_verbal,134,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdida,flexao_verbal,1231,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdidas,flexao_verbal,359,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdido,flexao_verbal,3130,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,perder,chen_traduzido,perdidos,flexao_verbal,420,perder,perder,perder,perder,manter,lema do spaCy em contexto = infinitivo,perder
+Fraqueza,recuar,chen_traduzido,recuar,base,94,recuar,recuar,recuar,recuar,manter,atributo da lista,recuar
+Fraqueza,recuar,chen_traduzido,recua,flexao_verbal,32,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuado,flexao_verbal,3,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuados,flexao_verbal,1,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuam,flexao_verbal,2,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuando,flexao_verbal,2,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuaram,flexao_verbal,2,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuava,flexao_verbal,2,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,recuar,chen_traduzido,recuou,flexao_verbal,14,recuar,recuar,recuar,recuar,manter,lema do spaCy em contexto = infinitivo,recuar
+Fraqueza,seguir,chen_traduzido,seguir,base,3354,seguir,seguir,seguir,seguir,manter,atributo da lista,seguir
+Fraqueza,seguir,chen_traduzido,segue,flexao_verbal,1980,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguem,flexao_verbal,154,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,segui,flexao_verbal,316,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguia,flexao_verbal,135,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguiam,flexao_verbal,20,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguidas,flexao_verbal,20,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguido,flexao_verbal,48,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguidos,flexao_verbal,12,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguimos,flexao_verbal,109,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguindo,flexao_verbal,1339,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguira,flexao_verbal,29,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguiram,flexao_verbal,26,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguirao,flexao_verbal,22,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguirem,flexao_verbal,8,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguires,flexao_verbal,4,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguisse,flexao_verbal,19,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,seguiu,flexao_verbal,209,seguir,seguir,seguir,seguir,manter,lema do spaCy em contexto = infinitivo,seguir
+Fraqueza,seguir,chen_traduzido,sigam,flexao_verbal,25,seguir,seguir,seguir,seguir,descartar,"lema do spaCy = infinitivo, mas não começa pelo radical",seguir
+Fraqueza,timidez,chen_traduzido,timidez,base,323,timidez,timidez,timidez,timidez,manter,atributo da lista,timidez
+Fraqueza,vulnerável,chen_traduzido,vulneravel,base,40,vulneravel,vulneravel,vulneravel,vulneravel,manter,atributo da lista,vulneravel
+Fraqueza,vulnerável,chen_traduzido,vulneraveis,flexao,4,vulneravel,vulneravel,vulneravel,vulneravel,manter,plural regular,vulneravel
+Inteligência,adaptar,chen_traduzido,adaptar,base,89,adaptar,adaptar,adaptar,adaptar,manter,atributo da lista,adaptar
+Inteligência,adaptar,chen_traduzido,adapta,flexao_verbal,13,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptada,flexao_verbal,3,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptado,flexao_verbal,7,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptam,flexao_verbal,1,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptando,flexao_verbal,10,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptaram,flexao_verbal,1,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptava,flexao_verbal,2,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adapte,flexao_verbal,8,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,adaptar,chen_traduzido,adaptou,flexao_verbal,4,adaptar,adaptar,adaptar,adaptar,manter,lema do spaCy em contexto = infinitivo,adaptar
+Inteligência,analítico,chen_traduzido,analitico,base,4,analitico,analitico,analitico,analitico,manter,atributo da lista,analitico
+Inteligência,analítico,chen_traduzido,analitica,flexao,3,analitico,analitico,analitico,analitico,manter,gênero oposto; lema em contexto 'analitico',analitico
+Inteligência,apto,chen_traduzido,apto,base,12,apto,apto,apto,apto,manter,atributo da lista,apto
+Inteligência,apto,chen_traduzido,apta,flexao,5,aptar,apto,apto,apto,manter,gênero oposto; lema do spaCy 'aptar' não existe no corpus,apto
+Inteligência,apto,chen_traduzido,aptos,flexao,2,apto,apto,apto,apto,manter,plural regular,apto
+Inteligência,brilhante,chen_traduzido,brilhante,base,426,brilhante,brilhante,brilhante,brilhante,manter,atributo da lista,brilhante
+Inteligência,brilhante,chen_traduzido,brilhantes,flexao,131,brilhante,brilhante,brilhante,brilhante,manter,plural regular,brilhante
+Inteligência,curioso,chen_traduzido,curioso,base,100,curioso,curioso,curioso,curioso,manter,atributo da lista,curioso
+Inteligência,curioso,chen_traduzido,curiosa,flexao,27,curioso,curioso,curioso,curioso,manter,gênero oposto; lema em contexto 'curioso',curioso
+Inteligência,curioso,chen_traduzido,curiosas,flexao,2,curioso,curioso,curioso,curioso,manter,gênero oposto; lema em contexto 'curioso',curioso
+Inteligência,curioso,chen_traduzido,curiosos,flexao,12,curioso,curioso,curioso,curioso,manter,plural regular,curioso
+Inteligência,engenhoso,chen_traduzido,engenhoso,base,2,engenhoso,engenhoso,engenhoso,engenhoso,manter,atributo da lista,engenhoso
+Inteligência,engenhoso,chen_traduzido,engenhosa,flexao,2,engenhosa,engenhoso,engenhoso,engenhoso,manter,gênero oposto; lema do spaCy 'engenhosa' não existe no corpus,engenhoso
+Inteligência,engenhoso,chen_traduzido,engenhosas,flexao,1,engenhoso,engenhoso,engenhoso,engenhoso,manter,gênero oposto; lema em contexto 'engenhoso',engenhoso
+Inteligência,esperto,chen_traduzido,espertao,aumentativo,6,espertao,esperto,espertao,espertao,manter,regra de aumentativo,esperto
+Inteligência,esperto,chen_traduzido,esperto,base,721,esperto,esperto,esperto,esperto,manter,atributo da lista,esperto
+Inteligência,esperto,chen_traduzido,espertinha,diminutivo,2,espertinha,esperto,espertinho,espertinho,manter,regra de diminutivo,esperto
+Inteligência,esperto,chen_traduzido,espertinho,diminutivo,2,espertinho,esperto,espertinho,espertinho,manter,regra de diminutivo,esperto
+Inteligência,esperto,chen_traduzido,esperta,flexao,176,esperto,esperto,esperto,esperto,manter,gênero oposto; lema em contexto 'esperto',esperto
+Inteligência,esperto,chen_traduzido,espertas,flexao,7,esperto,esperto,esperto,esperto,manter,gênero oposto; lema em contexto 'esperto',esperto
+Inteligência,esperto,chen_traduzido,espertos,flexao,45,esperto,esperto,esperto,esperto,manter,plural regular,esperto
+Inteligência,gênio,chen_traduzido,genio,base,264,genio,genio,genio,genio,manter,atributo da lista,genio
+Inteligência,gênio,chen_traduzido,genia,flexao,7,genia,genio,genio,genio,manter,gênero oposto; lema do spaCy 'genia' não existe no corpus,genio
+Inteligência,gênio,chen_traduzido,genios,flexao,30,genio,genio,genio,genio,manter,plural regular,genio
+Inteligência,habilidoso,chen_traduzido,habilidoso,base,13,habilidoso,habilidoso,habilidoso,habilidoso,manter,atributo da lista,habilidoso
+Inteligência,habilidoso,chen_traduzido,habilidosa,flexao,3,habilidoso,habilidoso,habilidoso,habilidoso,manter,gênero oposto; lema em contexto 'habilidoso',habilidoso
+Inteligência,habilidoso,chen_traduzido,habilidosas,flexao,1,habilidosa,habilidoso,habilidoso,habilidoso,manter,gênero oposto; lema em contexto 'habilidosa',habilidoso
+Inteligência,imaginar,chen_traduzido,imaginar,base,1464,imaginar,imaginar,imaginar,imaginar,manter,atributo da lista,imaginar
+Inteligência,imaginar,chen_traduzido,imagina,flexao_verbal,1000,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginada,flexao_verbal,2,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginado,flexao_verbal,25,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginados,flexao_verbal,4,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginam,flexao_verbal,15,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginando,flexao_verbal,469,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginaram,flexao_verbal,13,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginasse,flexao_verbal,6,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginassem,flexao_verbal,1,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginava,flexao_verbal,214,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginavam,flexao_verbal,9,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginei,flexao_verbal,603,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imagino,flexao_verbal,386,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,imaginar,chen_traduzido,imaginou,flexao_verbal,164,imaginar,imaginar,imaginar,imaginar,manter,lema do spaCy em contexto = infinitivo,imaginar
+Inteligência,inteligente,chen_traduzido,inteligente,base,413,inteligente,inteligente,inteligente,inteligente,manter,atributo da lista,inteligente
+Inteligência,inteligente,chen_traduzido,inteligentes,flexao,20,inteligente,inteligente,inteligente,inteligente,manter,plural regular,inteligente
+Inteligência,intuitivo,chen_traduzido,intuitivo,base,16,intuitivo,intuitivo,intuitivo,intuitivo,manter,atributo da lista,intuitivo
+Inteligência,intuitivo,chen_traduzido,intuitiva,flexao,8,intuitivo,intuitivo,intuitivo,intuitivo,manter,gênero oposto; lema em contexto 'intuitivo',intuitivo
+Inteligência,intuitivo,chen_traduzido,intuitivas,flexao,1,intuitivo,intuitivo,intuitivo,intuitivo,manter,gênero oposto; lema em contexto 'intuitivo',intuitivo
+Inteligência,inventar,chen_traduzido,inventar,base,390,inventar,inventar,inventar,inventar,manter,atributo da lista,inventar
+Inteligência,inventar,chen_traduzido,inventa,flexao_verbal,365,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventada,flexao_verbal,14,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventadas,flexao_verbal,6,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventado,flexao_verbal,74,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventados,flexao_verbal,2,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventam,flexao_verbal,39,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventamos,flexao_verbal,20,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventando,flexao_verbal,133,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventaram,flexao_verbal,70,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventaria,flexao_verbal,8,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventasse,flexao_verbal,8,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventassem,flexao_verbal,1,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventava,flexao_verbal,26,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventavam,flexao_verbal,1,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventei,flexao_verbal,137,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,invento,flexao_verbal,261,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,inventar,chen_traduzido,inventou,flexao_verbal,327,inventar,inventar,inventar,inventar,manter,lema do spaCy em contexto = infinitivo,inventar
+Inteligência,investigativo,chen_traduzido,investigativo,base,1,investigativo,investigativo,investigativo,investigativo,manter,atributo da lista,investigativo
+Inteligência,lógico,chen_traduzido,logico,base,104,logico,logico,logico,logico,manter,atributo da lista,logico
+Inteligência,lógico,chen_traduzido,logica,flexao,165,logico,logico,logico,logico,manter,gênero oposto; lema em contexto 'logico',logico
+Inteligência,lógico,chen_traduzido,logicas,flexao,4,logico,logico,logico,logico,manter,gênero oposto; lema em contexto 'logico',logico
+Inteligência,lógico,chen_traduzido,logicos,flexao,8,logico,logico,logico,logico,manter,plural regular,logico
+Inteligência,ponderado,chen_traduzido,ponderado,base,6,ponderar,ponderado,ponderado,ponderado,manter,atributo da lista,ponderado
+Inteligência,precoce,chen_traduzido,precoce,base,24,precoce,precoce,precoce,precoce,manter,atributo da lista,precoce
+Inteligência,precoce,chen_traduzido,precoces,flexao,1,precoce,precoce,precoce,precoce,manter,plural regular,precoce
+Inteligência,refletir,chen_traduzido,refletir,base,414,refletir,refletir,refletir,refletir,manter,atributo da lista,refletir
+Inteligência,refletir,chen_traduzido,refletem,flexao_verbal,81,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletia,flexao_verbal,44,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletida,flexao_verbal,40,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletidas,flexao_verbal,10,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletidos,flexao_verbal,9,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletindo,flexao_verbal,140,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletira,flexao_verbal,6,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletisse,flexao_verbal,1,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,refletir,chen_traduzido,refletiu,flexao_verbal,51,refletir,refletir,refletir,refletir,manter,lema do spaCy em contexto = infinitivo,refletir
+Inteligência,sábio,chen_traduzido,sabio,base,228,sabio,sabio,sabio,sabio,manter,atributo da lista,sabio
+Inteligência,sábio,chen_traduzido,sabia,flexao,3193,saber,sabio,sabio,sabio,descartar,forma verbal de 'saber' (infinitivo atestado no corpus),sabio
+Inteligência,sábio,chen_traduzido,sabias,flexao,63,sabio,sabio,sabio,sabio,manter,gênero oposto; lema em contexto 'sabio',sabio
+Inteligência,sábio,chen_traduzido,sabios,flexao,101,sabio,sabio,sabio,sabio,manter,plural regular,sabio
+Inteligência,sagaz,chen_traduzido,sagaz,base,185,sagaz,sagaz,sagaz,sagaz,manter,atributo da lista,sagaz
+Inteligência,sagaz,chen_traduzido,sagazes,flexao,2,sagaz,sagaz,sagaz,sagaz,manter,plural regular,sagaz
+Inteligência,sensato,chen_traduzido,sensato,base,52,sensato,sensato,sensato,sensato,manter,atributo da lista,sensato
+Inteligência,sensato,chen_traduzido,sensata,flexao,22,sensato,sensato,sensato,sensato,manter,gênero oposto; lema em contexto 'sensato',sensato
+Inteligência,sensato,chen_traduzido,sensatas,flexao,2,sensato,sensato,sensato,sensato,manter,gênero oposto; lema em contexto 'sensato',sensato
+Inteligência,sensato,chen_traduzido,sensatos,flexao,8,sensato,sensato,sensato,sensato,manter,plural regular,sensato
+Inteligência,venerável,chen_traduzido,veneravel,base,4,veneravel,veneravel,veneravel,veneravel,manter,atributo da lista,veneravel

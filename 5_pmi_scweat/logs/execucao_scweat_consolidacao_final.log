@@ -1,0 +1,74 @@
+Estratégias: PMI=(1, 2, 3, 4) SC-WEAT=(1, 2, 3, 4) | modelos=('word2vec', 'fasttext', 'glove') | saída=D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT
+[PAREAMENTO OK] forro: 11103 registros
+[PAREAMENTO OK] funk: 5620 registros
+[PAREAMENTO OK] mpb: 16153 registros
+[PAREAMENTO OK] sertanejo: 24123 registros
+[PAREAMENTO OK] merged_df: 111910 registros
+[PAREAMENTO OK] pagode: 7415 registros
+GloVe oficial encontrado em: D:\Downloads\GloVe
+GloVe oficial | escrevendo corpus tokenizado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\_glove_work\_teste_instalacao\corpus_tokenizado.txt
+GloVe oficial | corpus pronto | 0.0 MB | 0.0s
+GloVe oficial | INÍCIO vocab_count | log: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\_glove_work\_teste_instalacao\vocab_count.log
+GloVe oficial | FIM vocab_count | 0.1s
+GloVe oficial | INÍCIO cooccur | log: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\_glove_work\_teste_instalacao\cooccur.log
+GloVe oficial | FIM cooccur | 0.1s
+GloVe oficial | INÍCIO shuffle | log: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\_glove_work\_teste_instalacao\shuffle.log
+GloVe oficial | FIM shuffle | 0.1s
+GloVe oficial | INÍCIO treinamento (2 épocas) | log: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\_glove_work\_teste_instalacao\treinamento.log
+GloVe oficial | FIM treinamento (2 épocas) | 0.1s
+GloVe oficial | vocabulário após min_count=5: 5
+[OK] GloVe oficial: quatro etapas, UTF-8, min_count=5 e leitura dos vetores validados.
+
+===== SC-WEAT: ('merged_df',), com e sem substituição =====
+SC-WEAT — Estratégias (1, 2, 3, 4) | 233 referências | tabela de famílias: tabela_familias_atributos.csv
+Saída: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat
+Ordem dos modelos: Word2Vec (leve) -> FastText -> GloVe (pesado)
+Sem gráficos. Frequência mínima de atributos: 5
+Vetores treinados com min_count=5; alvos com mínimo fixo=5.
+Resultados já concluídos e recuperados: 24 de 24
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_1_todas_formas\todos\scweat_categorias.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_1_todas_formas\todos\scweat_pares.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_1_todas_formas\todos\scweat_comparativo.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_1_todas_formas\todos\atributos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_1_todas_formas\todos\alvos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_2_lematizar_tudo\todos\scweat_categorias.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_2_lematizar_tudo\todos\scweat_pares.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_2_lematizar_tudo\todos\scweat_comparativo.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_2_lematizar_tudo\todos\atributos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_2_lematizar_tudo\todos\alvos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_3_lematizacao_seletiva\todos\scweat_categorias.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_3_lematizacao_seletiva\todos\scweat_pares.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_3_lematizacao_seletiva\todos\scweat_comparativo.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_3_lematizacao_seletiva\todos\atributos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_3_lematizacao_seletiva\todos\alvos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_4_familias_na_metrica\todos\scweat_categorias.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_4_familias_na_metrica\todos\scweat_pares.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_4_familias_na_metrica\todos\scweat_comparativo.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_4_familias_na_metrica\todos\atributos_detalhe.csv
+  Consolidado: D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat\estrategia_4_familias_na_metrica\todos\alvos_detalhe.csv
+
+============================================================
+INICIANDO MODELO: WORD2VEC
+============================================================
+  [RETOMADA] word2vec/merged_df__com_substituicao: tudo já está salvo.
+  [RETOMADA] word2vec/merged_df__sem_substituicao: tudo já está salvo.
+
+MODELO WORD2VEC FINALIZADO. Resultados concluídos até aqui: 24
+
+============================================================
+INICIANDO MODELO: FASTTEXT
+============================================================
+  [RETOMADA] fasttext/merged_df__com_substituicao: tudo já está salvo.
+  [RETOMADA] fasttext/merged_df__sem_substituicao: tudo já está salvo.
+
+MODELO FASTTEXT FINALIZADO. Resultados concluídos até aqui: 24
+
+============================================================
+INICIANDO MODELO: GLOVE
+============================================================
+  [RETOMADA] glove/merged_df__com_substituicao: tudo já está salvo.
+  [RETOMADA] glove/merged_df__sem_substituicao: tudo já está salvo.
+
+MODELO GLOVE FINALIZADO. Resultados concluídos até aqui: 24
+
+FIM. 24 combinações salvas. Resultados numéricos em D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT\sc_weat
