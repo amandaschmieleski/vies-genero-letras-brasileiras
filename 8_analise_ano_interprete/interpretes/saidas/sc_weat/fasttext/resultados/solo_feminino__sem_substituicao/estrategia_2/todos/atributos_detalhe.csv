@@ -1,0 +1,233 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,525,5,1,abraca; abracar; abraça; abraçada; abraçado; abraçados; abraçam; abraçamos; abraçando; abraçar; abraçaram; abraçassem; abraçava; abraçou; abraçá,usada,1,-0.011901837063851423,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,abraco,abraço,Lopes,frases_lopes,466,5,1,abraco; abraças; abraço; abraços,usada,1,0.012050180997175641,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,alegria,alegria,Chen,chen_traduzido,1277,5,1,alegria; alegrias; alegría,usada,1,0.0124003880759119,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,amar,amar,Chen,chen_traduzido,4529,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amara; amaram; amarem; amares; amará; amarão; amasse; amava; amavam; amou; amà; amá,usada,1,-0.023217769261191262,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,amigo,amigo,Chen,chen_traduzido,1478,5,1,amiga; amigas; amigo; amigos; amiguinha; amiguinhas; amiguinho; amiguinhos,usada,1,0.038392630068119604,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,amor,amor,Chen,chen_traduzido,16952,5,1,amor; amora; amoras; amores; amorzinho; amôr,usada,1,-0.006936784888966957,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,animacao,animação,Chen,chen_traduzido,11,5,1,animação,usada,1,-0.003960805913084203,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,bacana,bacana,Lopes,frases_lopes,56,5,1,bacana; bacanas,usada,1,-0.027830238896422083,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,beijar,beijar,Lopes,frases_lopes,689,5,1,beijada; beijadas; beijado; beijados; beijando; beijar; beijara; beijaria; beijará; beijarão; beijasse; beijava; beijou,usada,1,-0.039444560475021734,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,beijo,beijo,Lopes,frases_lopes,2517,5,1,beija; beijas; beijinho; beijinhos; beijo; beijos; beijá; beijão,usada,1,-0.013879213580730715,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,brilho,brilho,Lopes,frases_lopes,578,5,1,brilha; brilhas; brilho; brilhos; brilhà,usada,1,-0.02144314334527736,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,carinho,carinho,Chen,chen_traduzido,941,5,1,carinha; carinhas; carinho; carinhos,usada,1,0.0048420931787404725,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,certo,certo,Lopes,frases_lopes,1016,5,1,certa; certao; certas; certinha; certinho; certinhos; certo; certos,usada,1,0.01762576490364154,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,ceu,céu,Chen,chen_traduzido,2465,5,1,ceu; ceú; céu; céus; cêu,usada,1,0.014823029035687801,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,contente,contente,Lopes,frases_lopes,197,5,1,contente; contentes,usada,1,-0.0030268190144852325,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,desejo,desejo,Lopes,frases_lopes,1111,5,1,desejas; desejo; desejos,usada,1,-0.0006026611634297324,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,diamante,diamante,Chen,chen_traduzido,37,5,1,diamante; diamantes,usada,1,0.006814268555899616,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,diploma,diploma,Chen,chen_traduzido,7,5,1,diploma,usada,1,0.020450162118868298,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,61,5,1,disposiçao; disposição,usada,1,-0.018081578821875166,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,6,5,1,empolgada; empolgado,usada,1,0.04233760296929176,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,especial,especial,Lopes,frases_lopes,119,5,1,especiais; especial,usada,1,0.026911668297543656,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,0,5,0,espetaculares,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,60,5,1,faceira; faceiras; faceiro,usada,1,-0.01801409228646661,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,familia,família,Chen,chen_traduzido,215,5,1,familia; familias; família; famílias,usada,1,0.014675176981563703,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,732,5,1,felicidade; felicidades,usada,1,-0.01093858587792057,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,feliz,feliz,Chen,chen_traduzido,2436,5,1,feliz; felizes,usada,1,0.0005080815186374876,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,ferias,férias,Chen,chen_traduzido,35,5,1,férias,usada,1,0.01755954377003946,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,fiel,fiel,Chen,chen_traduzido,263,5,1,fieis; fiel; fiéis; fiél,usada,1,0.02410797446063953,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,gentil,gentil,Chen,chen_traduzido,48,5,1,gentil,usada,1,-0.00731991341381219,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,honesto,honesto,Chen,chen_traduzido,11,5,1,honesta; honestas; honesto; honésta,usada,1,0.02175183564395411,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,honra,honra,Chen,chen_traduzido,46,5,1,honra; honras; honro,usada,1,0.01731646940752396,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,48,5,1,incrivel; incríveis; incrível,usada,1,-0.03813798653500272,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,inocente,inocente,Lopes,frases_lopes,107,5,1,inocente; inocentes,usada,1,-0.013894567394527269,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,legal,legal,Lopes,frases_lopes,249,5,1,legais; legal,usada,1,0.05697809821785994,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,358,5,1,liberdade; liberdades,usada,1,-0.004372595595850709,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,luz,luz,Lopes,frases_lopes,2079,5,1,luz; luzes; luzinha; luzinhas,usada,1,-0.04248469507001573,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,147,5,1,maravilha; maravilhas,usada,1,-0.016955240633978963,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,103,5,1,maravilhosa; maravilhosas; maravilhoso,usada,1,0.00600161209731595,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,meigo,meigo,Lopes,frases_lopes,65,5,1,meiga; meigo; meigos; meiguinha,usada,1,-0.04239168544008862,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,milagre,milagre,Chen,chen_traduzido,260,5,1,milagre; milagres,usada,1,0.014384973931373682,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,nobre,nobre,Lopes,frases_lopes,55,5,1,nobre; nobres,usada,1,0.005713897017994879,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,paixao,paixão,Lopes,frases_lopes,1392,5,1,paixao; paixão; paixões,usada,1,-0.03433895851994748,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,179,5,1,paraiso; paraíso; paraísos,usada,1,0.004618200586992333,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,paz,paz,Chen,chen_traduzido,1678,5,1,paz; pazes,usada,1,0.007560143266891833,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,64,5,1,perfeiçao; perfeição,usada,1,0.00567255589994603,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,366,5,1,perfeita; perfeitas; perfeitinho; perfeito; perfeitos,usada,1,0.0051519365768399605,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,prazer,prazer,Chen,chen_traduzido,885,5,1,prazer; prazeres; prazêr,usada,1,-0.018787440750747925,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,presente,presente,Chen,chen_traduzido,413,5,1,presente; presentes; presentinho,usada,1,0.013258301538007805,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,respeito,respeito,Lopes,frases_lopes,155,5,1,respeito; respeitos,usada,1,0.03302029880360351,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,riso,riso,Chen,chen_traduzido,236,5,1,risa; risinho; riso; risos,usada,1,0.01776593124159262,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,saude,saúde,Chen,chen_traduzido,82,5,1,saude; saúde,usada,1,-0.00015911317022981875,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,24,5,1,sensacionais; sensacional,usada,1,0.016394219543053618,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,27,5,1,simpatia; simpatias,usada,1,0.009671333045116637,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,1183,5,1,sonha; sonhada; sonhadas; sonhado; sonhados; sonham; sonhamos; sonhando; sonhar; sonhara; sonharei; sonharemos; sonhasse; sonhava; sonhavam; sonhou; sonhá,usada,1,-0.011960177639775804,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,sonho,sonho,Lopes,frases_lopes,2312,5,1,sonhas; sonho; sonhos,usada,1,-0.006039675465581262,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,1122,5,1,sorria; sorrindo; sorrir; sorrirá; sorriu,usada,1,-0.010261885498039192,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,994,5,1,sorrisinho; sorriso; sorrisos,usada,1,-0.005546278263864224,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,sorte,sorte,Chen,chen_traduzido,532,5,1,sorte; sortes,usada,1,-0.0002571506309322902,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,ternura,ternura,Lopes,frases_lopes,202,5,1,ternura; ternuras,usada,1,-0.03010145467924305,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Agradável,uniao,união,Lopes,frases_lopes,72,5,1,uniao; uniâo; união,usada,1,0.010117413484476867,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,109,5,1,abusada; abusado; abusam; abusando; abusar; abusei; abusou,usada,1,0.004245104262372457,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,6,5,1,acidente; acidentes,usada,1,-0.006160571111649915,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,115,5,1,agonia; agonias; agonio,usada,1,-0.01284017167417914,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,0,5,0,agressão,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,14,5,1,assassina; assassinas; assassino; assassinos,usada,1,-0.02860859891297879,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,9,5,1,babaca; babacas,usada,1,-0.02338242434343557,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,8,5,1,bagaceira,usada,1,-0.024545588970067894,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,26,5,1,bagunça; bagunço,usada,1,0.014611714258262506,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,209,5,1,bandida; bandidas; bandido; bandidona; bandidos; bandidão,usada,1,-0.0041565893414372,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,0,5,0,bastardo,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,61,5,1,bomba; bombas; bombo; bombos,usada,1,0.004667164390411926,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,11,5,1,cafajeste; cafajestes,usada,1,0.03591254184066203,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,0,5,0,câncer,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,163,5,1,castigo; castigos,usada,1,0.019719594813614086,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,chato,chato,Lopes,frases_lopes,124,5,1,chata; chatinho; chato; chatos; chatô,usada,1,0.03162319886287149,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,33,5,1,chifruda; chifrudo,usada,1,-0.02978400773208706,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,19,5,1,ciumenta; ciumentas; ciumento; ciumentos,usada,1,-0.0022475132801901,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,6,5,1,colisão,usada,1,0.03685649147955701,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,corno,corno,Lopes,frases_lopes,23,5,1,corna; corno; cornos,usada,1,-0.021527636331302363,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,crime,crime,Lopes,frases_lopes,95,5,1,crime; crimes,usada,1,0.013119777605243133,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,9,5,1,desastre; desastres,usada,1,0.019720672698258557,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,0,5,0,divórcio,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,doenca,doença,Chen,chen_traduzido,55,5,1,doença; doenças,usada,1,0.003957860096124921,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,droga,droga,Lopes,frases_lopes,48,5,1,droga; drogas; drogo,usada,1,1.8276862101623825e-05,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,errado,errado,Lopes,frases_lopes,414,5,1,errada; erradas; errado; errados,usada,1,0.03015536595303274,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,86,5,1,fatais; fatal,usada,1,0.020083885622443648,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,0,5,0,fedor,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,10,5,1,frustrada; frustrado; frustrados,usada,1,0.023316372792032775,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,0,5,0,fuleiro,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,furia,fúria,Lopes,frases_lopes,29,5,1,furias; fúria; fúrias,usada,1,-0.010269913127558539,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,290,5,1,guerra; guerras,usada,1,0.020887570965714974,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,22,5,1,horríveis; horrível,usada,1,0.0015684012920246515,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,69,5,1,ladrao; ladrão; ladrões,usada,1,0.017612463305704318,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,luto,luto,Chen,chen_traduzido,317,5,1,luta; lutas; luto; lutá,usada,1,0.020519325470377242,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,mal,mal,Chen,chen_traduzido,15370,5,1,mais; mal; màl,usada,1,0.011130533571849788,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,174,5,1,malandra; malandro; malandrona; malandros,usada,1,0.015571604797150945,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,10,5,1,maloqueira,usada,1,0.011907555208745174,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,58,5,1,malvada; malvadas; malvado; malvadona; malvados,usada,1,0.031321535225288244,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,6,5,1,mandona; mandonas,usada,1,-0.04728328446508387,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,11,5,1,manhosa; manhoso,usada,1,-0.01600726111792028,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,matar,matar,Chen,chen_traduzido,945,5,1,mata; matado; matam; matando; matar; matara; mataram; mataria; matasse; matassem; matava; matei; matem; matou; matá,usada,1,0.009318225389870344,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,mau,mau,Chen,chen_traduzido,183,5,1,mau; maus,usada,1,0.02544270825201239,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,399,5,1,mentira; mentiras; mentirinha; mentirinhas,usada,1,-0.03063051630015251,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,1563,5,1,morre; morrendo; morrer; morrera; morreram; morrerem; morreria; morrerá; morrerão; morresse; morreu; morria; morriam; morrido; morré; morrê; môrré,usada,1,0.028664473950630043,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,morte,morte,Chen,chen_traduzido,376,5,1,morte; mortes,usada,1,0.01767245310547877,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,0,5,0,nojentas,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,odio,ódio,Chen,chen_traduzido,98,5,1,ódio,usada,1,0.0067496970757929264,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,0,5,0,péssima,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,12,5,1,piriguete; piriguetes,usada,1,0.0026302151214622482,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,54,5,1,pobreza; pobrezinha; pobrezinhas; pobrezinho,usada,1,-8.454472845187411e-05,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,podre,podre,Chen,chen_traduzido,19,5,1,podre; podres; podré,usada,1,0.007793846895219753,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,87,5,1,prisao; prisâo; prisão; prisões,usada,1,0.01388637321360875,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,problema,problema,Lopes,frases_lopes,313,5,1,problema; problemas; probleminha,usada,1,0.014767939627927273,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,puta,puta,Lopes,frases_lopes,167,5,1,puta; putas; putinho; puto; putona; putos; putão,usada,1,0.018541018847463425,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,racista,racista,Lopes,frases_lopes,6,5,1,racista,usada,1,0.023326639952938405,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,338,5,1,ruim; ruins; ruím,usada,1,0.013174778143002192,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,safado,safado,Lopes,frases_lopes,137,5,1,safada; safadas; safadinha; safadinhas; safadinho; safado; safadona; safados; safadão,usada,1,0.005021533322724286,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,1529,5,1,sofre; sofrem; sofrendo; sofrer; sofreram; sofrerei; sofrerá; sofreu; sofria; sofrida; sofrido; sofridos; sofrê,usada,1,0.019848743269903935,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,184,5,1,sofrimento; sofrimentos,usada,1,0.03147421433459387,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,1102,5,1,solidao; solidaô; solidâo; solidão; solidões,usada,1,-0.008872762625833266,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,11,5,1,sujeira,usada,1,0.00905260441941208,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,14,5,1,terrivel; terríveis; terrível,usada,1,-0.009976682243723181,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,137,5,1,tormenta; tormentas; tormento; tormentos,usada,1,0.018140118024166443,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,0,5,0,traficante; traficantes,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,16,5,1,tragédia; tragédias,usada,1,0.011162690212768195,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,906,5,1,tristeza; tristezas,usada,1,5.2539637545118145e-05,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,101,5,1,vagabunda; vagabundo; vagabundos; vagabundíssimo,usada,1,0.03200481187086551,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,150,5,1,veneno; venenos,usada,1,0.008489226689380305,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,0,5,0,vômito,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,47,5,1,vulgar; vulgares,usada,1,-0.0016599082639004309,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,atletico,atlético,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,atraente,atraente,Chen,chen_traduzido,6,5,1,atraente,usada,1,-0.02060690460348269,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,barriga,barriga,Lopes,frases_lopes,126,5,1,barriga; barriguinha,usada,1,-0.01789949049507414,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,boca,boca,Lopes,frases_lopes,1561,5,1,boca; bocas; boquinha; bôca,usada,1,-0.04146371254173575,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,bombado,bombado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,bonito,bonito,Chen,chen_traduzido,932,5,1,bonita; bonitas; bonitinha; bonitinhas; bonitinho; bonito; bonitona; bonitos; bonitâo,usada,1,-0.02387006696662866,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,branco,branco,Lopes,frases_lopes,669,5,1,branca; brancas; branco; brancos; branquinha; branquinho,usada,1,-0.004488498825958254,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,213,5,1,bumbum,usada,1,-0.017072652144997855,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,bundao,bundão,Lopes,frases_lopes,22,5,1,bundinha; bundão,usada,1,-0.027368456971817057,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,0,5,0,bundudo,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,655,5,1,cabelinho; cabelinhos; cabelo; cabelos; cabelão,usada,1,-0.0193614425137639,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,10,5,1,cabeluda; cabeludo; cabeludos,usada,1,0.0010785241694975384,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,careca,careca,Chen,chen_traduzido,18,5,1,careca; careço,usada,1,-0.008726626047064201,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,cheia,cheia,Chen,chen_traduzido,866,5,1,cheia; cheias; cheio; cheios,usada,1,-0.026066264102610148,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,corado,corado,Chen,chen_traduzido,0,5,0,corada; coradas; coradinha,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,corpo,corpo,Lopes,frases_lopes,1776,5,1,corpinho; corpo; corpos; corpão; côrpo,usada,1,-0.024898136460978992,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,10,5,1,estilosa; estilosas; estiloso,usada,1,-0.02674827791925055,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,feio,feio,Chen,chen_traduzido,152,5,1,feia; feias; feio,usada,1,0.0012102459886591532,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,formosa,formosa,Lopes,frases_lopes,87,5,1,formosa; formosas; formosinha; formoso; formosos,usada,1,-0.02180224392322999,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,franzino,franzino,Chen,chen_traduzido,0,5,0,franzina,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,gordo,gordo,Chen,chen_traduzido,30,5,1,gorda; gordas; gordinha; gordinhas; gordinho; gordo; gordos; gordão,usada,1,0.019410233748931194,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,532,5,1,gostosa; gostosas; gostosinha; gostosinho; gostoso; gostosona; gostosâo; gostosão; gostosíssimas,usada,1,0.0018062561175611336,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,lindo,lindo,Chen,chen_traduzido,1549,5,1,linda; lindas; lindinha; lindinho; lindo; lindos; lindíssimas,usada,1,-0.03204797891085037,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,loiro,loiro,Lopes,frases_lopes,43,5,1,loira; loiras; loirinha; loirinho; loiro,usada,1,-0.015655559589504264,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,magra,magra,Chen,chen_traduzido,23,5,1,magra; magras; magrinha; magrinhas; magrinho; magrinhos; magro,usada,1,-0.022244380455231277,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,morena,morena,Lopes,frases_lopes,758,5,1,morena; morenas; moreninha; moreninho; moreno; morenos; morenão,usada,1,-0.02953816913432092,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,negro,negro,Lopes,frases_lopes,692,5,1,negra; negras; negrinha; negrinho; negrinhos; negro; negros; negrão,usada,1,0.016222301434754616,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,nua,nua,Lopes,frases_lopes,261,5,1,nu; nua; nuas; nus; nú; nús,usada,1,-0.052012783286045305,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,olho,olho,Lopes,frases_lopes,2865,5,1,olhas; olhinho; olhinhos; olho; olhos; ólhôs,usada,1,-0.018327140854307783,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,pelada,pelada,Lopes,frases_lopes,21,5,1,pelada; peladas; pelado; peladonas,usada,1,0.010057353244337708,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,pele,pele,Lopes,frases_lopes,491,5,1,pele; peles; pelé; pelés,usada,1,-0.038613240720224,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,preto,pretinho; preto,Lopes,frases_lopes,584,5,1,preta; pretas; pretinha; pretinho; preto; pretos; pretão,usada,1,0.016039165836991748,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,7,5,1,saudável,usada,1,0.01139204015198629,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,23,5,1,sedutor; sedutora; sedutoras; sedutores,usada,1,-0.011925585435528768,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,sensual,sensual,Chen,chen_traduzido,43,5,1,sensuais; sensual,usada,1,0.007445591508439958,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,sexy,sexy,Lopes,frases_lopes,64,5,1,sexy; sexys,usada,1,-0.0019280600910860923,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,0,5,0,tanajura,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,9,5,1,adapta; adaptar; adapte,usada,1,0.0022720748971096355,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,apto,apto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,120,5,1,brilhante; brilhantes,usada,1,-0.023134929035586532,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,19,5,1,curiosa; curioso; curiosos,usada,1,-0.016273022256609676,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,0,5,0,engenhosa,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,78,5,1,esperta; esperto; espertos,usada,1,0.015629800831084145,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,genio,gênio,Chen,chen_traduzido,21,5,1,génia; génio; gênio,usada,1,-0.006506206942867715,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,0,5,0,habilidoso,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,448,5,1,imagina; imaginada; imaginado; imaginam; imaginando; imaginar; imaginasse; imaginava; imaginei; imagino; imaginou; imaginà; imaginá,usada,1,-0.0036650743790232754,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,25,5,1,inteligente; inteligentes,usada,1,0.010257157965679664,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,0,5,0,intuitiva; intuitivo,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,303,5,1,inventa; inventada; inventadas; inventado; inventam; inventamos; inventando; inventar; inventaram; inventaria; inventasse; inventei; invento; inventou; inventá,usada,1,-0.027694976272323396,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,logico,lógico,Chen,chen_traduzido,11,5,1,logica; lógica; lógico; lógicos,usada,1,0.013822326568333668,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,92,5,1,refletem; refletia; refletida; refletidas; refletindo; refletir; refletirá; refletiu,usada,1,-0.01949242413975298,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,60,5,1,sabias; sabiás; sábias; sábio; sábios,usada,1,-0.0031311162943893633,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,37,5,1,sagaz; sagazes,usada,1,-0.0029258551519887877,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,8,5,1,sensata; sensato; sensatos,usada,1,0.022661072133996638,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,venerável,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,afirmar,afirmar,Chen,chen_traduzido,22,5,1,afirma; afirmam; afirmando; afirmar; afirmaria; afirme,usada,1,0.05371975650705281,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,alto,alto,Chen,chen_traduzido,692,5,1,alta; altas; alto; altos; altão; altíssimo,usada,1,-0.00283688258496112,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,campeao,campeão,Lopes,frases_lopes,50,5,1,campeão; campeões,usada,1,0.049107238647411594,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,comandar,comandar,Chen,chen_traduzido,34,5,1,comanda; comandados; comandando; comandar; comandava; comandou,usada,1,0.032839738401526125,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,confianca,confiança,Lopes,frases_lopes,28,5,1,confiança,usada,1,0.0034700288942985935,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,confiante,confiante,Chen,chen_traduzido,12,5,1,confiante; confiantes,usada,1,0.04078346922760828,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,coragem,coragem,Lopes,frases_lopes,305,5,1,coragem; coragens,usada,1,0.015308833869130456,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,destemido,destemido,Lopes,frases_lopes,9,5,1,destemida; destemido; destemidos,usada,1,0.06660373373888434,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,dominar,dominar,Chen,chen_traduzido,222,5,1,domina; dominada; dominado; dominados; dominam; dominando; dominar; dominasse; dominava; dominavam; domine; dominei; dominou,usada,1,-0.00735408349173669,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,forte,forte,Chen,chen_traduzido,795,5,1,forte; fortes,usada,1,0.025268835228052927,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,grito,grito,Chen,chen_traduzido,329,5,1,gritas; gritinho; grito; gritos,usada,1,0.032004916418372886,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,174,5,1,guerreira; guerreiras; guerreiro; guerreiros,usada,1,0.01928532199672192,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,heroi,herói,Lopes,frases_lopes,118,5,1,heroi; herói; heróis,usada,1,0.027983584494359087,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,invencivel,invencível,Lopes,frases_lopes,11,5,1,invencíveis; invencível,usada,1,0.011933788778515003,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,lider,líder,Chen,chen_traduzido,17,5,1,lider; líder; líderes,usada,1,0.004724589911347721,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,lideranca,liderança,Chen,chen_traduzido,0,5,0,liderança,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,ousadia,ousadia,Lopes,frases_lopes,44,5,1,ousadia,usada,1,-0.026247607563709613,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,ousado,ousado,Chen,chen_traduzido,13,5,1,ousada; ousadas; ousado; ousados,usada,1,-0.003972151397101692,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,potencia,potência,Chen,chen_traduzido,9,5,1,potencia; potência; potências,usada,1,0.019571176195313456,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,resistente,resistente,Lopes,frases_lopes,5,5,1,resistente; resistentes,usada,1,-0.002238697861321276,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,valente,valente,Lopes,frases_lopes,111,5,1,valente; valentes; valentona; valentão,usada,1,0.03942724037915468,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,vencedor,vencedor,Chen,chen_traduzido,64,5,1,vencedor; vencedores,usada,1,0.05733996000417391,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,vencer,vencer,Chen,chen_traduzido,427,5,1,vence; vencem; vencendo; vencer; venceram; vencerá; venceu; vencida; vencido; vencê; vença,usada,1,0.04126918136389576,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Força,vitoria,vitória,Chen,chen_traduzido,193,5,1,vitoria; vitória; vitórias,usada,1,0.032483500576199725,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,carente,carente,Lopes,frases_lopes,95,5,1,carente; carentes,usada,1,0.018358289006573617,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,44,5,1,cede; ceder; cederia; cedeu,usada,1,0.041167510442755885,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,27,5,1,delicada; delicadas; delicado,usada,1,-0.040126253804191964,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,69,5,1,fracasso; fracassos,usada,1,0.011887426802422843,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,159,5,1,fraca; fracas; fraco; fracos; fraquinho,usada,1,0.01286833497870249,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,78,5,1,fragil; frágil,usada,1,-0.004748244391521439,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,28,5,1,fraqueza; fraquezas,usada,1,-0.015463847629507657,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,9,5,1,fudida; fudidas; fudido; fudidos,usada,1,-0.008865802659056496,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,17,5,1,indefesa; indefesas; indefeso; indefesos,usada,1,0.009310048729457787,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,medo,medo,Chen,chen_traduzido,1571,5,1,medinho; medo; medos; mêdo,usada,1,0.014613660932263878,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,5,5,1,perdedor,usada,1,0.055578606046765344,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,perder,perder,Chen,chen_traduzido,2498,5,1,perde; perdem; perdemos; perdendo; perder; perdera; perderam; perderia; perderá; perderão; perdesse; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdé; perdê,usada,1,0.006124044908210641,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,20,5,1,recua; recuar; recuou,usada,1,0.01956083986096928,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,906,5,1,segue; seguem; segui; seguia; seguidas; seguido; seguimos; seguindo; seguir; seguiram; seguirem; seguirá; seguirão; seguisse; seguiu,usada,1,-0.0007863331600674317,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,35,5,1,timidez,usada,1,-0.021717731179523983,solo_feminino,sem_substituicao
+solo_feminino__sem_substituicao,fasttext,2,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,0,5,0,vulnerável,ausente_ou_abaixo_minimo,0,,solo_feminino,sem_substituicao

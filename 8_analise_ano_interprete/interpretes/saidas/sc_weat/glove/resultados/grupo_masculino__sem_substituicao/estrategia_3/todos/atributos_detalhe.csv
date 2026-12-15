@@ -1,0 +1,368 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,1043,5,1,abraca; abraça; abraçada; abraçadas; abraçado; abraçados; abraçam; abraçamos; abraçando; abraçar; abraçaram; abraçasse; abraçassem; abraçava; abraçou; abraçá,usada,1,0.020272631772378508,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,abraco,abraço,Lopes,frases_lopes,1044,5,1,abraco; abracos; abraças; abraço; abraços; abraçô,usada,1,0.05150044282608841,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,alegria,alegria,Chen,chen_traduzido,1386,5,1,alegria; alegrias; alegría,usada,1,-0.0195182429355997,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amar,amar,Chen,chen_traduzido,8996,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amaram; amarem; amará; amarão; amasse; amassem; amava; amavam; amou; amá; amár,usada,1,-0.0006701951314745658,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amigo,amigo,Chen,chen_traduzido,3034,5,1,amiga; amigas; amigo; amigos,usada,1,0.07301242809579078,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amiguinho,amigo,Chen,chen_traduzido,26,5,1,amiguinha; amiguinhas; amiguinho; amiguinhos,usada,1,0.02499782481306308,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amiguissimo,amigo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amor,amor,Chen,chen_traduzido,26004,5,1,amor; amora; amores; amôr; àmor,usada,1,0.007034226774389057,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amorao,amor,Chen,chen_traduzido,0,5,0,amorzão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,amorinho,amor,Chen,chen_traduzido,54,5,1,amorzinho,usada,1,0.05429695161953065,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,animacao,animação,Chen,chen_traduzido,26,5,1,animação,usada,1,0.03961348747834563,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,bacana,bacana,Lopes,frases_lopes,132,5,1,bacana; bacanas,usada,1,-0.035414307545618834,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,bacanao,bacana,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,bacaninho,bacana,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,beijao,beijo,Lopes,frases_lopes,0,5,0,beijão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,beijar,beijar,Lopes,frases_lopes,1424,5,1,beijada; beijado; beijados; beijando; beijar; beijaram; beijaria; beijará; beijasse; beijava; beijavam; beijou,usada,1,-0.022779356685743934,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,beijinho,beijo,Lopes,frases_lopes,161,5,1,beijinho; beijinhos,usada,1,0.0038897825285439946,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,beijo,beijo,Lopes,frases_lopes,4424,5,1,beija; beijas; beijo; beijos; beijá,usada,1,0.0032321059568218846,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,brilhao,brilho,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,brilho,brilho,Lopes,frases_lopes,719,5,1,brilha; brilhas; brilho; brilhos; brilhá,usada,1,-0.037421897026659864,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,carinhao,carinho,Chen,chen_traduzido,0,5,0,carinhao,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,carinhinho,carinho,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,carinho,carinho,Chen,chen_traduzido,1979,5,1,carinha; carinho; carinhos; carinhá,usada,1,-0.0009606580111525265,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,certao,certo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,certinho,certo,Lopes,frases_lopes,72,5,1,certinha; certinhas; certinho,usada,1,0.04881263194995857,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,certissimo,certo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,certo,certo,Lopes,frases_lopes,1715,5,1,certa; certas; certo; certos,usada,1,0.02621323017441239,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,ceu,céu,Chen,chen_traduzido,2677,5,1,ceu; ceú; cèu; céu; céus; cêu,usada,1,-0.010861780255328163,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,contentao,contente,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,contente,contente,Lopes,frases_lopes,295,5,1,contente; contentes,usada,1,0.024829214492284174,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,desejao,desejo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,desejo,desejo,Lopes,frases_lopes,2121,5,1,desejas; desejo; desejos,usada,1,0.009504159660128936,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,diamante,diamante,Chen,chen_traduzido,87,5,1,diamante; diamantes,usada,1,0.021542955378646256,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,diploma,diploma,Chen,chen_traduzido,37,5,1,diploma; diplomas,usada,1,-0.0003085080952685629,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,41,5,1,disposição,usada,1,0.007246619270095046,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,17,5,1,empolgada; empolgado,usada,1,0.052973425748594406,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,empolgadao,empolgada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,especial,especial,Lopes,frases_lopes,141,5,1,especiais; especial,usada,1,0.017578283249954318,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,0,5,0,espetacular,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,faceirinho,faceiro,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,62,5,1,faceira; faceiras; faceiro,usada,1,-0.03449388543809324,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,familia,família,Chen,chen_traduzido,561,5,1,familia; familias; família; famílias,usada,1,-0.023111544270304384,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,1299,5,1,felicidade; felicidades,usada,1,-0.05023901145173727,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,feliz,feliz,Chen,chen_traduzido,3407,5,1,feliz; felizes,usada,1,0.01139376954509047,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,felizao,feliz,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,felizinho,feliz,Chen,chen_traduzido,0,5,0,felizinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,ferias,férias,Chen,chen_traduzido,83,5,1,ferias; férias,usada,1,0.02450280020397308,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,fiel,fiel,Chen,chen_traduzido,190,5,1,fieis; fiel; fiéis; fiél,usada,1,0.09005871918599115,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,gentil,gentil,Chen,chen_traduzido,26,5,1,gentil,usada,1,-0.021246912510046193,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,honesto,honesto,Chen,chen_traduzido,63,5,1,honesta; honestas; honesto; honestos,usada,1,0.06826088452110747,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,honra,honra,Chen,chen_traduzido,57,5,1,honra; honras; honro; honrá,usada,1,-0.009147825473416093,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,83,5,1,incrivel; incríveis; incrível,usada,1,-0.08120118337117035,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,inocente,inocente,Lopes,frases_lopes,303,5,1,inocente; inocentes,usada,1,0.061926162773051074,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,inocentinho,inocente,Lopes,frases_lopes,0,5,0,inocentinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,legal,legal,Lopes,frases_lopes,386,5,1,legais; legal,usada,1,-0.028220680733588896,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,legalao,legal,Lopes,frases_lopes,0,5,0,legalzão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,legalinho,legal,Lopes,frases_lopes,0,5,0,legalzinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,444,5,1,liberdade; liberdades,usada,1,-0.045793078605217766,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,luz,luz,Lopes,frases_lopes,2145,5,1,luz; luzes,usada,1,-0.04172965774841203,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,luzinho,luz,Lopes,frases_lopes,0,5,0,luzinha; luzinhas,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,134,5,1,maravilha; maravilhas,usada,1,-0.08751449752976564,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,148,5,1,maravilhosa; maravilhosas; maravilhoso; maravilhosos,usada,1,-0.05093272173387074,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,meigo,meigo,Lopes,frases_lopes,68,5,1,meiga; meigas; meigo,usada,1,-0.041634447812071276,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,meiguinho,meigo,Lopes,frases_lopes,0,5,0,meiguinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,milagre,milagre,Chen,chen_traduzido,226,5,1,milagre; milagres,usada,1,0.02204416578295766,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,nobre,nobre,Lopes,frases_lopes,83,5,1,nobre; nobres,usada,1,0.11091966640103508,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,paixao,paixão,Lopes,frases_lopes,4823,5,1,paixao; paixoes; paixâo; paixão; paixões,usada,1,-0.05141772997401958,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,paraisinho,paraíso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,412,5,1,paraiso; paraíso; paraísos,usada,1,-0.0053581331655181835,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,paz,paz,Chen,chen_traduzido,2160,5,1,paz; pazes; páz,usada,1,-0.029898109634381678,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,55,5,1,perfeicão; perfeição,usada,1,-0.0652860042396807,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,perfeitinho,perfeito,Lopes,frases_lopes,10,5,1,perfeitinha,usada,1,-0.01794694519501079,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,612,5,1,perfeita; perfeitas; perfeito; perfeitos,usada,1,0.016346620362428205,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,prazer,prazer,Chen,chen_traduzido,1512,5,1,prazer; prazeres,usada,1,-0.036098485041371975,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,presentao,presente,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,presente,presente,Chen,chen_traduzido,691,5,1,presente; presentes,usada,1,0.0033711765546704103,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,presentinho,presente,Chen,chen_traduzido,13,5,1,presentinho,usada,1,0.009952037735540112,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,respeito,respeito,Lopes,frases_lopes,325,5,1,respeito,usada,1,0.08559413923554726,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,risinho,riso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,riso,riso,Chen,chen_traduzido,97,5,1,riso; risos,usada,1,-0.02450419916469302,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,saude,saúde,Chen,chen_traduzido,125,5,1,saude; saúde,usada,1,-0.017771353285029733,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,31,5,1,sensacionais; sensacional,usada,1,-0.016688532619170745,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,40,5,1,simpatia; simpatias,usada,1,-0.06854781736745624,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,1510,5,1,sonha; sonhada; sonhadas; sonhado; sonham; sonhamos; sonhando; sonhar; sonharam; sonharei; sonhava; sonhavam; sonhou; sonhá,usada,1,0.04260750957135412,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sonhinho,sonho,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sonho,sonho,Lopes,frases_lopes,3030,5,1,sonhas; sonho; sonhos,usada,1,0.018451708581021714,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,1310,5,1,sorria; sorrindo; sorrir; sorriu,usada,1,0.013201441732864527,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sorrisao,sorriso,Lopes,frases_lopes,8,5,1,sorrisão,usada,1,0.06276536959198278,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sorrisinho,sorriso,Lopes,frases_lopes,0,5,0,sorrisinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,1567,5,1,sorriso; sorrisos,usada,1,-0.0023427765262690747,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sorte,sorte,Chen,chen_traduzido,858,5,1,sorte,usada,1,-0.05157552369039607,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,sortinho,sorte,Chen,chen_traduzido,0,5,0,sortinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,ternura,ternura,Lopes,frases_lopes,144,5,1,ternura; ternuras,usada,1,-0.0038010653451311625,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Agradável,uniao,união,Lopes,frases_lopes,171,5,1,união,usada,1,-0.04056681548780132,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,118,5,1,abusada; abusado; abusam; abusando; abusar; abusaram; abusava; abusei; abusou,usada,1,-0.022454644353490802,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,38,5,1,acidente,usada,1,0.08590004159180081,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,125,5,1,agonia; agonias; agônia,usada,1,-0.08013897966090086,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,12,5,1,agressão; agressões,usada,1,-0.023764743460216425,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,11,5,1,assassinato; assassinatos,usada,1,0.053328426092913425,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,72,5,1,assassina; assassinas; assassino; assassinos,usada,1,0.09360470911393545,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,48,5,1,babaca; babacas,usada,1,0.08737086524456941,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,babaquinho,babaca,Lopes,frases_lopes,0,5,0,babaquinha,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,33,5,1,bagaceira; bagaceiro,usada,1,-0.07169105591176934,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,67,5,1,bagunça; bagunço,usada,1,-0.05539107053301524,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bandidao,bandido,Lopes,frases_lopes,0,5,0,bandidão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bandidinho,bandido,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,413,5,1,bandida; bandidas; bandido; bandidos,usada,1,-0.008422218711820209,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,9,5,1,bastardo; bastardos,usada,1,0.08791127360828624,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,157,5,1,bomba; bombas; bombá,usada,1,0.0399209991924943,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,bombinho,bomba,Chen,chen_traduzido,0,5,0,bombinha,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,17,5,1,cafajeste; cafajestes,usada,1,0.057272138734304076,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,25,5,1,cancer; câncer,usada,1,0.05623264111282706,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,362,5,1,castigas; castigo; castigos; castigô,usada,1,-0.017573225767527886,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chatao,chato,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chatinho,chato,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chatissimo,chato,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chato,chato,Lopes,frases_lopes,129,5,1,chata; chatas; chato; chatos; chatôs,usada,1,-0.0016124203200200346,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chifrudao,chifrudo,Lopes,frases_lopes,0,5,0,chifrudão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chifrudinho,chifrudo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,17,5,1,chifrudo,usada,1,0.08578251815570921,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,78,5,1,ciumenta; ciumento,usada,1,0.018872627421483597,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,24,5,1,colisão,usada,1,0.0025157696120692644,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,cornao,corno,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,corno,corno,Lopes,frases_lopes,49,5,1,corno; côrno,usada,1,0.028384269321828172,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,crime,crime,Lopes,frases_lopes,176,5,1,crime; crimes,usada,1,0.026242934966245916,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,13,5,1,desastre; desastres,usada,1,0.024627199602577636,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,12,5,1,divorcio; divórcio; divórcios,usada,1,-0.026798189961275934,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,doenca,doença,Chen,chen_traduzido,134,5,1,doença; doenças,usada,1,-0.06091029432561325,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,droga,droga,Lopes,frases_lopes,150,5,1,droga; drogas; drogo,usada,1,-0.0035417459371839526,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,droguinho,droga,Lopes,frases_lopes,0,5,0,droguinha,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,erradissimo,errado,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,errado,errado,Lopes,frases_lopes,1066,5,1,errada; erradas; errado; errados,usada,1,0.029528491451983913,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,150,5,1,fatais; fatal,usada,1,0.055060697735815844,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,0,5,0,fedor,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,6,5,1,frustrado,usada,1,0.006781841355149407,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,16,5,1,fuleira; fuleiro,usada,1,-0.0527210599201656,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,furia,fúria,Lopes,frases_lopes,52,5,1,furia; fúria,usada,1,-0.06697480071342324,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,676,5,1,guerra; guerras,usada,1,0.019281760956840338,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,guerrinho,guerra,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,23,5,1,horrivel; horríveis; horrível,usada,1,0.024162801929648862,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,254,5,1,ladrao; ladrão; ladrões,usada,1,0.10097390764638328,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,ladrinho,ladrão,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,lutao,luto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,lutinho,luto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,luto,luto,Chen,chen_traduzido,457,5,1,luta; lutas; luto; lutá,usada,1,0.013617619262957889,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mal,mal,Chen,chen_traduzido,23872,5,1,mais; mal,usada,1,-0.010127696291090477,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malandrao,malandro,Lopes,frases_lopes,0,5,0,malandrona; malandrão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malandrinho,malandro,Lopes,frases_lopes,7,5,1,malandrinha; malandrinho,usada,1,-0.05240316133280725,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,233,5,1,malandra; malandro; malandros,usada,1,0.1145414841581589,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malao,mal,Chen,chen_traduzido,0,5,0,malzão; malão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malinho,mal,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malissimo,mal,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,23,5,1,maloqueira; maloqueiro,usada,1,-0.010014871389265299,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,147,5,1,malvada; malvadas; malvado; malvados,usada,1,-0.07889288874984896,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malvadao,malvada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,malvadinho,malvada,Lopes,frases_lopes,0,5,0,malvadinha,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,0,5,0,mandona,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,48,5,1,manhosa; manhosas; manhoso,usada,1,0.02872572461445187,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,manhosinho,manhosa,Lopes,frases_lopes,0,5,0,manhosinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,matar,matar,Chen,chen_traduzido,2119,5,1,mata; matada; matado; matadô; matam; matando; matar; mataram; matarem; mataria; matariam; matará; matasse; matava; matei; matou; matá,usada,1,0.04512301365643538,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mau,mau,Chen,chen_traduzido,258,5,1,mau; maus,usada,1,0.10270165529415151,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mauinho,mau,Chen,chen_traduzido,0,5,0,mauzinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,636,5,1,mentira; mentiras; mentirá,usada,1,-0.04906769647590212,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mentirao,mentira,Lopes,frases_lopes,0,5,0,mentirão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mentirinho,mentira,Lopes,frases_lopes,7,5,1,mentirinha; mentirinhas,usada,1,-0.06773878938040218,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,2574,5,1,morre; morrendo; morrer; morrera; morreram; morrerem; morreremos; morreres; morreria; morrerá; morrerão; morresse; morressem; morreu; morria; morriam; morrido; morrê,usada,1,0.035404659319366955,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mortao,morte,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,morte,morte,Chen,chen_traduzido,585,5,1,morte; mortes,usada,1,0.004291808556740148,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,mortinho,morte,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,12,5,1,nojenta; nojento; nojentos,usada,1,-0.02349186325225526,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,odio,ódio,Chen,chen_traduzido,289,5,1,odio; ódio,usada,1,0.08633145104481751,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,5,5,1,péssima; péssimo,usada,1,0.01129195039361916,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,37,5,1,piriguete; piriguetes,usada,1,0.0446948202827165,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,80,5,1,pobreza; pobrezas,usada,1,-0.04180578075693857,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,pobrezinho,pobreza,Chen,chen_traduzido,38,5,1,pobrezinha; pobrezinho; pobrezinhos,usada,1,-0.021767661037360872,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,podrao,podre,Chen,chen_traduzido,0,5,0,podrão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,podre,podre,Chen,chen_traduzido,42,5,1,podre; podres,usada,1,0.029740156361367554,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,0,5,0,poluir,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,176,5,1,prisao; prisão; prisões,usada,1,-0.05294248403578594,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,problema,problema,Lopes,frases_lopes,716,5,1,problema; problemas,usada,1,0.07687925401354537,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,problemao,problema,Lopes,frases_lopes,0,5,0,problemão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,probleminho,problema,Lopes,frases_lopes,5,5,1,probleminha; probleminhas,usada,1,0.069970631834774,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,puta,puta,Lopes,frases_lopes,251,5,1,puta; putas; puto; putos,usada,1,0.00038385104759269123,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,putao,puta,Lopes,frases_lopes,18,5,1,putão,usada,1,0.01931763200208897,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,putinho,puta,Lopes,frases_lopes,0,5,0,putinha; putinhas,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,racista,racista,Lopes,frases_lopes,25,5,1,racista; racistas,usada,1,0.008008383549797049,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,579,5,1,ruim; ruins; ruím,usada,1,-0.007945402117597089,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,safadao,safado,Lopes,frases_lopes,13,5,1,safadona; safadão,usada,1,0.03262429924404903,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,safadinho,safado,Lopes,frases_lopes,31,5,1,safadinha; safadinho,usada,1,0.03611310945660178,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,safado,safado,Lopes,frases_lopes,193,5,1,safada; safado; safados,usada,1,0.029655417949401748,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,3529,5,1,sofre; sofrem; sofrendo; sofrer; sofreram; sofrerei; sofreria; sofrerá; sofresse; sofreu; sofria; sofrida; sofrido; sofridos; sofrê,usada,1,0.02406902728111457,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,435,5,1,sofrimento; sofrimentos,usada,1,0.02648452359843194,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,2804,5,1,solidao; solidâo; solidão,usada,1,-0.03799687490336018,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,64,5,1,sujeira; sujeiras,usada,1,-0.007297876231196161,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,26,5,1,terrivel; terríveis; terrível,usada,1,0.01777337068515654,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,tormentao,tormento,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,130,5,1,tormenta; tormentas; tormento; tormentos,usada,1,0.014958157182067028,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,25,5,1,traficante; traficantes,usada,1,0.04767201184546827,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,21,5,1,tragedia; tragédia; tragédias; trágedia,usada,1,-0.08469245208590921,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,1283,5,1,tristeza; tristezas,usada,1,-0.029939634881510926,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,tristezao,tristeza,Lopes,frases_lopes,0,5,0,tristezão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,vagabundao,vagabundo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,vagabundissimo,vagabundo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,376,5,1,vagabunda; vagabundas; vagabundo; vagabundos,usada,1,0.03345226970535854,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,304,5,1,veneno; venenos,usada,1,0.036086991960434495,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,0,5,0,vomito,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,50,5,1,vulgar; vulgares,usada,1,-0.05757899295091881,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,atletico,atlético,Chen,chen_traduzido,0,5,0,atlético,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,atraente,atraente,Chen,chen_traduzido,31,5,1,atraente,usada,1,-0.012286185027049805,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,barriga,barriga,Lopes,frases_lopes,103,5,1,barriga; barrigas,usada,1,-0.0028068661110828078,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,barriguinho,barriga,Lopes,frases_lopes,22,5,1,barriguinha,usada,1,-0.001793367220906894,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,boca,boca,Lopes,frases_lopes,2367,5,1,boca; bocas; bocó; bôca,usada,1,-0.026250054450026053,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bombadao,bombado,Chen,chen_traduzido,0,5,0,bombadão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bombadinho,bombado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bombado,bombado,Chen,chen_traduzido,12,5,1,bombada; bombado,usada,1,-0.0039531615578468765,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bonitao,bonito,Chen,chen_traduzido,20,5,1,bonitona; bonitão,usada,1,-0.030353789200307804,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bonitinho,bonito,Chen,chen_traduzido,47,5,1,bonitinha; bonitinhas; bonitinho,usada,1,-0.022832271135475087,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bonito,bonito,Chen,chen_traduzido,1534,5,1,bonita; bonitas; bonito; bonitos,usada,1,-0.043885873927659275,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,boquinho,boca,Lopes,frases_lopes,25,5,1,boquinha,usada,1,-0.09858975433681563,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,branco,branco,Lopes,frases_lopes,617,5,1,branca; brancas; branco; brancos,usada,1,0.02620649576199719,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,branquinho,branco,Lopes,frases_lopes,26,5,1,branquinha; branquinhas; branquinho; branquinhos,usada,1,-0.029762490782131626,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,66,5,1,bumbum,usada,1,0.04401349064365432,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bumbuminho,bumbum,Lopes,frases_lopes,0,5,0,bumbumzinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bundao,bundão,Lopes,frases_lopes,21,5,1,bundão,usada,1,0.040830200617642115,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bundinho,bundão,Lopes,frases_lopes,33,5,1,bundinha,usada,1,-0.08072905563277419,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,0,5,0,bundudo,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cabelao,cabelo,Lopes,frases_lopes,6,5,1,cabelão,usada,1,0.02066187111132249,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cabelinho,cabelo,Lopes,frases_lopes,9,5,1,cabelinho,usada,1,-0.04114866778443291,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,748,5,1,cabelo; cabelos,usada,1,0.07003874856399725,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cabeludinho,cabeludo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,16,5,1,cabeluda; cabeludas; cabeludo; cabeludos,usada,1,0.06793015043226044,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,careca,careca,Chen,chen_traduzido,25,5,1,careca; carecas,usada,1,0.029153108327473344,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,carequinho,careca,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cheia,cheia,Chen,chen_traduzido,1215,5,1,cheia; cheias; cheio; cheios,usada,1,-0.020298666438415047,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,cheiao,cheia,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,coradinho,corado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,corado,corado,Chen,chen_traduzido,7,5,1,corada; corado,usada,1,-0.1008335833028714,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,corpao,corpo,Lopes,frases_lopes,12,5,1,corpão,usada,1,0.05867027185882467,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,corpinho,corpo,Lopes,frases_lopes,101,5,1,corpinho,usada,1,0.023917320375393673,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,corpo,corpo,Lopes,frases_lopes,2919,5,1,corpo; corpos,usada,1,0.020347276232142414,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,7,5,1,estilosa; estiloso,usada,1,-0.09165826616016283,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,feiao,feio,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,feio,feio,Chen,chen_traduzido,486,5,1,feia; feias; feio; feios,usada,1,-4.570887776444987e-06,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,formosa,formosa,Lopes,frases_lopes,63,5,1,formosa; formosas; formoso,usada,1,-0.11952767186936594,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,formosinho,formosa,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,franzininho,franzino,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,franzino,franzino,Chen,chen_traduzido,6,5,1,franzina; franzino,usada,1,0.0030044890965360282,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gordao,gordo,Chen,chen_traduzido,0,5,0,gordona,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gordinho,gordo,Chen,chen_traduzido,58,5,1,gordinha; gordinhas; gordinho,usada,1,0.0021371200554878324,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gordo,gordo,Chen,chen_traduzido,67,5,1,gorda; gordas; gordo; gordos,usada,1,0.0739615844232282,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gostosao,gostoso,Lopes,frases_lopes,50,5,1,gostosao; gostosona; gostosão,usada,1,-0.10792118137186343,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gostosinho,gostoso,Lopes,frases_lopes,50,5,1,gostosinha; gostosinho,usada,1,0.04408469734103041,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gostosissimo,gostoso,Lopes,frases_lopes,0,5,0,gostosíssima,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,948,5,1,gostosa; gostosas; gostoso; gostosos,usada,1,-0.019817052764906168,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,lindao,lindo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,lindinho,lindo,Chen,chen_traduzido,7,5,1,lindinha; lindinho,usada,1,-0.10322580817281393,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,lindissimo,lindo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,lindo,lindo,Chen,chen_traduzido,2713,5,1,linda; lindas; lindo; lindos,usada,1,-0.06793290356589432,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,loirao,loiro,Lopes,frases_lopes,0,5,0,loirona; loirão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,loirinho,loiro,Lopes,frases_lopes,74,5,1,loirinha; loirinhas; loirinho,usada,1,-0.038684565324739024,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,loiro,loiro,Lopes,frases_lopes,245,5,1,loira; loiras; loiro; loiros,usada,1,-0.025077564150371868,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,magra,magra,Chen,chen_traduzido,34,5,1,magra; magras; magro,usada,1,0.09118789624473131,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,magrao,magra,Chen,chen_traduzido,0,5,0,magrão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,magrinho,magra,Chen,chen_traduzido,12,5,1,magrinha; magrinhas; magrinho; magrinhos,usada,1,-0.06457129556817834,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,morena,morena,Lopes,frases_lopes,937,5,1,morena; morenas; moreno; morenos,usada,1,-0.061003968830698654,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,morenao,morena,Lopes,frases_lopes,0,5,0,morenão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,moreninho,morena,Lopes,frases_lopes,120,5,1,moreninha; morenínha,usada,1,-0.06978148575919378,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,negrao,negro,Lopes,frases_lopes,23,5,1,negrao; negrão,usada,1,0.09154662055016896,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,negrinho,negro,Lopes,frases_lopes,7,5,1,negrinho; negrinhos,usada,1,0.05312719351888909,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,negro,negro,Lopes,frases_lopes,526,5,1,negra; negras; negro; negros,usada,1,-0.024075185570305815,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,nua,nua,Lopes,frases_lopes,227,5,1,nu; nua; nuas; nus; nú; nús,usada,1,-0.04483601675947776,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,nuinho,nua,Lopes,frases_lopes,0,5,0,nuazinha,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,olhao,olho,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,olhinho,olho,Lopes,frases_lopes,36,5,1,olhinho; olhinhos,usada,1,0.047153020630011686,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,olho,olho,Lopes,frases_lopes,3797,5,1,olhas; olho; olhos; ólhos,usada,1,0.01059472397775263,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,pelada,pelada,Lopes,frases_lopes,96,5,1,pelada; peladas; pelado; pelados,usada,1,-0.034604707951468694,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,peladao,pelada,Lopes,frases_lopes,0,5,0,peladão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,peladinho,pelada,Lopes,frases_lopes,0,5,0,peladinha; peladinhas,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,pele,pele,Lopes,frases_lopes,575,5,1,pele; peles; pelé,usada,1,-0.03105607584584505,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,pelinho,pele,Lopes,frases_lopes,0,5,0,pelinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,pretao,preto,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,pretinho,pretinho,Lopes,frases_lopes,46,5,1,pretinha; pretinho,usada,1,-0.006777705539118592,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,preto,preto,Lopes,frases_lopes,797,5,1,preta; pretas; preto; pretos; prêto,usada,1,0.05764378010125428,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,0,5,0,saudável,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,29,5,1,sedutor; sedutora,usada,1,0.005604778337166518,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,sensual,sensual,Chen,chen_traduzido,104,5,1,sensuais; sensual,usada,1,-0.007923726154950673,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,sexy,sexy,Lopes,frases_lopes,36,5,1,sexy,usada,1,-0.022613534044059046,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,6,5,1,tanajura,usada,1,-0.06266771757556755,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,21,5,1,turbinada; turbinadas; turbinado,usada,1,0.031073034891380455,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,23,5,1,adaptada; adaptam; adaptando; adaptar; adaptou,usada,1,-0.07595687268688847,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,apto,apto,Chen,chen_traduzido,0,5,0,apto,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,75,5,1,brilhante; brilhantes,usada,1,-0.015445836246598864,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,21,5,1,curiosa; curioso; curiosos,usada,1,0.04144627419740868,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,0,5,0,engenhoso,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,espertao,esperto,Chen,chen_traduzido,0,5,0,espertão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,espertinho,esperto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,140,5,1,esperta; esperto; espertos,usada,1,0.04481178772811954,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,genio,gênio,Chen,chen_traduzido,33,5,1,genio; gênio; gênios,usada,1,0.06357021447006815,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,0,5,0,habilidoso,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,798,5,1,imagina; imaginado; imaginam; imaginando; imaginar; imaginaram; imaginasse; imaginava; imaginavam; imaginei; imagino; imaginou,usada,1,-0.009984241560655277,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,65,5,1,inteligente; inteligentes,usada,1,0.028697100503848414,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,0,5,0,intuitivo,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,358,5,1,inventa; inventada; inventado; inventam; inventamos; inventando; inventar; inventaram; inventaria; inventasse; inventava; inventei; invento; inventou; inventá,usada,1,0.018086230693812905,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,logico,lógico,Chen,chen_traduzido,49,5,1,logica; lógica; lógicas; lógico; lógicos,usada,1,-0.053400502493605013,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,0,5,0,ponderado,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,117,5,1,refletem; refletia; refletida; refletidas; refletidos; refletindo; refletir; refletiu,usada,1,-0.04512447052245104,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,47,5,1,sabias; sabio; sabiás; sábio; sábios,usada,1,0.03799635188974994,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,19,5,1,sagaz,usada,1,0.011828343375787337,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,13,5,1,sensata; sensato,usada,1,-0.04136423578523603,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,afirmar,afirmar,Chen,chen_traduzido,29,5,1,afirma; afirmados; afirmam; afirmar; afirmaram; afirmavam; afirme; afirmá,usada,1,0.11719138086741991,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,altao,alto,Chen,chen_traduzido,0,5,0,altona; altão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,altinho,alto,Chen,chen_traduzido,5,5,1,altinha,usada,1,0.00594738002337919,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,altissimo,alto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,alto,alto,Chen,chen_traduzido,1025,5,1,alta; altas; alto; altos; altá,usada,1,0.009178496147128373,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,campeao,campeão,Lopes,frases_lopes,214,5,1,campeão; campeões,usada,1,0.12315392195706482,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,comandar,comandar,Chen,chen_traduzido,57,5,1,comanda; comandado; comandam; comandando; comandar; comandaram; comandava; comandou,usada,1,0.01889846796119535,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,confianca,confiança,Lopes,frases_lopes,104,5,1,confiança,usada,1,0.006080665138575275,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,confiante,confiante,Chen,chen_traduzido,20,5,1,confiante,usada,1,-0.08634221821951024,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,coragem,coragem,Lopes,frases_lopes,456,5,1,coragem,usada,1,0.002287454682880552,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,destemidao,destemido,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,destemido,destemido,Lopes,frases_lopes,35,5,1,destemida; destemido; destemidos,usada,1,0.07499055892002542,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,dominar,dominar,Chen,chen_traduzido,446,5,1,domina; dominada; dominado; dominam; dominando; dominar; dominaram; dominará; dominasse; dominava; domine; dominei; dominou,usada,1,0.010640415698415728,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,fortao,forte,Chen,chen_traduzido,0,5,0,fortão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,forte,forte,Chen,chen_traduzido,1360,5,1,forte; fortes,usada,1,0.06435509385616593,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,fortinho,forte,Chen,chen_traduzido,0,5,0,fortinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,gritao,grito,Chen,chen_traduzido,0,5,0,gritão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,gritinho,grito,Chen,chen_traduzido,0,5,0,gritinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,grito,grito,Chen,chen_traduzido,551,5,1,gritas; grito; gritos; gritô,usada,1,0.04074830789436788,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,257,5,1,guerreira; guerreiras; guerreiro; guerreiros,usada,1,0.08270722765513268,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,heroi,herói,Lopes,frases_lopes,179,5,1,heroi; herói; heróis,usada,1,0.07931875364219368,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,heroiinho,herói,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,invencivel,invencível,Lopes,frases_lopes,7,5,1,invencível,usada,1,-0.012559231549400751,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,lider,líder,Chen,chen_traduzido,17,5,1,lider; líder,usada,1,0.10690457625597766,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,lideranca,liderança,Chen,chen_traduzido,0,5,0,liderança,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,ousadia,ousadia,Lopes,frases_lopes,22,5,1,ousadia,usada,1,-0.08256676678948507,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,ousado,ousado,Chen,chen_traduzido,9,5,1,ousada; ousadas; ousado,usada,1,-0.04133481662279952,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,potencia,potência,Chen,chen_traduzido,24,5,1,potencia; potencias; potência; potências,usada,1,-0.03381010340573896,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,resistente,resistente,Lopes,frases_lopes,9,5,1,resistente,usada,1,-0.00888398957086374,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,valentao,valente,Lopes,frases_lopes,43,5,1,valentao; valentão; valentões,usada,1,0.11679026748720757,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,valente,valente,Lopes,frases_lopes,167,5,1,valente; valentes,usada,1,0.12809303203924888,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,vencedor,vencedor,Chen,chen_traduzido,92,5,1,vencedor; vencedores,usada,1,0.05082017421263044,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,vencer,vencer,Chen,chen_traduzido,585,5,1,vence; vencem; vencendo; vencer; vencera; venceram; venceria; vencerá; venceu; vencia; vencida; vencido; vença,usada,1,0.05857114966084073,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Força,vitoria,vitória,Chen,chen_traduzido,272,5,1,vitoria; vitorias; vitória; vitórias,usada,1,-0.02979344228641255,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,carentao,carente,Lopes,frases_lopes,0,5,0,carentão,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,carente,carente,Lopes,frases_lopes,293,5,1,carente; carentes,usada,1,-0.012536078049625095,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,31,5,1,cede; cedendo; ceder; cedessem; cedeu,usada,1,0.0471715261607519,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,delicadinho,delicado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,71,5,1,delicada; delicadas; delicado; delicados,usada,1,-0.06377311104348533,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,145,5,1,fracasso; fracassos,usada,1,0.04150315556750708,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,305,5,1,fraca; fracas; fraco; fracos,usada,1,0.043669305130134554,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,83,5,1,fragil; frágil,usada,1,-0.004905183923216788,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,43,5,1,fraqueza; fraquezas,usada,1,-0.08451785843668355,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,fraquinho,fraco,Chen,chen_traduzido,0,5,0,fraquinha; fraquinho,ausente_ou_abaixo_minimo,0,,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,34,5,1,fudido; fudidos,usada,1,0.05811995208826596,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,25,5,1,indefesa; indefeso,usada,1,-0.04323418900886601,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,medinho,medo,Chen,chen_traduzido,9,5,1,medinho,usada,1,0.061673306766897446,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,medo,medo,Chen,chen_traduzido,2295,5,1,medo; medos; mêdo,usada,1,0.03791400145588292,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,33,5,1,perdedor; perdedores,usada,1,0.1441750799773758,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,perder,perder,Chen,chen_traduzido,4454,5,1,perde; perdem; perdemos; perdendo; perder; perdera; perderam; perderem; perderes; perderia; perdesse; perdessem; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdê,usada,1,-0.005434565247363743,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,29,5,1,recua; recuado; recuados; recuar; recuava; recuou,usada,1,0.0688387609193907,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,1274,5,1,segue; seguem; segui; seguia; seguiam; seguidas; seguidos; seguimos; seguindo; seguir; seguiram; seguirá; seguirão; seguisse; seguiu; seguí,usada,1,0.01745734334407323,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,78,5,1,timidez,usada,1,-0.040377881539029034,grupo_masculino,sem_substituicao
+grupo_masculino__sem_substituicao,glove,3,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,11,5,1,vulneráveis; vulnerável,usada,1,0.011390788604920668,grupo_masculino,sem_substituicao

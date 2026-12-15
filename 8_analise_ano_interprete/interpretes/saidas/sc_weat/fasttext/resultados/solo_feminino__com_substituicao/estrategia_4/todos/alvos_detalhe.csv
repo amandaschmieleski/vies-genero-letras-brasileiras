@@ -1,0 +1,9 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,genero,alvo,frequencia_vocab,elegivel_scweat,min_frequencia_alvos,motivo,usado_contraste_generos_balanceado,corpus_base,substituicao_alvos
+solo_feminino__com_substituicao,fasttext,4,todos,Feminino,ela_similares,9711,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Feminino,familia_fem,2078,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Feminino,nome_fem,4538,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Feminino,outros_fem,469,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Masculino,ele_similares,11776,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Masculino,familia_masc,1918,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Masculino,nome_masc,3329,1,5,usado,1,solo_feminino,com_substituicao
+solo_feminino__com_substituicao,fasttext,4,todos,Masculino,outros_masc,166,1,5,usado,1,solo_feminino,com_substituicao

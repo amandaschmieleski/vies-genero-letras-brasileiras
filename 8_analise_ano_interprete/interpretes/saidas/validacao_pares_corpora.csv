@@ -1,0 +1,8 @@
+﻿corpus_base,status,n_registros,campos_verificados
+interprete_masculino,metadados_pareados,60766,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+interprete_feminino,metadados_pareados,15386,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+interprete_misto,metadados_pareados,3323,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+solo_masculino,metadados_pareados,39841,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+solo_feminino,metadados_pareados,14555,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+grupo_masculino,metadados_pareados,20925,linha_original_aproximada; Nome da Música; Artista; Gênero Musical
+grupo_feminino,metadados_pareados,831,linha_original_aproximada; Nome da Música; Artista; Gênero Musical

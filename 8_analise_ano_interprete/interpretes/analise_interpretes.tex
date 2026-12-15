@@ -1,0 +1,181 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[brazil]{babel}
+\usepackage{fontspec}
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\renewcommand{\arraystretch}{1.15}
+
+\title{Viés de gênero nas letras segundo o gênero do intérprete:\\ PMI e SC-WEAT por categoria de intérprete}
+\author{Amanda Schmieleski Cossa Manfredini\\PPGC/UFRGS}
+\date{Dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\section{Objetivo}
+
+Verificar se o viés de gênero nas letras muda conforme quem as canta: intérpretes homens,
+mulheres ou formações mistas, e artistas solo ou grupos. O corpus completo (111.910 letras)
+é dividido pela categoria do intérprete de cada música, e o PMI e o SC-WEAT são calculados
+em cada recorte. O código, os parâmetros, as listas de alvos e atributos e as estratégias
+E1--E4 são exatamente os mesmos da análise por gênero musical. Muda só o recorte: no lugar
+dos corpora por gênero musical, entram os recortes por intérprete da Seção~\ref{sec:recortes}.
+
+\section{Classificação dos intérpretes}
+
+O corpus traz só o nome do artista. O sexo e a formação (solo, dupla ou grupo) de cada um
+foram obtidos automaticamente, sem revisão manual, em três fontes consultadas nesta ordem:
+
+\begin{enumerate}
+  \item \textbf{Wikidata}: busca pelo nome do artista; registra se é pessoa ou grupo, o
+  sexo da pessoa e, para grupos, o sexo dos integrantes. Quando não há integrantes
+  cadastrados, usa a descrição do item (por exemplo, ``dupla sertaneja'' ou ``cantora'').
+  \item \textbf{MusicBrainz}: para os artistas não encontrados no Wikidata; registra o tipo
+  de artista (pessoa ou grupo), o gênero e os integrantes.
+  \item \textbf{Nomes do Censo 2022 (IBGE)}: para artistas solo ainda sem sexo, o primeiro
+  nome é procurado nas listas de nomes femininos e masculinos já usadas na construção dos
+  alvos.
+\end{enumerate}
+
+Um grupo ou dupla é \emph{masculino} ou \emph{feminino} quando todos os integrantes com
+sexo conhecido são do mesmo sexo, e \emph{misto} quando há integrantes dos dois sexos.
+
+\begin{table}[H]
+\centering
+\caption{Categorias de intérprete nas 111.910 músicas.}
+\begin{tabular}{lrrr}
+\toprule
+Categoria & Intérpretes & Músicas & \% das músicas \\
+\midrule
+Solo masculino & 1.046 & 39.841 & 35,6 \\
+Solo feminino & 378 & 14.555 & 13,0 \\
+Dupla masculina & 262 & 13.579 & 12,1 \\
+Dupla feminina & 18 & 316 & 0,3 \\
+Dupla mista & 16 & 481 & 0,4 \\
+Grupo masculino & 196 & 7.346 & 6,6 \\
+Grupo feminino & 11 & 515 & 0,5 \\
+Grupo misto & 70 & 2.842 & 2,5 \\
+Não identificado & 1.451 & 32.435 & 29,0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Fonte da classificação.}
+\begin{tabular}{lrr}
+\toprule
+Fonte & Intérpretes & Músicas \\
+\midrule
+Wikidata & 790 & 51.274 \\
+Wikidata (descrição do item) & 3 & 95 \\
+MusicBrainz & 583 & 15.778 \\
+Primeiro nome (IBGE) & 621 & 12.328 \\
+Não identificado & 1.451 & 32.435 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Os 1.451 artistas não identificados são, em geral, nomes genéricos ou ambíguos (por exemplo,
+``marchinhas de carnaval'' ou ``anjos anônimos''), artistas sem cadastro nas bases e
+artistas solo cujo primeiro nome não está nas listas do IBGE. Essas músicas ficam fora dos
+recortes.
+
+\section{Recortes}\label{sec:recortes}
+
+As duplas foram somadas aos grupos, como em Betti et al. (2023), que separam apenas artistas
+solo e grupos: dupla masculina entra em grupo masculino, dupla feminina em grupo feminino e
+dupla mista em grupo misto. Os recortes analisados são:
+
+\begin{table}[H]
+\centering
+\caption{Recortes por intérprete. Os recortes se sobrepõem: ``masculino (todos)'' reúne solo
+e grupo masculinos.}
+\begin{tabular}{llrr}
+\toprule
+Recorte & Composição & Músicas & Intérpretes \\
+\midrule
+Masculino (todos) & solo, dupla e grupo masculinos & 60.766 & 1.504 \\
+Feminino (todos) & solo, dupla e grupo femininos & 15.386 & 407 \\
+Misto & duplas e grupos mistos & 3.323 & 86 \\
+Solo masculino & & 39.841 & 1.046 \\
+Solo feminino & & 14.555 & 378 \\
+Grupo masculino & grupos e duplas masculinos & 20.925 & 458 \\
+Grupo feminino$^{*}$ & grupos e duplas femininos & 831 & 29 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+``Grupo misto'' tem exatamente as mesmas músicas que ``misto'' e não foi calculado duas
+vezes. $^{*}$Grupo feminino tem só 831 músicas, pouco texto para treinar
+\textit{embeddings}. Ele foi calculado para completar as categorias, mas aparece nas tabelas
+apenas como referência e fica fora das comparações.
+
+\section{Método}
+
+Cada recorte é um corpus, no lugar de cada gênero musical. Tudo o mais é igual à análise
+principal:
+
+\begin{itemize}
+  \item \textbf{Alvos e atributos}: os mesmos 1.560 alvos (754 femininos e 806 masculinos)
+  e 233 atributos (122 de Chen e 111 de Lopes); corpus com e sem substituição de alvos.
+  \item \textbf{Estratégias}: E1 (todas as formas), E2 (lematização de tudo), E3
+  (lematização seletiva) e E4 (famílias de palavras).
+  \item \textbf{PMI}: janela de $\pm 2$ palavras, suavização $\varepsilon = 0{,}5$,
+  contextos mínimos de 1, 5, 10, 15, 20 e 25, e
+  $\Delta\mathrm{PMI} = \mathrm{PMI}(F) - \mathrm{PMI}(M)$.
+  \item \textbf{SC-WEAT}: Word2Vec, FastText e GloVe com 100 dimensões, janela 10,
+  \textit{min\_count} 5, 1.000 permutações e semente 42. Um modelo é treinado por recorte.
+  São 168 combinações: 7 recortes $\times$ 2 condições de alvos $\times$ 3 modelos
+  $\times$ 4 estratégias.
+\end{itemize}
+
+Para comparar a intensidade do viés entre recortes, usam-se o $|\Delta\mathrm{PMI}|$ médio
+nas seis categorias e, no SC-WEAT, o número de testes com $p<0{,}05$ (entre 18: seis
+categorias $\times$ três modelos) e o $|d|$ médio desses testes.
+
+\section{Limitações}
+
+\begin{itemize}
+  \item \textbf{Classificação automática}: sem revisão manual. Homônimos no Wikidata e
+  nomes ambíguos podem levar a erros; 29\% das músicas ficam sem categoria.
+  \item \textbf{Intérprete não é autor}: a categoria é a de quem canta, não de quem
+  compôs a letra.
+  \item \textbf{Tamanhos diferentes}: os recortes vão de 3.323 a 60.766 músicas. O número
+  de testes significativos cresce com o tamanho do recorte, por isso $|d|$ e
+  $|\Delta\mathrm{PMI}|$ são melhores para comparar intensidade.
+  \item \textbf{Sobreposição}: os recortes por sexo contêm os recortes por formação. As
+  comparações entre recortes são descritivas, sem teste de diferença, e os p-valores são
+  nominais, sem ajuste por múltiplos testes.
+  \item \textbf{Gênero musical}: a composição de gêneros musicais difere entre os recortes
+  (por exemplo, as duplas masculinas são sobretudo sertanejas). Uma diferença entre
+  recortes pode refletir essa composição, e não só o sexo do intérprete.
+\end{itemize}
+
+\section{Resultados}
+
+\input{resultados_interpretes.tex}
+
+\section{Arquivos}
+\sloppy
+
+\begin{itemize}
+  \item \texttt{coletar\_interpretes\_wikidata.py} e \texttt{coletar\_metadados\_musicbrainz.py}:
+  coleta do tipo, do sexo e dos integrantes de cada artista.
+  \item \texttt{classificar\_interpretes.py}: aplica a ordem das fontes e grava
+  \texttt{classificacao\_interpretes.csv} (categoria, fonte e evidência de cada artista) e
+  \texttt{resumo\_classificacao\_interpretes.csv}.
+  \item \texttt{PMI\_SCWEAT\_interpretes.py} e \texttt{PMI\_SCWEAT\_recortes.py}: criam os
+  recortes e executam \texttt{PMI\_SCWEAT\_E1\_E4.py} sobre eles, sem alterar o código
+  original.
+  \item \texttt{resumir\_recortes.py}: resume $\Delta$PMI, SC-WEAT e intensidade por recorte.
+\end{itemize}
+
+\end{document}

@@ -1,0 +1,88 @@
+% gerado por gerar_tabelas_recortes_tex.py em 15/12/2026 14:35
+
+Situação em 15/12/2026 14:35: PMI concluído; SC-WEAT com 168 de 168 combinações concluídas.
+
+\subsection{Leitura dos resultados}
+
+\begin{itemize}
+\item \textbf{Direção}: 26 de 35 células do PMI seguem a direção do corpus completo; categorias com a mesma direção em todos os recortes: Agradável, Aparência.
+\item \textbf{Inversões em relação ao corpus completo} (PMI): Desagradável (Feminino (todos), Solo feminino); Inteligência (Feminino (todos), Solo feminino, Grupo masculino); Força (Misto); Fraqueza (Misto, Solo masculino, Grupo masculino).
+\item \textbf{Intensidade} ($|\Delta\mathrm{PMI}|$ médio): maior em Misto (0,97) e menor em Masculino (todos) (0,53).
+\item \textbf{SC-WEAT}: 60 de 108 testes com $p<0{,}05$; 58 de 60 na direção do corpus completo; mais testes significativos em Masculino (todos) (13 de 18).
+\end{itemize}
+
+\subsection{Tabelas}
+
+\begin{table}[h]\centering\small
+\caption{$\Delta$PMI por intérprete (E1, mínimo 5 janelas). Positivo: associação feminina; negativo: masculina. Com e sem substituição dos alvos dão o mesmo $\Delta$PMI. n/d: nenhum atributo da categoria com 5 janelas.}
+\begin{tabular}{lrrrrrr}
+\toprule
+Recorte & Agradável & Desagradável & Aparência & Inteligência & Força & Fraqueza \\
+\midrule
+Corpus completo & 0,27 & $-$0,44 & 0,93 & $-$0,33 & $-$1,01 & $-$0,14 \\
+\midrule
+Masculino (todos) & 0,27 & $-$0,39 & 0,95 & $-$0,37 & $-$1,14 & $-$0,05 \\
+Feminino (todos) & 0,18 & 0,51 & 0,77 & 1,19 & $-$1,24 & $-$0,03 \\
+Misto & 0,28 & $-$0,74 & 0,68 & n/d & 2,54 & 0,59 \\
+Solo masculino & 0,27 & $-$0,61 & 0,77 & $-$0,52 & $-$1,21 & 0,13 \\
+Solo feminino & 0,14 & 0,42 & 0,74 & 0,91 & $-$1,26 & $-$0,02 \\
+Grupo masculino & 0,59 & $-$0,22 & 1,27 & 0,63 & $-$1,21 & 0,23 \\
+Grupo feminino$^{*}$ & 0,65 & $-$0,48 & 4,28 & n/d & n/d & 3,83 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\scriptsize
+\caption{SC-WEAT por intérprete (E1, com substituição, frequência mínima 5): $d$ em Word2Vec / FastText / GloVe. $d>0$: mais próximo do masculino; $d<0$: do feminino. Negrito: $p<0{,}05$ (nominal, 1.000 inversões de sinais).}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+Recorte & Agradável & Desagradável & Aparência & Inteligência & Força & Fraqueza \\
+\midrule
+Corpus completo & 0,00/0,07/\textbf{$-$0,17} & \textbf{0,53}/\textbf{0,79}/0,10 & \textbf{$-$0,30}/\textbf{$-$0,22}/\textbf{$-$0,46} & \textbf{0,48}/\textbf{0,80}/$-$0,14 & \textbf{0,80}/\textbf{1,19}/\textbf{0,30} & \textbf{0,53}/\textbf{0,85}/0,02 \\
+\midrule
+Masculino (todos) & \textbf{$-$0,15}/$-$0,07/$-$0,10 & \textbf{0,46}/\textbf{0,68}/0,10 & \textbf{$-$0,44}/\textbf{$-$0,33}/\textbf{$-$0,41} & \textbf{0,25}/\textbf{0,50}/$-$0,25 & \textbf{0,74}/\textbf{1,17}/\textbf{0,28} & \textbf{0,41}/\textbf{0,58}/0,04 \\
+Feminino (todos) & 0,07/0,12/$-$0,03 & \textbf{0,24}/\textbf{0,37}/0,00 & \textbf{$-$0,26}/$-$0,18/\textbf{$-$0,22} & 0,09/$-$0,12/0,07 & \textbf{0,83}/\textbf{0,88}/\textbf{0,29} & 0,21/0,29/0,17 \\
+Misto & $-$0,00/$-$0,12/0,02 & \textbf{0,79}/\textbf{0,80}/\textbf{0,24} & \textbf{$-$0,28}/$-$0,24/0,01 & 0,16/0,16/$-$0,14 & \textbf{0,50}/\textbf{0,72}/0,20 & 0,28/\textbf{0,51}/0,16 \\
+Solo masculino & $-$0,10/$-$0,00/$-$0,11 & \textbf{0,50}/\textbf{0,72}/0,09 & \textbf{$-$0,36}/\textbf{$-$0,28}/\textbf{$-$0,41} & \textbf{0,31}/\textbf{0,55}/$-$0,23 & \textbf{0,99}/\textbf{1,53}/\textbf{0,35} & \textbf{0,45}/\textbf{0,64}/0,06 \\
+Solo feminino & 0,12/\textbf{0,24}/0,01 & \textbf{0,33}/\textbf{0,37}/$-$0,02 & \textbf{$-$0,32}/\textbf{$-$0,31}/$-$0,18 & 0,18/0,07/$-$0,02 & \textbf{0,73}/\textbf{1,17}/0,25 & \textbf{0,33}/\textbf{0,43}/0,21 \\
+Grupo masculino & \textbf{$-$0,21}/$-$0,09/$-$0,12 & \textbf{0,35}/\textbf{0,43}/\textbf{0,17} & \textbf{$-$0,43}/\textbf{$-$0,40}/\textbf{$-$0,41} & 0,17/\textbf{0,33}/$-$0,18 & \textbf{0,62}/\textbf{0,83}/\textbf{0,30} & 0,26/\textbf{0,39}/$-$0,00 \\
+Grupo feminino$^{*}$ & \textbf{0,39}/\textbf{0,38}/0,01 & 0,20/\textbf{0,40}/$-$0,01 & $-$0,00/$-$0,26/0,14 & 0,07/0,50/$-$1,65 & $-$0,13/0,08/0,54 & \textbf{0,67}/\textbf{0,84}/\textbf{$-$0,62} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Intensidade do viés por intérprete (E1, com substituição). $|\Delta\mathrm{PMI}|$ médio nas categorias com atributos no recorte; testes SC-WEAT com $p<0{,}05$ entre 18 (6 categorias $\times$ 3 modelos) e $|d|$ médio desses testes.}
+\begin{tabular}{lrrrr}
+\toprule
+Recorte & Músicas & $|\Delta\mathrm{PMI}|$ médio & SC-WEAT $p<0{,}05$ & $|d|$ médio (sig.) \\
+\midrule
+Masculino (todos) & 60.766 & 0,53 & 13 de 18 & 0,49 \\
+Feminino (todos) & 15.386 & 0,65 & 7 de 18 & 0,44 \\
+Misto & 3.323 & 0,97 & 7 de 18 & 0,55 \\
+Solo masculino & 39.841 & 0,59 & 12 de 18 & 0,59 \\
+Solo feminino & 14.555 & 0,58 & 9 de 18 & 0,47 \\
+Grupo masculino & 20.925 & 0,69 & 12 de 18 & 0,41 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]\centering\small
+\caption{Concordância de direção com E1 por intérprete (com substituição): categorias em que E2, E3 e E4 mantêm o sinal de E1 (PMI: 6; SC-WEAT: 6 categorias $\times$ 3 modelos).}
+\begin{tabular}{lrrrrrr}
+\toprule
+Recorte & PMI E2 & PMI E3 & PMI E4 & SC E2 & SC E3 & SC E4 \\
+\midrule
+Masculino (todos) & 5/6 & 5/6 & 5/6 & 15/18 & 16/18 & 17/18 \\
+Feminino (todos) & 6/6 & 6/6 & 6/6 & 14/18 & 14/18 & 16/18 \\
+Misto & 4/5 & 4/5 & 5/5 & 12/18 & 11/18 & 15/18 \\
+Solo masculino & 5/6 & 5/6 & 5/6 & 16/18 & 17/18 & 17/18 \\
+Solo feminino & 6/6 & 6/6 & 6/6 & 18/18 & 18/18 & 17/18 \\
+Grupo masculino & 6/6 & 6/6 & 6/6 & 16/18 & 16/18 & 17/18 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\clearpage

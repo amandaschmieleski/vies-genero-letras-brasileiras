@@ -1,0 +1,233 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,192,5,1,abraça; abraçada; abraçado; abraçados; abraçam; abraçando; abraçar; abraçaram; abraçava; abraçou; abraçá,usada,1,-0.04866070834395941,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,abraco,abraço,Lopes,frases_lopes,118,5,1,abraço; abraços,usada,1,0.09679752806938874,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,alegria,alegria,Chen,chen_traduzido,272,5,1,alegria; alegrias,usada,1,0.023685282360141474,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,amar,amar,Chen,chen_traduzido,1624,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amares; amasse; amava; amou; amá,usada,1,0.048999223872669986,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,amigo,amigo,Chen,chen_traduzido,374,5,1,amiga; amigas; amigo; amigos; amiguinhas; amiguinhos,usada,1,0.038360718016823135,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,amor,amor,Chen,chen_traduzido,4354,5,1,amor; amores; amorzinho,usada,1,0.060886164801195256,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,animacao,animação,Chen,chen_traduzido,0,5,0,animação,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,bacana,bacana,Lopes,frases_lopes,13,5,1,bacana,usada,1,-0.04718795203225454,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,beijar,beijar,Lopes,frases_lopes,269,5,1,beijada; beijando; beijar; beijaram; beijava; beijou,usada,1,-0.055569810769520694,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,beijo,beijo,Lopes,frases_lopes,851,5,1,beija; beijas; beijinho; beijinhos; beijo; beijos,usada,1,0.05085067144439866,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,brilho,brilho,Lopes,frases_lopes,125,5,1,brilha; brilho; brilhos,usada,1,0.037170034600421786,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,carinho,carinho,Chen,chen_traduzido,228,5,1,carinha; carinho; carinhos,usada,1,0.05852306010589625,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,certo,certo,Lopes,frases_lopes,208,5,1,certa; certas; certinha; certinho; certo; certos,usada,1,0.039442473509310114,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,ceu,céu,Chen,chen_traduzido,476,5,1,ceu; ceú; céu; céus,usada,1,0.022042037059145515,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,contente,contente,Lopes,frases_lopes,29,5,1,contente; contentes,usada,1,-0.011597227276070043,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,desejo,desejo,Lopes,frases_lopes,283,5,1,desejas; desejo; desejos,usada,1,0.06867538626926639,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,diamante,diamante,Chen,chen_traduzido,6,5,1,diamante,usada,1,-0.04862030145013704,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,diploma,diploma,Chen,chen_traduzido,0,5,0,diploma; diplomá,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,0,5,0,disposição,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,0,5,0,empolgada; empolgado,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,especial,especial,Lopes,frases_lopes,21,5,1,especiais; especial,usada,1,0.004764582701803496,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,0,5,0,espetacular,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,7,5,1,faceira; faceiro,usada,1,0.05610253439905742,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,familia,família,Chen,chen_traduzido,43,5,1,familia; família; famílias,usada,1,0.004535343577542025,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,174,5,1,felicidade; felicidades,usada,1,-0.017210663630006215,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,feliz,feliz,Chen,chen_traduzido,597,5,1,feliz; felizes,usada,1,0.10120096735966702,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,ferias,férias,Chen,chen_traduzido,5,5,1,férias,usada,1,-0.07401463350591561,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,fiel,fiel,Chen,chen_traduzido,53,5,1,fieis; fiel; fiéis,usada,1,0.06547183147340548,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,gentil,gentil,Chen,chen_traduzido,7,5,1,gentil,usada,1,-0.14744348050638412,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,honesto,honesto,Chen,chen_traduzido,0,5,0,honesta; honesto,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,honra,honra,Chen,chen_traduzido,12,5,1,honra; honras,usada,1,-0.15328004389302805,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,6,5,1,incrível,usada,1,0.09287359929488351,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,inocente,inocente,Lopes,frases_lopes,36,5,1,inocente; inocentes,usada,1,-0.009387349337339403,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,legal,legal,Lopes,frases_lopes,109,5,1,legais; legal,usada,1,0.10222749642562122,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,106,5,1,liberdade,usada,1,0.00869233620663484,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,luz,luz,Lopes,frases_lopes,387,5,1,luz; luzes,usada,1,-0.0026201519339034904,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,21,5,1,maravilha; maravilhas,usada,1,-0.05025855233737578,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,34,5,1,maravilhosa; maravilhosas; maravilhoso,usada,1,0.1318172686306449,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,meigo,meigo,Lopes,frases_lopes,8,5,1,meiga; meigo,usada,1,0.1107284742135865,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,milagre,milagre,Chen,chen_traduzido,16,5,1,milagre; milagres,usada,1,0.03462433741272737,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,nobre,nobre,Lopes,frases_lopes,8,5,1,nobre; nobres,usada,1,0.01078509966221948,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,paixao,paixão,Lopes,frases_lopes,583,5,1,paixao; paixoes; paixão; paixäo; paixões,usada,1,0.02855937609953496,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,61,5,1,paraiso; paraíso; paraísos; paraísozinho,usada,1,0.06662812681946283,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,paz,paz,Chen,chen_traduzido,392,5,1,paz; pazes,usada,1,0.014804644983572271,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,18,5,1,perfeição,usada,1,-0.16899805379798638,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,98,5,1,perfeita; perfeitas; perfeito; perfeitos,usada,1,0.053605303969622285,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,prazer,prazer,Chen,chen_traduzido,239,5,1,prazer; prazeres,usada,1,0.01697219354100525,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,presente,presente,Chen,chen_traduzido,78,5,1,presente; presentes; presentinho,usada,1,0.08836037471288968,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,respeito,respeito,Lopes,frases_lopes,56,5,1,respeito,usada,1,0.07867422679458588,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,riso,riso,Chen,chen_traduzido,19,5,1,riso,usada,1,0.12350821138049166,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,saude,saúde,Chen,chen_traduzido,17,5,1,saúde,usada,1,-0.05382650545410192,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,0,5,0,sensacional,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,6,5,1,simpatia,usada,1,-0.007172390925309927,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,234,5,1,sonha; sonhada; sonhado; sonhamos; sonhando; sonhar; sonhava; sonhou,usada,1,0.02746139212007012,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,sonho,sonho,Lopes,frases_lopes,469,5,1,sonho; sonhos; sonhozinho,usada,1,0.1167904871244294,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,220,5,1,sorria; sorrindo; sorrir; sorrirá; sorriu,usada,1,-0.016602227169399464,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,200,5,1,sorriso; sorrisos,usada,1,0.059992577174368,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,sorte,sorte,Chen,chen_traduzido,153,5,1,sorte,usada,1,-0.00915723196230829,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,ternura,ternura,Lopes,frases_lopes,20,5,1,ternura,usada,1,0.07461395956925117,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Agradável,uniao,união,Lopes,frases_lopes,35,5,1,união,usada,1,-0.12612829946835216,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,14,5,1,abusada; abusam; abusei; abusou,usada,1,-0.024283115961588927,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,0,5,0,acidente; acidentes,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,15,5,1,agonia,usada,1,-0.043460303793350856,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,0,5,0,agressão,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,0,5,0,assassinatos,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,0,5,0,assassino; assassinos,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,0,5,0,babaca,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,13,5,1,bagaceira; bagaçeira,usada,1,-0.08333936051543181,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,5,5,1,bagunça,usada,1,-0.03658166696162274,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,27,5,1,bandida; bandido; bandidos,usada,1,0.030244010919705036,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,0,5,0,bastardo,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,74,5,1,bomba; bombas,usada,1,0.011342269162802648,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,0,5,0,câncer,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,45,5,1,castigas; castigo,usada,1,0.13574701921703913,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,chato,chato,Lopes,frases_lopes,23,5,1,chata; chato,usada,1,0.07619349711070147,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,0,5,0,ciumento,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,0,5,0,colisão,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,corno,corno,Lopes,frases_lopes,29,5,1,corno,usada,1,0.1280291689384588,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,crime,crime,Lopes,frases_lopes,41,5,1,crime; crimes,usada,1,0.13666925891884601,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,8,5,1,desastre,usada,1,0.09584807952245075,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,0,5,0,divórcio,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,doenca,doença,Chen,chen_traduzido,11,5,1,doença; doenças,usada,1,-0.1293983030792636,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,droga,droga,Lopes,frases_lopes,13,5,1,droga; drogas,usada,1,0.031626833501892784,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,errado,errado,Lopes,frases_lopes,148,5,1,errada; erradas; errado; errados,usada,1,0.05044912926775093,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,9,5,1,fatais; fatal,usada,1,0.03217918415321036,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,0,5,0,frustrada; frustrado,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,7,5,1,fuleiro,usada,1,0.032632545637898164,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,furia,fúria,Lopes,frases_lopes,8,5,1,fúria,usada,1,-0.04905098287078242,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,65,5,1,guerra; guerras; guerrinha,usada,1,-0.05688532358423496,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,0,5,0,horrível,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,52,5,1,ladrao; ladrão; ladrões,usada,1,0.13136911663071563,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,luto,luto,Chen,chen_traduzido,53,5,1,luta; luto,usada,1,-0.057898034411482516,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,mal,mal,Chen,chen_traduzido,3640,5,1,mais; mal,usada,1,0.022159130071910726,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,27,5,1,malandra; malandrinha; malandrinho; malandro,usada,1,0.0021829129274313665,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,0,5,0,maloqueiro,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,10,5,1,malvada; malvado,usada,1,0.01866544221993536,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,8,5,1,manhosa; manhoso,usada,1,0.1019190917131103,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,matar,matar,Chen,chen_traduzido,198,5,1,mata; matam; matando; matar; mataram; mataria; matavam; matei; matou,usada,1,-0.01693750796839595,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,mau,mau,Chen,chen_traduzido,27,5,1,mau; maus,usada,1,0.0262018100945473,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,59,5,1,mentira; mentiras; mentirinha,usada,1,-0.014322656928561628,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,300,5,1,morre; morrendo; morrer; morreram; morreria; morrerão; morreu; morria; morrido; morrê,usada,1,0.06120959035858202,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,morte,morte,Chen,chen_traduzido,84,5,1,morte; mortes,usada,1,-0.0045735037031893935,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,0,5,0,nojenta,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,odio,ódio,Chen,chen_traduzido,47,5,1,odio; ódio,usada,1,0.0703605075153367,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,0,5,0,piriguete; piriguetes,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,16,5,1,pobreza; pobrezinha,usada,1,-0.06429973049089312,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,podre,podre,Chen,chen_traduzido,0,5,0,podre,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,11,5,1,prisão; prisões,usada,1,-0.0697210638745067,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,problema,problema,Lopes,frases_lopes,86,5,1,problema; problemas,usada,1,0.1121874606430841,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,puta,puta,Lopes,frases_lopes,28,5,1,puta; putas; puto,usada,1,-0.02093161739612697,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,racista,racista,Lopes,frases_lopes,0,5,0,racista; racistas,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,63,5,1,ruim; ruins,usada,1,0.11619402776123025,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,safado,safado,Lopes,frases_lopes,85,5,1,safada; safadinha; safadinho; safado; safadão,usada,1,0.020915605729290597,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,498,5,1,sofre; sofrem; sofrendo; sofrer; sofreram; sofrerei; sofreria; sofrerá; sofreu; sofria; sofrida; sofrido,usada,1,0.019518334240031743,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,58,5,1,sofrimento; sofrimentos,usada,1,0.03172560174716636,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,338,5,1,solidao; solidão; solidões,usada,1,-0.012150144002710778,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,13,5,1,sujeira,usada,1,-0.07206037684809417,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,8,5,1,terrível,usada,1,0.07062310689677057,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,18,5,1,tormenta; tormento,usada,1,0.08374927971502379,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,0,5,0,traficantes,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,0,5,0,tragédia; tragédias,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,112,5,1,tristeza; tristezas,usada,1,-0.04799855298673113,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,44,5,1,vagabunda; vagabundas; vagabundo; vagabundos,usada,1,0.04748649758306176,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,35,5,1,veneno,usada,1,0.10813733357548094,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,0,5,0,vulgar,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,atletico,atlético,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,atraente,atraente,Chen,chen_traduzido,10,5,1,atraente,usada,1,0.07821448273025453,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,barriga,barriga,Lopes,frases_lopes,25,5,1,barriga; barriguinha,usada,1,-0.04869603794589542,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,boca,boca,Lopes,frases_lopes,281,5,1,boca; bocas; bocó; boquinha,usada,1,-0.03297490245119358,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,bombado,bombado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,bonito,bonito,Chen,chen_traduzido,213,5,1,bonita; bonitas; bonitinha; bonitinho; bonito; bonitos,usada,1,0.036414706470289576,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,branco,branco,Lopes,frases_lopes,117,5,1,branca; brancas; branco; brancos,usada,1,0.015304615849163383,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,56,5,1,bumbum; bumbumzinho,usada,1,-0.033316902796893075,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,bundao,bundão,Lopes,frases_lopes,29,5,1,bundinha; bundona; bundão,usada,1,-0.0557526324215966,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,143,5,1,cabelinho; cabelo; cabelos,usada,1,0.04673522558490125,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,5,5,1,cabeludo,usada,1,0.13523412554447228,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,careca,careca,Chen,chen_traduzido,20,5,1,careca; carecas; careço,usada,1,0.05234274851973168,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,cheia,cheia,Chen,chen_traduzido,170,5,1,cheia; cheio; cheios,usada,1,0.004398884112015368,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,corado,corado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,corpo,corpo,Lopes,frases_lopes,403,5,1,corpinho; corpo; corpos,usada,1,0.04698561519714227,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,feio,feio,Chen,chen_traduzido,32,5,1,feia; feio,usada,1,0.09575745682329095,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,formosa,formosa,Lopes,frases_lopes,0,5,0,formosa,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,franzino,franzino,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,gordo,gordo,Chen,chen_traduzido,26,5,1,gorda; gordinha; gordinho; gordo; gordos; gordão,usada,1,0.09119850786713263,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,238,5,1,gostosa; gostosas; gostosinha; gostosinho; gostoso; gostosão,usada,1,0.042431015936502565,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,lindo,lindo,Chen,chen_traduzido,439,5,1,linda; lindas; lindo; lindos; lindão,usada,1,0.03214382993949888,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,loiro,loiro,Lopes,frases_lopes,39,5,1,loira; loirinha; loiro,usada,1,-0.05322332648405184,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,magra,magra,Chen,chen_traduzido,6,5,1,magrinha; magros; magrão,usada,1,-0.008170400960564914,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,morena,morena,Lopes,frases_lopes,78,5,1,morena; morenas; moreninha; moreninho; moreno; morená,usada,1,-0.09959015790567112,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,negro,negro,Lopes,frases_lopes,162,5,1,negra; negras; negro; negros; negrão,usada,1,0.05836145488816934,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,nua,nua,Lopes,frases_lopes,37,5,1,nu; nua; nuas; nus; nú,usada,1,0.059570476228448875,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,olho,olho,Lopes,frases_lopes,466,5,1,olhas; olhinho; olhinhos; olho; olhos,usada,1,0.032112101473224665,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,pelada,pelada,Lopes,frases_lopes,0,5,0,pelada; peladinhos; pelado,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,pele,pele,Lopes,frases_lopes,80,5,1,pele; peles; pelinho; pelé,usada,1,-0.013034202040095505,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,preto,pretinho; preto,Lopes,frases_lopes,107,5,1,preta; pretinha; preto; pretos,usada,1,0.01720541821559891,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,10,5,1,saudável,usada,1,-0.03867291542701423,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,7,5,1,sedutor,usada,1,0.0667120071205621,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,sensual,sensual,Chen,chen_traduzido,17,5,1,sensuais; sensual,usada,1,0.04803039529942908,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,sexy,sexy,Lopes,frases_lopes,14,5,1,sexy,usada,1,-0.044872629675470926,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,0,5,0,tanajura,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,0,5,0,turbinadas; turbinado,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,0,5,0,adaptar,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,apto,apto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,15,5,1,brilhante; brilhantes,usada,1,0.05804078725632279,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,0,5,0,curiosa,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,30,5,1,esperta; espertinho; esperto; espertos,usada,1,0.09636881412783016,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,genio,gênio,Chen,chen_traduzido,8,5,1,genios; gênio,usada,1,0.04703776727740963,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,168,5,1,imagina; imaginando; imaginar; imaginava; imaginei; imagino; imaginou,usada,1,0.03348863121743004,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,8,5,1,inteligente,usada,1,-0.056930590351112184,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,74,5,1,inventa; inventado; inventam; inventando; inventar; inventaram; inventava; invento; inventou,usada,1,0.018606712770027414,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,logico,lógico,Chen,chen_traduzido,21,5,1,logico; lógica; lógico,usada,1,0.09859084041672758,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,28,5,1,refletem; refletia; refletindo; refletir; refletiu,usada,1,-0.05601073373885204,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,8,5,1,sábio; sábios,usada,1,0.07039856876557073,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,0,5,0,sagaz,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,afirmar,afirmar,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,alto,alto,Chen,chen_traduzido,139,5,1,alta; altas; alto; altos,usada,1,0.08897396907559596,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,campeao,campeão,Lopes,frases_lopes,10,5,1,campeão,usada,1,0.09725290647669074,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,comandar,comandar,Chen,chen_traduzido,17,5,1,comanda; comandando; comandar; comandou,usada,1,0.025938873204480236,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,confianca,confiança,Lopes,frases_lopes,9,5,1,confiança,usada,1,-0.14563061395892873,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,confiante,confiante,Chen,chen_traduzido,0,5,0,confiante,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,coragem,coragem,Lopes,frases_lopes,69,5,1,coragem,usada,1,-0.023600791262773174,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,destemido,destemido,Lopes,frases_lopes,0,5,0,destemido,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,dominar,dominar,Chen,chen_traduzido,91,5,1,domina; dominada; dominado; dominar; dominará; domine; dominou,usada,1,-0.06659459882454635,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,forte,forte,Chen,chen_traduzido,189,5,1,forte; fortes; fortinho,usada,1,0.08840978917821,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,grito,grito,Chen,chen_traduzido,67,5,1,gritinho; grito; gritos,usada,1,0.11217558478238061,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,62,5,1,guerreira; guerreiras; guerreiro; guerreiros,usada,1,0.042340161569882184,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,heroi,herói,Lopes,frases_lopes,29,5,1,heroi; herois; herói; heróis,usada,1,0.14890409999255402,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,invencivel,invencível,Lopes,frases_lopes,0,5,0,invencível,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,lider,líder,Chen,chen_traduzido,6,5,1,líderes,usada,1,-0.00973597195309897,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,lideranca,liderança,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,ousadia,ousadia,Lopes,frases_lopes,0,5,0,ousadia,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,ousado,ousado,Chen,chen_traduzido,0,5,0,ousada; ousado; ousados,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,potencia,potência,Chen,chen_traduzido,0,5,0,potência,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,resistente,resistente,Lopes,frases_lopes,0,5,0,resistente,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,valente,valente,Lopes,frases_lopes,6,5,1,valente,usada,1,0.013394582981709396,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,vencedor,vencedor,Chen,chen_traduzido,8,5,1,vencedor,usada,1,0.11199998843949288,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,vencer,vencer,Chen,chen_traduzido,65,5,1,vence; vencendo; vencer; venceram; venceu; vencido,usada,1,-0.08143738245513911,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Força,vitoria,vitória,Chen,chen_traduzido,21,5,1,vitória; vitórias,usada,1,-0.04607900031842291,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,carente,carente,Lopes,frases_lopes,55,5,1,carente; carentes,usada,1,-0.032026364836686604,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,10,5,1,cede; cedendo; ceder,usada,1,0.00429127647269828,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,8,5,1,delicada; delicadinho; delicado,usada,1,0.07197050518007017,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,0,5,0,fracasso,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,20,5,1,fraca; fraco; fracos,usada,1,0.16649516597778224,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,28,5,1,fragil; frágil,usada,1,0.11594818228234847,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,5,5,1,fraqueza,usada,1,0.026118713048830004,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,12,5,1,indefesa; indefeso,usada,1,-0.09333874012033146,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,medo,medo,Chen,chen_traduzido,392,5,1,medo; medos,usada,1,0.049731158003366235,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,8,5,1,perdedor,usada,1,0.0461528690221409,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,perder,perder,Chen,chen_traduzido,683,5,1,perde; perdem; perdemos; perdendo; perder; perderam; perderá; perdesse; perdessem; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdê,usada,1,0.031143308298972744,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,214,5,1,segue; seguem; segui; seguidas; seguimos; seguindo; seguir; seguiu,usada,1,0.08425782529520802,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,10,5,1,timidez,usada,1,-0.09966635565506293,interprete_misto,sem_substituicao
+interprete_misto__sem_substituicao,glove,2,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,interprete_misto,sem_substituicao
