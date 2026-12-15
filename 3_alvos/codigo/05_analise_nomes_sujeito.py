@@ -9,7 +9,7 @@ Responde a duas perguntas, para justificar a inclusão dos nomes como alvos:
 
 Entradas:
   - D:\\Downloads\\preprocessamento_unificado\\merged_df_pmi.csv (corpus limpo, 111.910 músicas)
-  - PMI_SCWEAT_E1_E4.py (ALVOS_ORIGINAIS, inventário V38)
+  - PMI_SCWEAT_E1_E4.py (ALVOS_ORIGINAIS, inventário final)
   - lopes_EXCLUSAO_FINAL.py (lista_nomes_ibge_2022: 1.000 nomes femininos e 1.000 masculinos)
 Saída: analise_nomes_ibge_sujeito.csv (resumo) na pasta deste script.
 

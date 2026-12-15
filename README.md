@@ -22,10 +22,11 @@ Cada etapa tem `codigo/` e, quando se aplica, `entradas/` e `saidas/`. Os script
 | `2_prospeccao_lopes/` | 03 | Filtros aplicados às 31.183 frases predicativas de Lopes et al. para descobrir alvos e atributos próprios do português brasileiro. Resultam 6.947 frases candidatas. Contém a entrada e a saída |
 | `3_alvos/` | 04, 05 | Coleta dos 1.000 nomes femininos e 1.000 masculinos do Censo 2022 (IBGE), análise da presença dos nomes nas letras (25,5% das músicas têm ao menos um nome) e lista final de 1.560 alvos (754 F, 806 M) |
 | `4_atributos/` | 06 | Os 233 atributos finais (122 de Chen et al. e 111 de Lopes et al.) e a tabela de famílias morfológicas das estratégias E1–E4 |
-| `5_pmi_scweat/` | 07 | PMI e SC-WEAT: resultados completos das quatro estratégias, das duas condições de alvos, dos seis corpora e dos três modelos (execução de 10–11/12/2026), além dos logs |
+| `5_pmi_scweat/` | 07 | PMI e SC-WEAT: resultados completos das quatro estratégias, das duas condições de alvos, dos seis corpora e dos três modelos, além dos logs |
 | `6_pagina_resultados/` | | Código da página interativa (Streamlit) e o script que a publica |
 | `7_metadados_interpretes_anos/` | 08, 08b–08d | Ano de lançamento e intérpretes: data do primeiro lançamento de cada gravação no MusicBrainz (49.247 músicas datadas); tipo, sexo e integrantes de cada artista no Wikidata e no MusicBrainz, com o primeiro nome no IBGE como último recurso; classificação em solo, dupla ou grupo, masculino, feminino ou misto. O Deezer (08d) foi testado e descartado: informa a data de digitalização, não a de lançamento |
 | `8_analise_ano_interprete/` | 09, 09a, 09b, 10 | PMI e SC-WEAT, com o mesmo código e os mesmos parâmetros do script 07, em recortes do corpus: por gênero do intérprete (`interpretes/`, 7 recortes) e por período de lançamento (`periodos/`, até 1979, 1980–89, 1990–99, 2000–09, 2010 em diante). Cada pasta tem as entradas (músicas de cada recorte), as saídas completas, os resumos por recorte, os logs e um PDF com o método e os resultados |
+| `9_seminario_andamento/` | | Versão detalhada do seminário de andamento (PPTX e PDF), com o passo a passo de cada etapa, as justificativas das decisões, a leitura das tabelas e os resultados das estratégias E1–E4 por gênero do intérprete e por período de lançamento. As notas do apresentador trazem a explicação completa de cada slide |
 
 ## Ordem de execução
 

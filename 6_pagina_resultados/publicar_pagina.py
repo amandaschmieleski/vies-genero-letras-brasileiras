@@ -31,7 +31,7 @@ except Exception:  # Windows sem o pacote tzdata: usa o relógio local
     ZoneInfo = None
 
 PROJETO = Path(__file__).resolve().parent
-# Resultados E1–E4 (execução de 10–11/12/2026, PMI_SCWEAT_E1_E4.py).
+# Resultados E1–E4 (PMI_SCWEAT_E1_E4.py).
 # Para publicar outra execução: defina a variável de ambiente DADOS_PMI_SCWEAT.
 DADOS = Path(os.environ.get("DADOS_PMI_SCWEAT", r"D:\Downloads\10_dezembro_E1_E4_PMI_SCWEAT"))
 APP_DIR = PROJETO / "output" / "streamlit"      # app.py e requirements.txt do visualizador
@@ -58,6 +58,46 @@ OBRIGATORIOS = [
     "sc_weat/estrategia_3_lematizacao_seletiva/todos/scweat_categorias.csv",
     "sc_weat/estrategia_4_familias_na_metrica/todos/scweat_categorias.csv",
 ]
+
+
+# Recortes do corpus (gênero do intérprete e período de lançamento): só os resumos.
+META = PROJETO / "metadados_musicbrainz"
+RESUMOS_RECORTE = ("pmi_delta_por_recorte.csv", "pmi_intensidade_por_recorte.csv",
+                   "scweat_por_recorte.csv", "scweat_intensidade_por_recorte.csv")
+RECORTES = {
+    "interpretes": (Path(r"D:\Downloads\interpretes_entradas\resumo_recortes.csv"),
+                    PROJETO / "analise_interpretes" / "resultados", 168),
+    "periodos": (Path(r"D:\Downloads\decadas_entradas\resumo_recortes.csv"),
+                 PROJETO / "analise_temporal" / "resultados", 120),
+}
+
+
+def arquivos_recortes():
+    """(origem, destino relativo) dos resumos por recorte; um recorte só entra completo."""
+    import pandas as pd
+    sel = []
+    for tipo, (entr, res, total) in RECORTES.items():
+        sc = res / "scweat_por_recorte.csv"
+        if not (entr.is_file() and sc.is_file()):
+            print(f"  recortes/{tipo}: ainda sem resultados", flush=True); continue
+        feitas = pd.read_csv(sc, encoding="utf-8-sig").groupby(
+            ["corpus_base", "substituicao_alvos", "modelo", "estrategia"]).ngroups
+        if feitas < total:
+            print(f"  recortes/{tipo}: {feitas} de {total} combinações; não publicado", flush=True); continue
+        dest = PurePosixPath("recortes", tipo)
+        sel.append((entr, dest / "resumo_recortes.csv"))
+        sel += [(res / n, dest / n) for n in RESUMOS_RECORTE if (res / n).is_file()]
+        if tipo == "interpretes":
+            cls = pd.read_csv(META / "classificacao_interpretes.csv", encoding="utf-8-sig", keep_default_na=False)
+            fontes = cls.groupby("fonte", as_index=False).agg(interpretes=("artista_corpus", "count"), musicas=("musicas", "sum"))
+            fontes["pct_musicas"] = (100 * fontes.musicas / fontes.musicas.sum()).round(1)
+            arq = res / "fontes_classificacao.csv"
+            fontes.sort_values("musicas", ascending=False).to_csv(arq, index=False, encoding="utf-8-sig")
+            sel += [(arq, dest / "fontes_classificacao.csv"),
+                    (META / "resumo_classificacao_interpretes.csv", dest / "resumo_classificacao_interpretes.csv"),
+                    (META / "classificacao_interpretes.csv", dest / "classificacao_interpretes.csv")]
+        print(f"  recortes/{tipo}: {feitas} de {total} combinações; publicado", flush=True)
+    return sel
 
 
 def git(*args, cwd, capture=False, check=True):
@@ -94,6 +134,9 @@ def abrir_no_navegador(url):
 
 def main():
     mensagem = sys.argv[1] if len(sys.argv) > 1 else "Atualiza resultados PMI e SC-WEAT e visualizador"
+    import re
+    if re.search(r"(?i)\bv\d+\b", mensagem):
+        raise RuntimeError("Mensagem de commit com número de versão.")
 
     print("Conferindo arquivos locais...", flush=True)
     if not DADOS.is_dir():
@@ -104,7 +147,7 @@ def main():
     faltando = [p for p in OBRIGATORIOS if not (DADOS / p).is_file()]
     if faltando:
         raise RuntimeError(f"Faltam tabelas obrigatórias em {DADOS}:\n  " + "\n  ".join(faltando))
-    dados = arquivos_de_dados()
+    dados = arquivos_de_dados() + arquivos_recortes()
     print(f"  {len(dados)} arquivos de dados + {len(ARQUIVOS_APP)} do app.", flush=True)
 
     tmp = Path(tempfile.mkdtemp(prefix="publicar_seminario_"))

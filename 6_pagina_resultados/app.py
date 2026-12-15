@@ -74,7 +74,7 @@ def ler(arquivos, sufixo):
     return ler_local(str(obj), obj.stat().st_mtime_ns) if isinstance(obj, Path) else ler_remoto(obj)
 
 def normalizar(df, estrategia=None):
-    """Aceita identificadores explícitos V34 ou sufixo csv_origem V34; nunca adivinha modo."""
+    """Aceita identificadores explícitos ou o sufixo de csv_origem; nunca adivinha o modo."""
     df = df.copy()
     if 'csv_origem' in df:
         ids = df['csv_origem'].astype(str).str.rsplit('__', n=1, expand=True)
@@ -88,7 +88,7 @@ def normalizar(df, estrategia=None):
     if 'conjunto_atributos' in df and not df['conjunto_atributos'].eq('todos').all():
         raise ValueError('Tabela não pertence exclusivamente ao conjunto Chen + Lopes.')
     for c in ('corpus_base', 'substituicao_alvos'):
-        if c not in df: raise ValueError(f'Coluna {c} ausente: resultado não identificado como V34.')
+        if c not in df: raise ValueError(f'Coluna {c} ausente: resultado sem identificação de corpus e condição.')
     if not df['substituicao_alvos'].isin(MODOS).all(): raise ValueError('Condição de substituição desconhecida.')
     return df
 
@@ -313,16 +313,217 @@ def painel_sc(arquivos):
     with tabs[4]: secao_segura(detalhe_atributos,arquivos,'sc_weat',f)
     with tabs[5]: secao_segura(detalhe_alvos,arquivos,'sc_weat',f)
 
+# ---------------------------------------------------------------- recortes do corpus
+RECORTES = {
+    'interpretes': {
+        'titulo': 'Gênero do intérprete',
+        'rotulo': 'Recorte (intérprete)',
+        'ordem': {'interprete_masculino': 'Masculino (todos)', 'interprete_feminino': 'Feminino (todos)',
+                  'interprete_misto': 'Misto', 'solo_masculino': 'Solo masculino', 'solo_feminino': 'Solo feminino',
+                  'grupo_masculino': 'Grupo masculino', 'grupo_feminino': 'Grupo feminino*'},
+        'fora': {'grupo_feminino'},
+        'total': 168,
+    },
+    'periodos': {
+        'titulo': 'Período de lançamento',
+        'rotulo': 'Período',
+        'ordem': {'ate_1979': 'Até 1979', '1980_1989': '1980–1989', '1990_1999': '1990–1999',
+                  '2000_2009': '2000–2009', '2010_em_diante': '2010 em diante'},
+        'fora': set(),
+        'total': 120,
+    },
+}
+BASE_REC = 'Corpus completo'
+
+EXPLICA = {
+    'interpretes': """
+**Pergunta (RQ4).** O viés de gênero medido no corpus muda conforme quem canta a música?
+
+**Como os intérpretes foram classificados (automático, sem revisão manual).**
+1. Para cada artista do corpus, buscou-se o tipo (pessoa, dupla ou grupo) e o sexo no **Wikidata**; para grupos, o sexo dos integrantes.
+2. Quando o Wikidata não tinha a informação, usou-se o **MusicBrainz** (tipo, sexo e integrantes).
+3. Para artistas solo ainda sem sexo, usou-se o **primeiro nome** no Censo 2022 do **IBGE** (nome classificado como feminino ou masculino pela maioria dos registros).
+4. Classes: solo masculino, solo feminino, grupo masculino, grupo feminino e misto (grupo ou dupla com homens e mulheres). **Duplas contam como grupo**, seguindo Betti et al. (2023), que separam apenas solo e grupo.
+5. Artistas sem informação ficam como **não identificados** e não entram em nenhum recorte.
+
+**Recortes analisados.** Cada recorte é um subconjunto do corpus geral (merged_df), processado com **o mesmo código e os mesmos parâmetros** da análise principal: PMI em janelas ±2 e SC-WEAT com Word2Vec, FastText e GloVe treinados só no recorte, nas quatro estratégias (E1–E4) e nas duas condições de alvos. São 7 recortes × 2 condições × 3 modelos × 4 estratégias = **168 combinações** de SC-WEAT.
+Os recortes se sobrepõem: *Masculino (todos)* contém solo masculino, grupo masculino e duplas masculinas.
+
+**Justificativas.** O Wikidata vem primeiro por ter sexo e integrantes mais completos para artistas brasileiros; o IBGE só entra para solo, onde o primeiro nome identifica uma pessoa. O **grupo feminino** (831 músicas) é mostrado, mas fica **fora das comparações**: há pouco texto para treinar embeddings estáveis.
+""",
+    'periodos': """
+**Pergunta (RQ4).** O viés de gênero medido no corpus muda ao longo do tempo?
+
+**Como o ano foi obtido.** Ano do **primeiro lançamento da gravação no MusicBrainz** (busca por artista e título). O ano do Deezer foi testado e **descartado**: ele guarda a data de digitalização/relançamento, e só coincidiu na mesma década em cerca de metade das músicas com os dois anos.
+
+**Períodos.** Até 1979 (décadas de 1940–1970 unidas), 1980–1989, 1990–1999, 2000–2009 e 2010 em diante (2020 unida a 2010). As décadas com poucas músicas foram unidas porque os embeddings precisam de texto suficiente para treinar.
+
+**Processamento.** Mesmo código e parâmetros da análise principal (PMI ±2; SC-WEAT com Word2Vec, FastText e GloVe treinados só no período; E1–E4; com e sem substituição): 5 períodos × 2 × 3 × 4 = **120 combinações**. Só entram as músicas com ano.
+""",
+}
+
+
+def ler_rec(arquivos, tipo, nome):
+    try:
+        d = ler(arquivos, f'recortes/{tipo}/{nome}')
+    except Exception:
+        return None
+    return d
+
+
+def base_corpus_pmi(arquivos, est, cond):
+    d, _ = carregar(arquivos, 'pmi', PMI, (est,))
+    if d.empty: return {}
+    d = d[(d.corpus_base == 'merged_df') & (d.substituicao_alvos == cond) & (d.min_contextos_atributo == 5)]
+    w = d.pivot_table(index='categoria', columns='genero', values='pmi_medio_palavras', aggfunc='first')
+    if not {'Feminino', 'Masculino'} <= set(w): return {}
+    return (w['Feminino'] - w['Masculino']).to_dict()
+
+
+def base_corpus_sc(arquivos, est, cond):
+    d, _ = carregar(arquivos, 'sc_weat', SC['Categorias'], (est,))
+    if d.empty: return pd.DataFrame()
+    d = d[(d.corpus_base == 'merged_df') & (d.substituicao_alvos == cond)]
+    if 'min_frequencia_atributo' in d: d = d[d.min_frequencia_atributo == 5]
+    return d
+
+
+def colorir(v, inverter=False):
+    if pd.isna(v): return ''
+    pos = v > 0
+    if inverter: pos = not pos
+    return 'background-color: #fde2ea' if pos else 'background-color: #dbe8f6'
+
+
+def painel_recortes(arquivos, tipo):
+    cfg = RECORTES[tipo]
+    st.header(f'{cfg["titulo"]} — PMI e SC-WEAT por recorte')
+    rec = ler_rec(arquivos, tipo, 'resumo_recortes.csv')
+    if rec is None:
+        st.info('Resultados deste recorte ainda em execução; serão publicados aqui quando a rodada terminar.')
+        st.markdown(EXPLICA[tipo]); return
+    c1, c2 = st.columns(2)
+    est = c1.selectbox('Estratégia', list(EST), format_func=EST.get, key=f'rec_{tipo}_est')
+    cond = c2.selectbox('Generalização dos alvos', list(MODOS), format_func=MODOS.get, key=f'rec_{tipo}_cond')
+    t0, t1, t2, t3, t4 = st.tabs(['Método e descritiva', 'PMI por recorte', 'SC-WEAT por recorte', 'Onde o viés é mais intenso', 'Tabelas completas'])
+    ordem = cfg['ordem']
+
+    with t0:
+        st.markdown(EXPLICA[tipo])
+        if tipo == 'interpretes':
+            cl = ler_rec(arquivos, tipo, 'resumo_classificacao_interpretes.csv')
+            if cl is not None:
+                st.subheader('Classificação dos intérpretes')
+                cl = cl.rename(columns={'categoria': 'Categoria', 'interpretes': 'Intérpretes', 'musicas': 'Músicas', 'pct_musicas': '% das músicas'})
+                st.dataframe(cl, hide_index=True, use_container_width=True)
+            fo = ler_rec(arquivos, tipo, 'fontes_classificacao.csv')
+            if fo is not None:
+                st.subheader('Fonte usada na classificação')
+                st.dataframe(fo, hide_index=True, use_container_width=True)
+        st.subheader('Recortes analisados')
+        r = rec.copy(); r['recorte'] = r['recorte'].map(ordem).fillna(r['recorte'])
+        st.dataframe(r.rename(columns={'recorte': cfg['rotulo'], 'musicas': 'Músicas', 'artistas': 'Intérpretes'}), hide_index=True, use_container_width=True)
+        if cfg['fora']: st.caption('* Fora das comparações: pouco texto para treinar os embeddings.')
+        if tipo == 'interpretes':
+            det = ler_rec(arquivos, tipo, 'classificacao_interpretes.csv')
+            if det is not None:
+                with st.expander('Classificação de cada artista (busca)'):
+                    b = st.text_input('Buscar artista', key='rec_busca_art')
+                    d = det if not b else det[det['artista_corpus'].astype(str).str.contains(b, case=False, regex=False)]
+                    tabela(d, 'classificacao_interpretes')
+
+
+    pmi = ler_rec(arquivos, tipo, 'pmi_delta_por_recorte.csv')
+    sc = ler_rec(arquivos, tipo, 'scweat_por_recorte.csv')
+
+    with t1:
+        st.caption('ΔPMI = PMI feminino − PMI masculino (mínimo de 5 janelas). Positivo (rosa): associação feminina; negativo (azul): masculina. Vazio: nenhum atributo da categoria atingiu o mínimo no recorte.')
+        if pmi is None or pmi.empty: st.info('PMI ainda em execução.')
+        else:
+            d = pmi[(pmi.estrategia == est) & (pmi.substituicao_alvos == cond)]
+            w = d.pivot_table(index='corpus_base', columns='categoria', values='delta_pmi', aggfunc='first')
+            w = w.reindex([k for k in ordem if k in w.index]).rename(index=ordem)
+            base = base_corpus_pmi(arquivos, est, cond)
+            if base: w = pd.concat([pd.DataFrame([base], index=[BASE_REC]), w])
+            w = w[[c for c in CATEGORIAS if c in w]]
+            w.index.name = cfg['rotulo']
+            st.dataframe(w.style.format('{:.2f}', na_rep='').map(colorir), use_container_width=True)
+            if base:
+                comp = w.drop(index=[BASE_REC] + [ordem[k] for k in cfg['fora'] if k in ordem], errors='ignore')
+                mesma = sum(1 for r in comp.index for c in comp.columns if pd.notna(comp.loc[r, c]) and pd.notna(w.loc[BASE_REC, c]) and (comp.loc[r, c] > 0) == (w.loc[BASE_REC, c] > 0))
+                tot = int(comp.notna().sum().sum())
+                st.markdown(f'**Leitura:** {mesma} de {tot} células seguem a direção do corpus completo.')
+
+    with t2:
+        st.caption('d do SC-WEAT: positivo (azul) = mais próximo do masculino; negativo (rosa) = do feminino. Negrito: p < 0,05 (teste de permutação, nominal). Embeddings treinados só com as músicas de cada recorte.')
+        if sc is None or sc.empty: st.info('SC-WEAT ainda em execução.')
+        else:
+            mod = st.radio('Modelo', list(MODELOS), format_func=MODELOS.get, horizontal=True, key=f'rec_{tipo}_mod')
+            d = sc[(sc.estrategia == est) & (sc.substituicao_alvos == cond) & (sc.modelo == mod)]
+            b = base_corpus_sc(arquivos, est, cond)
+            linhas = []
+            if not b.empty:
+                bb = b[b.modelo == mod]
+                linhas.append(bb.assign(corpus_base=BASE_REC)[['corpus_base', 'categoria', 'effect_size_d', 'p_value']])
+            linhas.append(d[['corpus_base', 'categoria', 'effect_size_d', 'p_value']])
+            t = pd.concat(linhas)
+            dd = t.pivot_table(index='corpus_base', columns='categoria', values='effect_size_d', aggfunc='first')
+            pp = t.pivot_table(index='corpus_base', columns='categoria', values='p_value', aggfunc='first')
+            idx = [BASE_REC] + [k for k in ordem if k in dd.index]
+            dd = dd.reindex([i for i in idx if i in dd.index]); pp = pp.reindex(dd.index)
+            dd = dd[[c for c in CATEGORIAS if c in dd]]; pp = pp[dd.columns]
+            dd.index = [ordem.get(i, i) for i in dd.index]; pp.index = dd.index
+            dd.index.name = cfg['rotulo']
+            sig = pp.lt(0.05)
+            st.dataframe(dd.style.format('{:.2f}', na_rep='').map(lambda v: colorir(v, inverter=True))
+                         .apply(lambda _: sig.map(lambda x: 'font-weight: bold' if x else 'color: #888').values, axis=None),
+                         use_container_width=True)
+            comp = d[~d.corpus_base.isin(cfg['fora'])]
+            ns = int((comp.p_value < 0.05).sum())
+            st.markdown(f'**Leitura ({MODELOS[mod]}):** {ns} de {len(comp)} testes com p < 0,05 nos recortes comparados.')
+            feitas = sc.groupby(['corpus_base', 'substituicao_alvos', 'modelo', 'estrategia']).ngroups
+            if feitas < cfg['total']: st.caption(f'Em execução: {feitas} de {cfg["total"]} combinações.')
+
+    with t3:
+        st.caption('Intensidade descritiva por recorte: |ΔPMI| médio nas categorias e número de testes SC-WEAT significativos (6 categorias × 3 modelos = 18). Recortes de tamanhos diferentes: mais texto tende a dar mais testes significativos; não há teste de diferença entre recortes.')
+        pi = ler_rec(arquivos, tipo, 'pmi_intensidade_por_recorte.csv')
+        si = ler_rec(arquivos, tipo, 'scweat_intensidade_por_recorte.csv')
+        tab = pd.DataFrame(index=[k for k in ordem])
+        tab['Músicas'] = rec.set_index('recorte')['musicas']
+        if pi is not None and not pi.empty:
+            x = pi[(pi.estrategia == est) & (pi.substituicao_alvos == cond)].set_index('corpus_base')
+            tab['|ΔPMI| médio'] = x['media_abs_delta_pmi']
+        if si is not None and not si.empty:
+            x = si[(si.estrategia == est) & (si.substituicao_alvos == cond)].groupby('corpus_base')
+            tab['SC-WEAT p<0,05 (de 18)'] = x['categorias_significativas'].sum()
+            tab['|d| médio (significativos)'] = x['media_abs_d_significativas'].mean()
+        tab.index = [ordem[k] for k in tab.index]; tab.index.name = cfg['rotulo']
+        st.dataframe(tab.style.format({'Músicas': '{:,.0f}', '|ΔPMI| médio': '{:.2f}', 'SC-WEAT p<0,05 (de 18)': '{:.0f}', '|d| médio (significativos)': '{:.2f}'}, na_rep=''), use_container_width=True)
+
+    with t4:
+        for nome, titulo in [('pmi_delta_por_recorte.csv', 'ΔPMI por recorte, categoria, estratégia e condição'),
+                             ('scweat_por_recorte.csv', 'SC-WEAT por recorte, modelo, categoria, estratégia e condição'),
+                             ('pmi_intensidade_por_recorte.csv', 'Intensidade PMI'),
+                             ('scweat_intensidade_por_recorte.csv', 'Intensidade SC-WEAT')]:
+            d = ler_rec(arquivos, tipo, nome)
+            if d is None: continue
+            st.subheader(titulo)
+            d = d.copy(); d['corpus_base'] = d['corpus_base'].map(ordem).fillna(d['corpus_base'])
+            tabela(d, f'{tipo}_{nome.removesuffix(".csv")}')
+
+
 def main():
     st.set_page_config(page_title='Seminário | PMI e SC-WEAT',page_icon='🎼',layout='wide')
     st.title('Viés de gênero em letras de músicas')
-    st.caption('Seminário em andamento · Resultados E1–E4 (execução de 10–11/12/2026) · inventário refinado · Versão somente tabelas')
+    st.caption('Seminário em andamento · Resultados E1–E4 · análises por gênero do intérprete e por período de lançamento')
     atualizado=ROOT/'atualizado_em.txt'
     if atualizado.is_file():
         st.markdown(f"🕒 **Última atualização:** {atualizado.read_text(encoding='utf-8').strip()}")
     with st.sidebar:
         st.markdown('### Explorar resultados')
-        pagina=st.radio('Análise',['Início','PMI','SC-WEAT','Auditoria da execução'])
+        PAGS=['Início','PMI','SC-WEAT','Gênero do intérprete','Período de lançamento','Auditoria da execução']
+        ATALHOS={'interpretes':3,'periodos':4,'pmi':1,'scweat':2}
+        pagina=st.radio('Análise',PAGS,index=ATALHOS.get(st.query_params.get('pagina',''),0))
         st.markdown(f'[Repositório GitHub]({GITHUB})')
         if atualizado.is_file(): st.caption(f"Atualizado em {atualizado.read_text(encoding='utf-8').strip()}")
         if st.button('Atualizar leitura dos dados'): st.cache_data.clear(); st.rerun()
@@ -333,7 +534,7 @@ def main():
     st.caption(f'Fonte: {fonte}')
     if pagina=='Início':
         a,b,c=st.columns(3); a.metric('Alvos originais',1560); b.metric('Marcadores generalizados',8); c.metric('Atributos de referência',233)
-        st.caption('Inventário V38: 754 alvos femininos, 806 masculinos; 122 atributos de Chen e 111 de Lopes. Não são contagens de elegibilidade.')
+        st.caption('Inventário: 754 alvos femininos, 806 masculinos; 122 atributos de Chen e 111 de Lopes. Não são contagens de elegibilidade.')
         l,r=st.columns(2)
         with l:
             st.subheader('PMI'); st.write('Seis corpora, dois modos de alvos, quatro estratégias (E1–E4) e seis mínimos de contexto (1, 5, 10, 15, 20, 25).')
@@ -350,6 +551,8 @@ def main():
         tabela(pd.DataFrame(rows),'disponibilidade')
     elif pagina=='PMI': painel_pmi(arquivos)
     elif pagina=='SC-WEAT': painel_sc(arquivos)
+    elif pagina=='Gênero do intérprete': secao_segura(painel_recortes,arquivos,'interpretes')
+    elif pagina=='Período de lançamento': secao_segura(painel_recortes,arquivos,'periodos')
     else:
         st.header('Auditoria e parâmetros')
         for p in ['validacao_pares_corpora.csv','pmi/relatorio_execucoes_pmi.csv','sc_weat/relatorio_execucoes.csv','sc_weat/normalizacao_corpus.csv','sc_weat/parametros_scweat.csv']:

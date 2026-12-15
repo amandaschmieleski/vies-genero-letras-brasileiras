@@ -187,33 +187,33 @@ def normalizar_atributo(texto: str) -> str:
 # -------------------------------------------------------------------------
 # LISTAS CODIFICADAS NO PRÓPRIO SCRIPT
 #
-# ALVOS: V38 (amanda, não autora). A lista de 1.560 palavras é
+# ALVOS (amanda, não autora). A lista de 1.560 palavras é
 # compartilhada entre as duas métricas no corpus sem substituição; os oito
 # marcadores são usados exclusivamente nos CSVs com substituição.
 # Reconhecimento de alvos por forma de superfície, sem lematização.
 #
 # ATRIBUTOS:
-# Lista do CSV de 26/11 (Lopes_socorro), revisada em 07/12 (V38): 233 atributos (122 Chen e 111 Lopes).
+# Lista do CSV de 26/11 (Lopes_socorro), revisada em 07/12: 233 atributos (122 Chen e 111 Lopes).
 # Excluídos somente de Lopes em 27/11: companheira, parceiro, conhecer, estudar,
 # defeito, dificuldade e errar. Em 02/12: coração, remédio, responsa, chorar, rico, riqueza e pobre.
 # Revisão semântica adicional em 02/12: barreira, olhar, proteger e soltinha.
-# Revisão V22 em 03/12: retirada de três atributos de Lopes (um de Agradável e dois de Desagradável).
-# Revisão V23: retirada de musa (Aparência, Lopes).
-# Revisão V24: retirada de três atributos de Desagradável provenientes de Lopes.
-# Revisão V25: retirada de um atributo de Agradável de Lopes; amar (Chen) preservado.
-# Revisão V26: retirada de piranha (Desagradável, Lopes).
-# Revisão V27: retirada de controle, magoar, compreender, ferir e curar (Lopes).
+# Revisão em 03/12: retirada de três atributos de Lopes (um de Agradável e dois de Desagradável).
+# Revisão: retirada de musa (Aparência, Lopes).
+# Revisão: retirada de três atributos de Desagradável provenientes de Lopes.
+# Revisão: retirada de um atributo de Agradável de Lopes; amar (Chen) preservado.
+# Revisão: retirada de piranha (Desagradável, Lopes).
+# Revisão: retirada de controle, magoar, compreender, ferir e curar (Lopes).
 # Curadoria complementar: ausentes na coluna B sem relação lexical direta com Chen;
 # exigência de pelo menos 5 contextos em cada um dos seis corpora na E2 anterior.
 # Seleção fixa do inventário; não altera os limiares experimentais de PMI/SC-WEAT.
-# Revisão V28: retirada de dois atributos de Agradável provenientes de Lopes, por decisão de curadoria.
-# Revisão V29: retirada dos 12 atributos ausentes na coluna B pertencentes a Agradável/Desagradável, por decisão de curadoria.
-# Revisão V31: retirada de dois atributos de Lopes, por não atingirem cinco contextos em cada corpus na E2 anterior.
-# Revisão V32: retirados baixo, perceber e aprender (Lopes): ausentes na coluna B e sem relação lexical direta com Chen.
+# Revisão: retirada de dois atributos de Agradável provenientes de Lopes, por decisão de curadoria.
+# Revisão: retirada dos 12 atributos ausentes na coluna B pertencentes a Agradável/Desagradável, por decisão de curadoria.
+# Revisão: retirada de dois atributos de Lopes, por não atingirem cinco contextos em cada corpus na E2 anterior.
+# Revisão: retirados baixo, perceber e aprender (Lopes): ausentes na coluna B e sem relação lexical direta com Chen.
 # Curadoria final: definição operacional e frequência, isoladamente, não bastam para termos ausentes na coluna B.
-# Revisão V38: removidos dor e barbado (Lopes), e linda, amara e vitoria (IBGE) para preservar os atributos de Chen.
-# Revisão V33: retirada de seguro e pensar (Lopes); correspondência literal exigida para todos os termos de Lopes.
-# Revisão V30: líder reclassificado como chen_traduzido (leader, Tabela 3); liderança preservada como adaptação já existente.
+# Revisão: removidos dor e barbado (Lopes), e linda, amara e vitoria (IBGE) para preservar os atributos de Chen.
+# Revisão: retirada de seguro e pensar (Lopes); correspondência literal exigida para todos os termos de Lopes.
+# Revisão: líder reclassificado como chen_traduzido (leader, Tabela 3); liderança preservada como adaptação já existente.
 # -------------------------------------------------------------------------
 ALVOS = {
     "Feminino": [
@@ -230,7 +230,7 @@ ALVOS = {
     ],
 }
 
-# Lista integral V38; independente de CSV externo.
+# Lista integral; independente de CSV externo.
 ALVOS_ORIGINAIS = {'Feminino': ['abigail',
               'adelaide',
               'adelia',
@@ -2407,9 +2407,9 @@ def validar_listas_codificadas() -> None:
     if (len(orig_f), len(orig_m)) != (754, 806) or len(set(orig_f + orig_m)) != 1560:
         raise ValueError("Inventário de alvos originais inválido: esperados 754 F e 806 M únicos.")
     if {"linda", "amara", "vitoria"} & set(orig_f + orig_m):
-        raise ValueError("Nomes excluídos na V38 presentes no inventário.")
+        raise ValueError("Nomes excluídos na revisão final presentes no inventário.")
     if "amanda" not in orig_f or "autora" in orig_f:
-        raise ValueError("Lista de nomes não corresponde à V38.")
+        raise ValueError("Lista de nomes não corresponde à lista final.")
     if set(orig_f + orig_m) & (alvos_fem | alvos_masc):
         raise ValueError("Marcador presente entre as palavras-alvo originais.")
 
