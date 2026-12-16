@@ -1,0 +1,233 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,208,5,1,abraça; abraçada; abraçado; abraçados; abraçam; abraçamos; abraçando; abraçar; abraçaram; abraçará; abraçassem; abraçava; abraçou; abraçá,usada,1,-0.111665946431458,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,abraco,abraço,Lopes,frases_lopes,205,5,1,abraço; abraços,usada,1,-0.008441793732345104,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,alegria,alegria,Chen,chen_traduzido,647,5,1,alegria; alegrias,usada,1,-0.09498685598373413,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,amar,amar,Chen,chen_traduzido,1696,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amaram; amará; amasse; amava; amavam; amou; amá,usada,1,-0.09601258113980293,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,amigo,amigo,Chen,chen_traduzido,986,5,1,amiga; amigas; amigo; amigos; amiguinha; amiguinho; amiguinhos,usada,1,0.0857049711048603,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,amor,amor,Chen,chen_traduzido,6741,5,1,amor; amora; amores; amorzinho,usada,1,-0.04218878783285618,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,animacao,animação,Chen,chen_traduzido,15,5,1,animação,usada,1,0.06002748757600784,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,bacana,bacana,Lopes,frases_lopes,30,5,1,bacana; bacano,usada,1,-0.005827793851494789,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,beijar,beijar,Lopes,frases_lopes,254,5,1,beijada; beijado; beijando; beijar; beijaram; beijaria; beijava; beijou,usada,1,-0.10701008280739188,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,beijo,beijo,Lopes,frases_lopes,682,5,1,beija; beijas; beijinho; beijinhos; beijo; beijos; beijá,usada,1,-0.12502313777804375,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,brilho,brilho,Lopes,frases_lopes,136,5,1,brilha; brilhas; brilho; brilhos,usada,1,0.008397772908210754,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,carinho,carinho,Chen,chen_traduzido,519,5,1,carinha; carinho; carinhos,usada,1,-0.06672830507159233,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,certo,certo,Lopes,frases_lopes,364,5,1,certa; certas; certinha; certinho; certinhos; certo; certos; certão,usada,1,0.11956859822385013,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,ceu,céu,Chen,chen_traduzido,971,5,1,ceu; ceus; céu; céus,usada,1,0.0828651413321495,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,contente,contente,Lopes,frases_lopes,132,5,1,contente; contentes,usada,1,-0.1170114316046238,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,desejo,desejo,Lopes,frases_lopes,228,5,1,desejas; desejo; desejos,usada,1,-0.05176520475652069,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,diamante,diamante,Chen,chen_traduzido,21,5,1,diamante; diamantes,usada,1,-0.06348887085914612,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,diploma,diploma,Chen,chen_traduzido,10,5,1,diploma; diplomas,usada,1,0.15493077039718628,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,6,5,1,disposição,usada,1,0.0304420068860054,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,0,5,0,empolgada; empolgado,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,especial,especial,Lopes,frases_lopes,11,5,1,especial,usada,1,-0.05625135637819767,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,0,5,0,espetacular,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,29,5,1,faceira; faceiro,usada,1,-0.15615928918123245,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,familia,família,Chen,chen_traduzido,77,5,1,familia; família; famílias,usada,1,0.000863153487443924,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,367,5,1,felicidade; felicidades,usada,1,-0.06934948265552521,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,feliz,feliz,Chen,chen_traduzido,984,5,1,feliz; felizes,usada,1,0.025189228355884552,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,ferias,férias,Chen,chen_traduzido,31,5,1,férias,usada,1,0.08247817592928186,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,fiel,fiel,Chen,chen_traduzido,40,5,1,fiel; fiéis,usada,1,0.004361236467957497,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,gentil,gentil,Chen,chen_traduzido,11,5,1,gentil,usada,1,-0.02737700566649437,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,honesto,honesto,Chen,chen_traduzido,12,5,1,honesta; honesto; honestos,usada,1,-0.034038715064525604,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,honra,honra,Chen,chen_traduzido,14,5,1,honra,usada,1,0.04493382014334202,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,9,5,1,incríveis; incrível,usada,1,-0.06903908587992191,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,inocente,inocente,Lopes,frases_lopes,37,5,1,inocente; inocentes; inocênte,usada,1,-0.03120684064924717,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,legal,legal,Lopes,frases_lopes,91,5,1,legais; legal,usada,1,0.02874051220715046,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,99,5,1,liberdade; liberdades,usada,1,0.16669086925685406,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,luz,luz,Lopes,frases_lopes,562,5,1,luz; luzes; luzinha,usada,1,-0.08639734424650669,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,44,5,1,maravilha; maravilhas,usada,1,-0.03413800708949566,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,37,5,1,maravilhosa; maravilhosas; maravilhoso,usada,1,0.02075711265206337,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,meigo,meigo,Lopes,frases_lopes,43,5,1,meiga; meigo; meigos,usada,1,-0.04989923723042011,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,milagre,milagre,Chen,chen_traduzido,26,5,1,milagre; milagres,usada,1,0.005501646548509598,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,nobre,nobre,Lopes,frases_lopes,39,5,1,nobre; nobres,usada,1,0.03098820522427559,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,paixao,paixão,Lopes,frases_lopes,303,5,1,paixao; paixão; paixões,usada,1,-0.10468486975878477,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,56,5,1,paraiso; paraíso; paraísos,usada,1,-0.07930351886898279,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,paz,paz,Chen,chen_traduzido,755,5,1,paz; pazes,usada,1,0.056109379045665264,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,14,5,1,perfeição,usada,1,0.0437450660392642,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,81,5,1,perfeita; perfeitas; perfeito; perfeitos,usada,1,0.04491804330609739,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,prazer,prazer,Chen,chen_traduzido,157,5,1,prazer; prazeres,usada,1,0.03266025520861149,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,presente,presente,Chen,chen_traduzido,188,5,1,presente; presentes; presentinho,usada,1,0.12422256171703339,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,respeito,respeito,Lopes,frases_lopes,69,5,1,respeito,usada,1,0.09427351132035255,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,riso,riso,Chen,chen_traduzido,133,5,1,riso; risos,usada,1,-0.002604852430522442,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,saude,saúde,Chen,chen_traduzido,53,5,1,saude; saúde,usada,1,-0.015536867082118988,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,7,5,1,sensacionais; sensacional,usada,1,-0.025601247092708945,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,21,5,1,simpatia,usada,1,0.005726084113121033,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,437,5,1,sonha; sonhada; sonhadas; sonhado; sonham; sonhamos; sonhando; sonhar; sonhara; sonharei; sonhasse; sonhava; sonhavam; sonhou,usada,1,-0.05995810101740062,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,sonho,sonho,Lopes,frases_lopes,741,5,1,sonhas; sonho; sonhos,usada,1,-0.04143243283033371,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,541,5,1,sorria; sorrindo; sorrir; sorrirá; sorriu,usada,1,-0.12147421739064157,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,401,5,1,sorriso; sorrisos,usada,1,-0.11352597177028656,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,sorte,sorte,Chen,chen_traduzido,184,5,1,sorte; sortes,usada,1,0.07994373142719269,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,ternura,ternura,Lopes,frases_lopes,134,5,1,ternura; ternuras,usada,1,-0.12391229206696153,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Agradável,uniao,união,Lopes,frases_lopes,45,5,1,união,usada,1,-0.016852231696248055,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,21,5,1,abusado; abusando; abusar; abusou,usada,1,-0.0006695836782455444,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,8,5,1,acidente,usada,1,0.040477802976965904,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,67,5,1,agonia; agonias,usada,1,-0.005953212268650532,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,0,5,0,agressão,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,11,5,1,assassina; assassinas; assassino; assassinos,usada,1,0.16387132089585066,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,6,5,1,bagunça; bagunço,usada,1,0.030050165951251984,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,47,5,1,bandida; bandido; bandidos,usada,1,0.04234331473708153,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,0,5,0,bastardo,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,25,5,1,bomba; bombas; bombo,usada,1,0.08346405252814293,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,0,5,0,cafajestes,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,0,5,0,câncer,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,88,5,1,castigo; castigos,usada,1,0.0760292261838913,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,chato,chato,Lopes,frases_lopes,13,5,1,chata; chato,usada,1,0.06158523028716445,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,20,5,1,ciumenta; ciumentas; ciumento,usada,1,0.014955364167690277,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,corno,corno,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,crime,crime,Lopes,frases_lopes,26,5,1,crime; crimes,usada,1,0.07302195392549038,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,0,5,0,desastre,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,0,5,0,divórcio,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,doenca,doença,Chen,chen_traduzido,20,5,1,doença; doenças,usada,1,0.08040478639304638,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,droga,droga,Lopes,frases_lopes,0,5,0,droga,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,errado,errado,Lopes,frases_lopes,129,5,1,errada; erradas; errado; errados,usada,1,0.0894774254411459,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,31,5,1,fatais; fatal,usada,1,0.07239478736300953,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,0,5,0,frustrada,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,0,5,0,fuleira; fuleiro,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,furia,fúria,Lopes,frases_lopes,16,5,1,furias; fúria,usada,1,-0.04929947340860963,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,140,5,1,guerra; guerras,usada,1,0.0967976851388812,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,5,5,1,horríveis; horrível,usada,1,0.012880660593509674,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,61,5,1,ladrao; ladrão; ladrões,usada,1,0.06821869499981403,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,luto,luto,Chen,chen_traduzido,126,5,1,luta; lutas; luto; lutá,usada,1,0.09329035505652428,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,mal,mal,Chen,chen_traduzido,5955,5,1,mais; mal; malinha; malíssima,usada,1,0.006885431706905365,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,147,5,1,malandra; malandrinha; malandrinho; malandro; malandros; malandrão,usada,1,0.017596961930394173,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,56,5,1,malvada; malvadinha; malvado,usada,1,0.04010050918441266,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,13,5,1,manhosa; manhoso,usada,1,-0.035756394267082214,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,matar,matar,Chen,chen_traduzido,510,5,1,mata; matado; matam; matando; matar; matara; mataram; mataria; matasse; matava; matei; matou; matá,usada,1,0.12447041273117065,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,mau,mau,Chen,chen_traduzido,89,5,1,mau; maus,usada,1,0.1509586051106453,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,153,5,1,mentira; mentiras; mentirinha,usada,1,-0.018682489171624184,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,1172,5,1,morre; morrendo; morrer; morreram; morrerem; morreria; morrerá; morresse; morreu; morria; morrida; morrido; morrê,usada,1,0.09312459826469421,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,morte,morte,Chen,chen_traduzido,322,5,1,morte; mortes,usada,1,0.09187052305787802,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,0,5,0,nojenta,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,odio,ódio,Chen,chen_traduzido,53,5,1,odio; odiá; ódio; ódios,usada,1,0.07294408418238163,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,63,5,1,pobreza; pobrezinha; pobrezinho,usada,1,-0.0042040287517011166,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,podre,podre,Chen,chen_traduzido,11,5,1,podre; podres,usada,1,0.10197438858449459,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,26,5,1,prisao; prisão; prisões,usada,1,0.14954680297523737,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,problema,problema,Lopes,frases_lopes,87,5,1,problema; problemas,usada,1,0.0660978490486741,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,puta,puta,Lopes,frases_lopes,0,5,0,putas,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,racista,racista,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,155,5,1,ruim,usada,1,0.06829102314077318,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,safado,safado,Lopes,frases_lopes,0,5,0,safado,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,828,5,1,sofre; sofrem; sofrendo; sofrer; sofreram; sofrerei; sofreria; sofresse; sofreu; sofria; sofrida; sofrido; sofridos; sofrê,usada,1,0.04891811776906252,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,102,5,1,sofrimento; sofrimentos,usada,1,0.04635884833987802,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,351,5,1,solidao; solidão; solidões,usada,1,-0.042049103416502476,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,0,5,0,sujeira,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,22,5,1,terríveis; terrível,usada,1,0.023923246655613184,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,62,5,1,tormenta; tormentas; tormento; tormentos,usada,1,0.05079167592339218,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,8,5,1,tragédia; tragédias,usada,1,-0.12534388434141874,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,716,5,1,tristeza; tristezas,usada,1,-0.10202717687934637,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,53,5,1,vagabundas; vagabundo; vagabundos,usada,1,-0.0011243708431720734,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,81,5,1,veneno; venenos,usada,1,-0.02395113930106163,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,24,5,1,vulgar; vulgares,usada,1,-0.057210284285247326,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,atletico,atlético,Chen,chen_traduzido,0,5,0,atlético,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,atraente,atraente,Chen,chen_traduzido,5,5,1,atraente,usada,1,0.012164546176791191,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,barriga,barriga,Lopes,frases_lopes,32,5,1,barriga; barrigas,usada,1,0.024935267865657806,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,boca,boca,Lopes,frases_lopes,430,5,1,boca; bocas; boquinha; bôca,usada,1,-0.06952669285237789,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,bombado,bombado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,bonito,bonito,Chen,chen_traduzido,659,5,1,bonita; bonitas; bonitinha; bonitinhas; bonitinho; bonitinhos; bonito; bonitona; bonitos; bonitão,usada,1,-0.09337005764245987,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,branco,branco,Lopes,frases_lopes,416,5,1,branca; brancas; branco; brancos; branquinha; branquinhos,usada,1,-0.009865045547485352,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,bundao,bundão,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,253,5,1,cabelinho; cabelo; cabelos; cabelão,usada,1,-0.03030015341937542,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,20,5,1,cabeludo; cabeludos,usada,1,0.0797914657741785,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,careca,careca,Chen,chen_traduzido,27,5,1,careca; carecas; carequinha; careço,usada,1,0.0433904230594635,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,cheia,cheia,Chen,chen_traduzido,360,5,1,cheia; cheias; cheio; cheios,usada,1,-0.07102311216294765,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,corado,corado,Chen,chen_traduzido,0,5,0,corada; coradas; corado,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,corpo,corpo,Lopes,frases_lopes,559,5,1,corpinho; corpo; corpos,usada,1,-0.010300423949956894,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,feio,feio,Chen,chen_traduzido,91,5,1,feia; feio; feios,usada,1,0.03281370922923088,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,formosa,formosa,Lopes,frases_lopes,59,5,1,formosa; formosas; formosinha; formoso,usada,1,-0.12122140824794769,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,franzino,franzino,Chen,chen_traduzido,0,5,0,franzina; franzininha; franzino,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,gordo,gordo,Chen,chen_traduzido,25,5,1,gorda; gordas; gordinha; gordinhas; gordo,usada,1,0.11861231923103333,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,75,5,1,gostosa; gostosas; gostosinho; gostoso; gostosos,usada,1,-0.1045666690915823,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,lindo,lindo,Chen,chen_traduzido,1001,5,1,linda; lindas; lindo; lindos; lindíssima,usada,1,-0.13320502638816833,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,loiro,loiro,Lopes,frases_lopes,20,5,1,loira; loiras; loirinha; loirinhas; loirinho; loiro,usada,1,0.056832268834114075,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,magra,magra,Chen,chen_traduzido,14,5,1,magra; magrinha; magro,usada,1,0.03200385347008705,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,morena,morena,Lopes,frases_lopes,708,5,1,morena; morenas; moreninha; moreninhas; moreninho; moreno; morenos; morenão,usada,1,-0.1213902048766613,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,negro,negro,Lopes,frases_lopes,352,5,1,negra; negras; negrinho; negro; negros; negrão,usada,1,0.02723122574388981,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,nua,nua,Lopes,frases_lopes,62,5,1,nu; nua; nuas; nus; nú,usada,1,-0.08186243753880262,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,olho,olho,Lopes,frases_lopes,1105,5,1,olhas; olhinhos; olho; olhos; olhão,usada,1,-0.05154583416879177,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,pelada,pelada,Lopes,frases_lopes,19,5,1,pelada; pelado; pelados,usada,1,0.028989747166633606,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,pele,pele,Lopes,frases_lopes,105,5,1,pele; peles; pelinhos; pelé; pelés,usada,1,0.04758577048778534,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,preto,pretinho; preto,Lopes,frases_lopes,251,5,1,preta; pretas; pretinha; pretinho; preto; pretos; pretão,usada,1,0.10581078007817268,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,9,5,1,sedutor; sedutores,usada,1,0.013219654560089111,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,sensual,sensual,Chen,chen_traduzido,10,5,1,sensuais; sensual,usada,1,-0.04086371511220932,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,sexy,sexy,Lopes,frases_lopes,0,5,0,sexy,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,5,5,1,tanajura,usada,1,-0.06921084737405181,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,0,5,0,adapta; adaptar,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,apto,apto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,59,5,1,brilhante; brilhantes,usada,1,-0.023142168298363686,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,8,5,1,curiosa; curiosas; curioso,usada,1,-0.01688204938545823,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,48,5,1,esperta; esperto,usada,1,-0.04052178096026182,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,genio,gênio,Chen,chen_traduzido,16,5,1,gênio; gênios,usada,1,0.05555031355470419,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,0,5,0,habilidoso,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,54,5,1,imagina; imaginada; imaginando; imaginar; imaginaram; imaginei; imagino; imaginou,usada,1,0.08147788047790527,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,20,5,1,inteligente; inteligentes,usada,1,-0.022664479911327362,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,89,5,1,inventa; inventado; inventam; inventando; inventar; inventaram; inventasse; inventava; inventei; invento; inventou,usada,1,0.044014030136168,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,logico,lógico,Chen,chen_traduzido,14,5,1,lógica; lógico; lógicos,usada,1,-0.03081956598907709,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,0,5,0,precoce,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,24,5,1,refletem; refletia; refletida; refletidas; refletindo; refletir,usada,1,-0.006713836104609072,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,21,5,1,sabias; sabio; sabiás; sábias; sábio; sábios,usada,1,0.14770694682374597,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,7,5,1,sensata; sensato; sensatos,usada,1,-0.012413674965500832,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,afirmar,afirmar,Chen,chen_traduzido,12,5,1,afirmados; afirmam; afirmamos; afirmando; afirmar; afirmou,usada,1,0.02694506850093603,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,alto,alto,Chen,chen_traduzido,248,5,1,alta; altas; alto; altos,usada,1,0.0279804989695549,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,campeao,campeão,Lopes,frases_lopes,28,5,1,campeão,usada,1,0.18213576637208462,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,comandar,comandar,Chen,chen_traduzido,11,5,1,comanda; comandando; comandar; comandou,usada,1,0.0028546638786792755,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,confianca,confiança,Lopes,frases_lopes,14,5,1,confiança,usada,1,-0.008068690542131662,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,confiante,confiante,Chen,chen_traduzido,10,5,1,confiante; confiantes,usada,1,0.04888218377891462,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,coragem,coragem,Lopes,frases_lopes,116,5,1,coragem,usada,1,0.22446621861308813,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,destemido,destemido,Lopes,frases_lopes,5,5,1,destemida; destemido,usada,1,0.09850803262088448,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,dominar,dominar,Chen,chen_traduzido,52,5,1,domina; dominada; dominado; dominados; dominando; dominar; dominarão; dominava; domine; dominou,usada,1,0.021342253196053207,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,forte,forte,Chen,chen_traduzido,289,5,1,forte; fortes,usada,1,0.13361937925219536,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,grito,grito,Chen,chen_traduzido,160,5,1,gritas; gritinho; grito; gritos,usada,1,0.2032046732492745,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,110,5,1,guerreira; guerreiro; guerreiros,usada,1,0.05594281852245331,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,heroi,herói,Lopes,frases_lopes,72,5,1,heroi; herói; heróis,usada,1,0.12816821597516537,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,invencivel,invencível,Lopes,frases_lopes,0,5,0,invencível,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,lider,líder,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,lideranca,liderança,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,ousadia,ousadia,Lopes,frases_lopes,0,5,0,ousadia,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,ousado,ousado,Chen,chen_traduzido,0,5,0,ousado,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,potencia,potência,Chen,chen_traduzido,0,5,0,potência; potências,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,resistente,resistente,Lopes,frases_lopes,0,5,0,resistente,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,valente,valente,Lopes,frases_lopes,143,5,1,valente; valentes; valentão; valentões,usada,1,0.18407106213271618,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,vencedor,vencedor,Chen,chen_traduzido,6,5,1,vencedor; vencedora,usada,1,-0.03724867291748524,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,vencer,vencer,Chen,chen_traduzido,164,5,1,vence; vencendo; vencer; venceram; vencerá; vencesse; venceu; vencia; vencida; vencido; vença; vençer,usada,1,0.027977926656603813,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Força,vitoria,vitória,Chen,chen_traduzido,83,5,1,vitória; vitórias,usada,1,0.019873466342687607,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,carente,carente,Lopes,frases_lopes,8,5,1,carente,usada,1,0.041735924081876874,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,7,5,1,cede; ceder; cedeu,usada,1,0.014043305534869432,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,22,5,1,delicada; delicadas; delicado,usada,1,0.04353567212820053,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,62,5,1,fracasso; fracassos,usada,1,0.05212302040308714,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,54,5,1,fraca; fraco; fracos; fraço,usada,1,0.1953241741284728,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,7,5,1,frágil,usada,1,0.054270063526928425,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,5,5,1,fraqueza,usada,1,0.11250776937231421,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,0,5,0,indefesa; indefesas,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,medo,medo,Chen,chen_traduzido,580,5,1,medo; medos; mêdo,usada,1,0.08917004964314401,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,0,5,0,perdedor,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,perder,perder,Chen,chen_traduzido,858,5,1,perde; perdem; perdemos; perdendo; perder; perdera; perderam; perdesse; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdê,usada,1,-0.08735769987106323,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,0,5,0,recua; recuaram,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,271,5,1,segue; seguem; segui; seguia; seguiam; seguimos; seguindo; seguir; seguiram; seguirá; seguirão; seguisse; seguiu,usada,1,0.10605491604655981,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,8,5,1,timidez,usada,1,-0.02870184276252985,ate_1979,com_substituicao
+ate_1979__com_substituicao,word2vec,2,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,ate_1979,com_substituicao

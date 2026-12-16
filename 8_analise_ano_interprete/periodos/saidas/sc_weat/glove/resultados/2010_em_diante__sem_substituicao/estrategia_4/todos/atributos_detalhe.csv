@@ -1,0 +1,368 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,641,5,1,abraca; abraça; abraçada; abraçado; abraçados; abraçam; abraçamos; abraçando; abraçar; abraçaram; abraçaria; abraçará; abraçava; abraçou,usada,1,0.014246025132712562,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,abraco,abraço,Lopes,frases_lopes,640,5,1,abraco; abraço; abraços,usada,1,0.0332401516227098,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,alegria,alegria,Chen,chen_traduzido,826,5,1,alegria; alegrias,usada,1,-0.015817116110939555,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amar,amar,Chen,chen_traduzido,5161,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amaram; amares; amará; amarão; amasse; amassem; amava; amavam; amou; amá,usada,1,0.000958069184165751,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amigo,amigo,Chen,chen_traduzido,1933,5,1,amiga; amigas; amigo; amigos,usada,1,-0.00327997049392878,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amiguinho,amigo,Chen,chen_traduzido,17,5,1,amiguinha; amiguinhas; amiguinho; amiguinhos,usada,1,-0.01671105554470518,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amiguissimo,amigo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amor,amor,Chen,chen_traduzido,16350,5,1,amor; amora; amoras; amores,usada,1,-0.009082624467771805,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amorao,amor,Chen,chen_traduzido,0,5,0,amorzão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,amorinho,amor,Chen,chen_traduzido,29,5,1,amorzinho,usada,1,0.11623186071318861,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,animacao,animação,Chen,chen_traduzido,0,5,0,animação,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,bacana,bacana,Lopes,frases_lopes,61,5,1,bacana; bacanas,usada,1,-0.0013972325859071613,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,bacanao,bacana,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,bacaninho,bacana,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,beijao,beijo,Lopes,frases_lopes,0,5,0,beijão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,beijar,beijar,Lopes,frases_lopes,983,5,1,beijada; beijado; beijados; beijando; beijar; beijaram; beijares; beijaria; beijasse; beijava; beijou,usada,1,-0.0367331722032732,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,beijinho,beijo,Lopes,frases_lopes,171,5,1,beijinho; beijinhos,usada,1,-0.0016463601163624975,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,beijo,beijo,Lopes,frases_lopes,3143,5,1,beija; beijas; beijo; beijos; beijá,usada,1,-0.015171397873742165,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,brilhao,brilho,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,brilho,brilho,Lopes,frases_lopes,541,5,1,brilha; brilho; brilhos,usada,1,0.0065122709958914254,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,carinhao,carinho,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,carinhinho,carinho,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,carinho,carinho,Chen,chen_traduzido,773,5,1,carinha; carinho; carinhos,usada,1,-0.009441355800019688,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,certao,certo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,certinho,certo,Lopes,frases_lopes,33,5,1,certinha; certinhas; certinho,usada,1,0.03182171991807321,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,certissimo,certo,Lopes,frases_lopes,0,5,0,certíssimo,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,certo,certo,Lopes,frases_lopes,1440,5,1,certa; certas; certo; certos,usada,1,-0.02285691317135894,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,ceu,céu,Chen,chen_traduzido,2144,5,1,ceu; ceú; cèu; céu; céus,usada,1,0.039741345414751376,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,contentao,contente,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,contente,contente,Lopes,frases_lopes,100,5,1,contente; contentes,usada,1,0.007919076181646216,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,desejao,desejo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,desejo,desejo,Lopes,frases_lopes,1169,5,1,desejas; desejo; desejos,usada,1,0.020101730110711577,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,diamante,diamante,Chen,chen_traduzido,99,5,1,diamante; diamantes,usada,1,0.013433801419084419,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,diploma,diploma,Chen,chen_traduzido,19,5,1,diploma,usada,1,0.012223168143425847,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,86,5,1,disposição,usada,1,-0.017166285344132566,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,5,5,1,empolgada; empolgado,usada,1,-0.08691723184717659,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,empolgadao,empolgada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,especial,especial,Lopes,frases_lopes,137,5,1,especiais; especial,usada,1,-0.03391113232730282,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,0,5,0,espetacular,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,faceirinho,faceiro,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,23,5,1,faceira; faceiras; faceiro,usada,1,-0.013365676614591468,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,familia,família,Chen,chen_traduzido,508,5,1,familia; familias; família; famílias,usada,1,-0.011649122662915758,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,725,5,1,felicidade; felicidades,usada,1,-0.015053427185077371,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,feliz,feliz,Chen,chen_traduzido,2316,5,1,feliz; felizes,usada,1,0.02207182303701092,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,felizao,feliz,Chen,chen_traduzido,0,5,0,felizona; felizão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,felizinho,feliz,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,ferias,férias,Chen,chen_traduzido,69,5,1,ferias; férias,usada,1,0.011513679759696057,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,fiel,fiel,Chen,chen_traduzido,156,5,1,fieis; fiel; fiéis,usada,1,0.03495503823911874,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,gentil,gentil,Chen,chen_traduzido,27,5,1,gentil,usada,1,-0.03477941356524694,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,honesto,honesto,Chen,chen_traduzido,26,5,1,honesta; honesto; honestos,usada,1,0.00496715486668084,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,honra,honra,Chen,chen_traduzido,68,5,1,honra; honras; honro,usada,1,0.03762616124612965,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,62,5,1,incrivel; incríveis; incrível,usada,1,0.023025438854131015,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,inocente,inocente,Lopes,frases_lopes,142,5,1,inocente; inocentes,usada,1,-0.006218727518560562,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,inocentinho,inocente,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,legal,legal,Lopes,frases_lopes,250,5,1,legais; legal,usada,1,-0.0045086682946219835,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,legalao,legal,Lopes,frases_lopes,0,5,0,legalzona,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,legalinho,legal,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,412,5,1,liberdade; liberdades,usada,1,-0.04870229898533098,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,luz,luz,Lopes,frases_lopes,1815,5,1,luz; luzes,usada,1,-0.015575969496571085,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,luzinho,luz,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,96,5,1,maravilha; maravilhas,usada,1,-0.04048717313996435,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,89,5,1,maravilhosa; maravilhosas; maravilhoso,usada,1,0.0019315923775874346,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,meigo,meigo,Lopes,frases_lopes,35,5,1,meiga; meigo; meigos,usada,1,0.04262552247820236,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,meiguinho,meigo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,milagre,milagre,Chen,chen_traduzido,121,5,1,milagre; milagres,usada,1,0.014947901395169957,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,nobre,nobre,Lopes,frases_lopes,100,5,1,nobre; nobres,usada,1,0.0366506111652998,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,paixao,paixão,Lopes,frases_lopes,1467,5,1,paixao; paixão; paixões,usada,1,-0.043664933395230934,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,paraisinho,paraíso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,186,5,1,paraiso; paraíso; paraísos,usada,1,0.08202436612439587,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,paz,paz,Chen,chen_traduzido,1843,5,1,paz; pazes,usada,1,-0.03111722601473413,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,35,5,1,perfeição,usada,1,0.005301893264172869,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,perfeitinho,perfeito,Lopes,frases_lopes,0,5,0,perfeitinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,577,5,1,perfeita; perfeitas; perfeito; perfeitos,usada,1,0.0018530786082271503,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,prazer,prazer,Chen,chen_traduzido,890,5,1,prazer; prazeres,usada,1,0.001518803968292022,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,presentao,presente,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,presente,presente,Chen,chen_traduzido,479,5,1,presente; presentes,usada,1,0.03320350933781666,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,presentinho,presente,Chen,chen_traduzido,5,5,1,presentinho,usada,1,-0.01936877473564852,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,respeito,respeito,Lopes,frases_lopes,336,5,1,respeito,usada,1,0.05223367098755566,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,risinho,riso,Chen,chen_traduzido,0,5,0,risinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,riso,riso,Chen,chen_traduzido,120,5,1,risa; riso; risos,usada,1,0.016187262999392375,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,saude,saúde,Chen,chen_traduzido,119,5,1,saude; saúde,usada,1,-0.041826070302904146,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,38,5,1,sensacionais; sensacional,usada,1,-0.013718609235405646,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,18,5,1,simpatia; simpatias; simpátias,usada,1,0.015108707753618994,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,1080,5,1,sonha; sonhada; sonhadas; sonhado; sonham; sonhamos; sonhando; sonhar; sonharam; sonhava; sonhavam; sonhou; sonhá,usada,1,0.0036822697378067273,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sonhinho,sonho,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sonho,sonho,Lopes,frases_lopes,1937,5,1,sonhas; sonho; sonhos,usada,1,0.012807139277591653,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,1086,5,1,sorria; sorrindo; sorrir; sorrisse; sorriu,usada,1,-0.012945668867037935,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sorrisao,sorriso,Lopes,frases_lopes,0,5,0,sorrisão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sorrisinho,sorriso,Lopes,frases_lopes,0,5,0,sorrisinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,1309,5,1,sorriso; sorrisos,usada,1,-0.0018146808981144291,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sorte,sorte,Chen,chen_traduzido,724,5,1,sorte; sortes,usada,1,-0.014236979408179959,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,sortinho,sorte,Chen,chen_traduzido,0,5,0,sortinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,ternura,ternura,Lopes,frases_lopes,54,5,1,ternura,usada,1,-0.03546189673453991,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Agradável,uniao,união,Lopes,frases_lopes,100,5,1,união,usada,1,-0.058442488803034535,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,63,5,1,abusada; abusado; abusam; abusando; abusar; abusaram; abusava; abusei; abusou,usada,1,-0.0038577090176538376,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,34,5,1,acidente; acidentes,usada,1,0.030643758018020988,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,116,5,1,agonia; agonias; agonio; agônia,usada,1,-0.03814669589838278,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,9,5,1,agressão,usada,1,-0.044314739582400745,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,0,5,0,assassinato; assassinatos,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,38,5,1,assassina; assassinas; assassino; assassinos,usada,1,0.049504098947998156,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,29,5,1,babaca; babacas,usada,1,0.044201131529345405,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,babaquinho,babaca,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,28,5,1,bagaceira; bagaceiro,usada,1,-0.047786617926422414,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,40,5,1,bagunça; bagunço,usada,1,-0.07687857358881091,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bandidao,bandido,Lopes,frases_lopes,20,5,1,bandidona; bandidão,usada,1,0.012749447180616977,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bandidinho,bandido,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,336,5,1,bandida; bandidas; bandido; bandidos,usada,1,0.007667068166467596,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,0,5,0,bastardo; bastardos,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,209,5,1,bomba; bombas; bombo,usada,1,-0.010759853867307292,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,bombinho,bomba,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,46,5,1,cafajeste; cafajestes,usada,1,0.07299095814188833,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,14,5,1,cancer; câncer,usada,1,0.04606612124074706,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,145,5,1,castigas; castigo; castigos,usada,1,0.03726681260843295,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chatao,chato,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chatinho,chato,Lopes,frases_lopes,0,5,0,chatinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chatissimo,chato,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chato,chato,Lopes,frases_lopes,104,5,1,chata; chato; chatos; chatô,usada,1,-0.009165180481217842,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chifrudao,chifrudo,Lopes,frases_lopes,0,5,0,chifrudão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chifrudinho,chifrudo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,13,5,1,chifruda; chifrudo,usada,1,-0.03398713684239561,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,42,5,1,ciumenta; ciumentas; ciumento; ciúmento,usada,1,0.042689789609345226,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,6,5,1,colisão,usada,1,-0.06984760623457109,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,cornao,corno,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,corno,corno,Lopes,frases_lopes,23,5,1,corna; corno,usada,1,0.04172330502930426,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,crime,crime,Lopes,frases_lopes,224,5,1,crime; crimes,usada,1,0.010102776814694419,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,18,5,1,desastre,usada,1,0.05961022993075809,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,0,5,0,divorcio; divórcio; divórcios,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,doenca,doença,Chen,chen_traduzido,59,5,1,doença; doenças,usada,1,-0.044406997390993,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,droga,droga,Lopes,frases_lopes,122,5,1,droga; drogas; drogo,usada,1,-0.05020590705889111,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,droguinho,droga,Lopes,frases_lopes,13,5,1,droguinha,usada,1,0.029276284975885955,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,erradissimo,errado,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,errado,errado,Lopes,frases_lopes,769,5,1,errada; erradas; errado; errados,usada,1,-0.005014763460615624,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,67,5,1,fatais; fatal,usada,1,0.008177852213020705,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,0,5,0,fedor,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,0,5,0,frustrada; frustrado; frustrados,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,6,5,1,fuleiro,usada,1,0.037658999905950376,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,furia,fúria,Lopes,frases_lopes,46,5,1,furia; fúria,usada,1,0.010294204706753242,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,532,5,1,guerra; guerras,usada,1,-0.0056708857389069466,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,guerrinho,guerra,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,27,5,1,horríveis; horrível,usada,1,-0.02720302654300371,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,181,5,1,ladrão; ladrões,usada,1,0.03239838185566475,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,ladrinho,ladrão,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,lutao,luto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,lutinho,luto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,luto,luto,Chen,chen_traduzido,444,5,1,luta; lutas; luto,usada,1,-0.02100305502737187,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mal,mal,Chen,chen_traduzido,18758,5,1,mais; mal,usada,1,-0.005595098014017613,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malandrao,malandro,Lopes,frases_lopes,5,5,1,malandrona; malandrão,usada,1,0.06078332476218019,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malandrinho,malandro,Lopes,frases_lopes,7,5,1,malandrinha; malandrinho,usada,1,-0.08486263152468322,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,248,5,1,malandra; malandro; malandros,usada,1,0.004206982569515655,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malao,mal,Chen,chen_traduzido,0,5,0,malzão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malinho,mal,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malissimo,mal,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,100,5,1,maloqueira; maloqueiro; maloqueiros,usada,1,0.0007403699642997627,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,38,5,1,malvada; malvadas; malvado,usada,1,-0.05894834745051626,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malvadao,malvada,Lopes,frases_lopes,0,5,0,malvadona,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,malvadinho,malvada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,8,5,1,mandona,usada,1,-0.041824636669553585,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,9,5,1,manhosa; manhoso,usada,1,0.03383295894182528,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,manhosinho,manhosa,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,matar,matar,Chen,chen_traduzido,1206,5,1,mata; matada; matado; matadô; matam; matando; matar; mataram; mataria; matará; matasse; matava; matei; matem; matou; matá,usada,1,0.016962704593211635,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mau,mau,Chen,chen_traduzido,198,5,1,mau; maus,usada,1,0.06123293107165443,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mauinho,mau,Chen,chen_traduzido,0,5,0,mauzinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,452,5,1,mentira; mentiras; mentirá,usada,1,-0.06531825535041234,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mentirao,mentira,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mentirinho,mentira,Lopes,frases_lopes,0,5,0,mentirinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,1561,5,1,morre; morrendo; morrer; morrera; morreram; morreres; morreria; morrerá; morrerão; morresse; morressem; morreu; morria; morrido; morrê,usada,1,0.011965359078428705,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mortao,morte,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,morte,morte,Chen,chen_traduzido,417,5,1,morte; mortes,usada,1,-0.045177877497410285,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,mortinho,morte,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,9,5,1,nojenta; nojento,usada,1,0.06180589085489628,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,odio,ódio,Chen,chen_traduzido,269,5,1,odio; ódio; ódios,usada,1,0.028153719377018133,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,0,5,0,péssima; péssimo,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,19,5,1,piriguete; piriguetes,usada,1,-0.07840112717041889,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,48,5,1,pobreza,usada,1,-0.047268339900446384,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,pobrezinho,pobreza,Chen,chen_traduzido,0,5,0,pobrezinha; pobrezinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,podrao,podre,Chen,chen_traduzido,0,5,0,podrão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,podre,podre,Chen,chen_traduzido,40,5,1,podre; podres,usada,1,0.03117341440467957,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,0,5,0,poluir,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,108,5,1,prisao; prisão; prisões,usada,1,-0.08127318423481052,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,problema,problema,Lopes,frases_lopes,790,5,1,problema; problemas,usada,1,0.026309730752886035,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,problemao,problema,Lopes,frases_lopes,0,5,0,problemão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,probleminho,problema,Lopes,frases_lopes,5,5,1,probleminha,usada,1,-0.03776049993245308,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,puta,puta,Lopes,frases_lopes,367,5,1,puta; putas; puto; putos,usada,1,0.005337765025037779,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,putao,puta,Lopes,frases_lopes,8,5,1,putão,usada,1,-0.01589363274217853,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,putinho,puta,Lopes,frases_lopes,0,5,0,putinhas,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,racista,racista,Lopes,frases_lopes,17,5,1,racista; racistas,usada,1,0.0918674393794529,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,525,5,1,ruim; ruins,usada,1,0.016257009472937893,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,safadao,safado,Lopes,frases_lopes,50,5,1,safadona; safadão,usada,1,-0.0030713787258606975,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,safadinho,safado,Lopes,frases_lopes,32,5,1,safadinha; safadinhas; safadinho,usada,1,-0.022623110323959417,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,safado,safado,Lopes,frases_lopes,215,5,1,safada; safadas; safado; safados,usada,1,-0.00989629863936883,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,1821,5,1,sofre; sofrem; sofrendo; sofrer; sofrera; sofreram; sofreres; sofreria; sofrerá; sofreu; sofria; sofrida; sofrido; sofridos; sofrê,usada,1,-0.016763852242892906,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,181,5,1,sofrimento; sofrimentos,usada,1,0.05314216028781326,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,1086,5,1,solidao; solidão; solidões,usada,1,-0.03231383322944471,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,24,5,1,sujeira,usada,1,-0.04185569945240829,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,40,5,1,terrivel; terríveis; terrível,usada,1,0.009148446517391731,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,tormentao,tormento,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,61,5,1,tormenta; tormentas; tormento; tormentos,usada,1,0.06047355575527396,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,26,5,1,traficante; traficantes,usada,1,0.02654291703033569,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,21,5,1,tragedia; tragédia; tragédias; trágedia,usada,1,-0.10526209041830974,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,497,5,1,tristeza; tristezas,usada,1,-0.04742116319293878,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,tristezao,tristeza,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,vagabundao,vagabundo,Lopes,frases_lopes,0,5,0,vagabundão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,vagabundissimo,vagabundo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,372,5,1,vagabunda; vagabundas; vagabundo; vagabundos,usada,1,-0.009079945918430133,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,269,5,1,veneno; venenos,usada,1,0.020114757891384956,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,0,5,0,vomito; vômito,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,24,5,1,vulgar; vulgares,usada,1,0.03462190889934315,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,atletico,atlético,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,atraente,atraente,Chen,chen_traduzido,11,5,1,atraente,usada,1,0.04059423804147584,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,barriga,barriga,Lopes,frases_lopes,113,5,1,barriga,usada,1,-0.008596014512907077,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,barriguinho,barriga,Lopes,frases_lopes,12,5,1,barriguinha,usada,1,-0.014297404958154972,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,boca,boca,Lopes,frases_lopes,2003,5,1,boca; bocas; bocó; boça; bôca,usada,1,-0.05682978634806103,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bombadao,bombado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bombadinho,bombado,Chen,chen_traduzido,0,5,0,bombadinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bombado,bombado,Chen,chen_traduzido,7,5,1,bombada; bombado; bombados,usada,1,0.004746736262227172,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bonitao,bonito,Chen,chen_traduzido,13,5,1,bonitona; bonitão,usada,1,0.05143326422467726,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bonitinho,bonito,Chen,chen_traduzido,25,5,1,bonitinha; bonitinho,usada,1,0.11299616955808733,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bonito,bonito,Chen,chen_traduzido,716,5,1,bonita; bonitas; bonito; bonitos,usada,1,-0.01664866446221071,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,boquinho,boca,Lopes,frases_lopes,39,5,1,boquinha,usada,1,-0.015312247757662753,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,branco,branco,Lopes,frases_lopes,436,5,1,branca; brancas; branco; brancos,usada,1,-0.004228379707511023,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,branquinho,branco,Lopes,frases_lopes,0,5,0,branquinha; branquinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,278,5,1,bumbum,usada,1,0.06737093119789753,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bumbuminho,bumbum,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bundao,bundão,Lopes,frases_lopes,34,5,1,bundona; bundão,usada,1,0.08210222681496371,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bundinho,bundão,Lopes,frases_lopes,33,5,1,bundinha,usada,1,-0.04442235209460973,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,0,5,0,bunduda; bundudo,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cabelao,cabelo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cabelinho,cabelo,Lopes,frases_lopes,12,5,1,cabelinho,usada,1,0.05317349140488651,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,581,5,1,cabelo; cabelos,usada,1,0.05986656924338959,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cabeludinho,cabeludo,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,0,5,0,cabeludo,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,careca,careca,Chen,chen_traduzido,7,5,1,careca; careço,usada,1,0.023642369767762628,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,carequinho,careca,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cheia,cheia,Chen,chen_traduzido,916,5,1,cheia; cheias; cheio; cheios,usada,1,0.0005986950361728752,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,cheiao,cheia,Chen,chen_traduzido,0,5,0,cheião,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,coradinho,corado,Chen,chen_traduzido,0,5,0,coradinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,corado,corado,Chen,chen_traduzido,0,5,0,corada,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,corpao,corpo,Lopes,frases_lopes,0,5,0,corpão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,corpinho,corpo,Lopes,frases_lopes,43,5,1,corpinho,usada,1,0.02976032243927577,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,corpo,corpo,Lopes,frases_lopes,1831,5,1,corpo; corpos,usada,1,0.00909501652341256,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,7,5,1,estilosa; estiloso,usada,1,-0.06300223019517101,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,feiao,feio,Chen,chen_traduzido,0,5,0,feiona,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,feio,feio,Chen,chen_traduzido,267,5,1,feia; feias; feio; feios,usada,1,0.011368716031094492,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,formosa,formosa,Lopes,frases_lopes,12,5,1,formosa; formosas; formoso,usada,1,-0.07068634405116024,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,formosinho,formosa,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,franzininho,franzino,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,franzino,franzino,Chen,chen_traduzido,0,5,0,franzino,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gordao,gordo,Chen,chen_traduzido,0,5,0,gordão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gordinho,gordo,Chen,chen_traduzido,50,5,1,gordinha; gordinho,usada,1,-0.002911642001087754,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gordo,gordo,Chen,chen_traduzido,40,5,1,gorda; gordas; gordo; gordos,usada,1,0.003815860932918212,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gostosao,gostoso,Lopes,frases_lopes,13,5,1,gostosona; gostosão,usada,1,-0.01598518464151763,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gostosinho,gostoso,Lopes,frases_lopes,50,5,1,gostosinha; gostosinho,usada,1,0.026824631284506094,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gostosissimo,gostoso,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,712,5,1,gostosa; gostosas; gostoso,usada,1,-0.028224266906129197,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,lindao,lindo,Chen,chen_traduzido,0,5,0,lindona; lindão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,lindinho,lindo,Chen,chen_traduzido,5,5,1,lindinha; lindinho,usada,1,-0.08624508852595603,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,lindissimo,lindo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,lindo,lindo,Chen,chen_traduzido,1598,5,1,linda; lindas; lindo; lindos,usada,1,-0.023645458361241517,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,loirao,loiro,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,loirinho,loiro,Lopes,frases_lopes,21,5,1,loirinha; loirinhas,usada,1,-0.0011831678278944983,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,loiro,loiro,Lopes,frases_lopes,68,5,1,loira; loiras; loiro,usada,1,-0.008597901630068683,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,magra,magra,Chen,chen_traduzido,23,5,1,magra; magras; magro; magros,usada,1,0.052087680478796,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,magrao,magra,Chen,chen_traduzido,0,5,0,magrão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,magrinho,magra,Chen,chen_traduzido,5,5,1,magrinha; magrinho; magrinhos,usada,1,0.01931673234621925,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,morena,morena,Lopes,frases_lopes,350,5,1,morena; morenas; moreno; morenos,usada,1,-0.02356345955936747,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,morenao,morena,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,moreninho,morena,Lopes,frases_lopes,26,5,1,moreninha,usada,1,-0.06483006686036069,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,negrao,negro,Lopes,frases_lopes,10,5,1,negrão,usada,1,0.003908768924380305,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,negrinho,negro,Lopes,frases_lopes,0,5,0,negrinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,negro,negro,Lopes,frases_lopes,414,5,1,negra; negras; negro; negros,usada,1,0.02961224977156757,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,nua,nua,Lopes,frases_lopes,227,5,1,nu; nua; nuas; nus; nú; núa; nús,usada,1,0.00022462742765872595,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,nuinho,nua,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,olhao,olho,Lopes,frases_lopes,0,5,0,olhão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,olhinho,olho,Lopes,frases_lopes,7,5,1,olhinho; olhinhos,usada,1,0.00911658891295214,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,olho,olho,Lopes,frases_lopes,2573,5,1,olhas; olho; olhos,usada,1,0.012687245101744946,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,pelada,pelada,Lopes,frases_lopes,56,5,1,pelada; pelado; pelados,usada,1,-0.11055555472994591,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,peladao,pelada,Lopes,frases_lopes,0,5,0,peladão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,peladinho,pelada,Lopes,frases_lopes,0,5,0,peladinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,pele,pele,Lopes,frases_lopes,582,5,1,pele; peles; pelé,usada,1,0.0013487736324489467,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,pelinho,pele,Lopes,frases_lopes,0,5,0,pelinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,pretao,preto,Lopes,frases_lopes,6,5,1,pretão,usada,1,0.03512525009544962,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,pretinho,pretinho,Lopes,frases_lopes,50,5,1,pretinha; pretinhas; pretinho,usada,1,-0.018217879423272576,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,preto,preto,Lopes,frases_lopes,696,5,1,preta; pretas; preto; pretos,usada,1,0.015275774558532542,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,11,5,1,saudáveis; saudável,usada,1,0.010274112863359164,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,19,5,1,sedutor; sedutora,usada,1,0.02695173878504059,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,sensual,sensual,Chen,chen_traduzido,70,5,1,sensuais; sensual,usada,1,-0.03424902750435108,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,sexy,sexy,Lopes,frases_lopes,61,5,1,sexy,usada,1,-0.038127439425397466,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,13,5,1,turbinada; turbinadas; turbinado,usada,1,-0.06594944611601428,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,18,5,1,adapta; adaptado; adaptando; adaptar; adaptaram; adapte; adaptou,usada,1,0.004692856198747472,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,apto,apto,Chen,chen_traduzido,0,5,0,apta; apto; aptos,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,77,5,1,brilhante; brilhantes,usada,1,0.02466504847169589,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,26,5,1,curiosa; curioso; curiosos,usada,1,0.017326065054537584,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,0,5,0,engenhosa,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,espertao,esperto,Chen,chen_traduzido,0,5,0,espertão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,espertinho,esperto,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,131,5,1,esperta; espertas; esperto; espertos,usada,1,0.019977014228539765,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,genio,gênio,Chen,chen_traduzido,52,5,1,gênio; gênios,usada,1,0.032728387399039195,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,0,5,0,habilidoso,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,801,5,1,imagina; imaginada; imaginado; imaginam; imaginando; imaginar; imaginasse; imaginava; imaginei; imagino; imaginou,usada,1,-0.0010110555988265338,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,46,5,1,inteligente; inteligentes,usada,1,-0.01853089862674447,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,6,5,1,intuitiva; intuitivas; intuitivo,usada,1,0.05036033912794322,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,295,5,1,inventa; inventada; inventadas; inventado; inventados; inventam; inventamos; inventando; inventar; inventaram; inventaria; inventasse; inventava; inventei; invento; inventou,usada,1,-0.009762786848844672,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,logico,lógico,Chen,chen_traduzido,41,5,1,logica; logico; lógica; lógicas; lógico; lógicos,usada,1,-0.05388335702967847,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,5,5,1,precoce,usada,1,-0.040369613002827764,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,90,5,1,refletem; refletia; refletida; refletidos; refletindo; refletir; refletirá; refletiu,usada,1,0.010198392131939113,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,47,5,1,sabias; sabiás; sábias; sábio; sábios,usada,1,0.03250569815226369,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,60,5,1,sagaz; sagazes; sagáz,usada,1,-0.04654332638177601,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,5,5,1,sensata; sensato,usada,1,0.03377900432397711,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,afirmar,afirmar,Chen,chen_traduzido,25,5,1,afirma; afirmam; afirmando; afirmar; afirmaria; afirme,usada,1,-0.012024004952473681,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,altao,alto,Chen,chen_traduzido,0,5,0,altão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,altinho,alto,Chen,chen_traduzido,0,5,0,altinha,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,altissimo,alto,Chen,chen_traduzido,0,5,0,altíssimo,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,alto,alto,Chen,chen_traduzido,905,5,1,alta; altas; alto; altos,usada,1,-0.005108162042295108,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,campeao,campeão,Lopes,frases_lopes,61,5,1,campeao; campeão; campeões,usada,1,0.09679973646184485,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,comandar,comandar,Chen,chen_traduzido,65,5,1,comanda; comandados; comandam; comandando; comandar; comandava,usada,1,-0.037388214701692596,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,confianca,confiança,Lopes,frases_lopes,58,5,1,confiança,usada,1,-0.01665047052037931,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,confiante,confiante,Chen,chen_traduzido,17,5,1,confiante,usada,1,0.0023761722336503033,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,coragem,coragem,Lopes,frases_lopes,380,5,1,coragem; coragens,usada,1,-0.03551968549511195,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,destemidao,destemido,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,destemido,destemido,Lopes,frases_lopes,10,5,1,destemida; destemido; destemidos,usada,1,0.04547300626253513,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,dominar,dominar,Chen,chen_traduzido,316,5,1,domina; dominada; dominadas; dominado; dominados; dominam; dominando; dominar; dominaram; dominasse; dominava; dominavam; domine; dominei; dominem; dominou,usada,1,-0.011842049446319211,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,fortao,forte,Chen,chen_traduzido,0,5,0,fortão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,forte,forte,Chen,chen_traduzido,1007,5,1,forte; fortes,usada,1,0.023282342909275923,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,fortinho,forte,Chen,chen_traduzido,0,5,0,fortinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,gritao,grito,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,gritinho,grito,Chen,chen_traduzido,0,5,0,gritinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,grito,grito,Chen,chen_traduzido,267,5,1,grito; gritos,usada,1,0.024537634415621627,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,239,5,1,guerreira; guerreiras; guerreiro; guerreiros,usada,1,0.03421917373114471,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,heroi,herói,Lopes,frases_lopes,141,5,1,heroi; herói; heróis; hérois,usada,1,0.05425510830101812,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,heroiinho,herói,Lopes,frases_lopes,0,5,0,heroizinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,invencivel,invencível,Lopes,frases_lopes,8,5,1,invencíveis; invencível,usada,1,-0.03486156218132255,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,lider,líder,Chen,chen_traduzido,39,5,1,lideres; líder; líderes,usada,1,0.024623817221660883,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,lideranca,liderança,Chen,chen_traduzido,0,5,0,liderança,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,ousadia,ousadia,Lopes,frases_lopes,46,5,1,ousadia,usada,1,-0.007724416783885614,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,ousado,ousado,Chen,chen_traduzido,10,5,1,ousada; ousado,usada,1,0.01865572885017211,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,potencia,potência,Chen,chen_traduzido,7,5,1,potencia; potência,usada,1,-0.019326534126917094,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,resistente,resistente,Lopes,frases_lopes,0,5,0,resistente; resistentes,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,valentao,valente,Lopes,frases_lopes,0,5,0,valentona; valentão,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,valente,valente,Lopes,frases_lopes,26,5,1,valente; valentes,usada,1,0.05670631512600034,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,vencedor,vencedor,Chen,chen_traduzido,62,5,1,vencedor; vencedores,usada,1,0.022205531182596928,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,vencer,vencer,Chen,chen_traduzido,456,5,1,vence; vencem; vencendo; vencer; venceram; vencerá; vencerão; venceu; vencia; vencida; vencido; vencê; vença,usada,1,-0.00310844787806123,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Força,vitoria,vitória,Chen,chen_traduzido,182,5,1,vitoria; vitória; vitórias,usada,1,-0.04614362651488376,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,carentao,carente,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,carente,carente,Lopes,frases_lopes,166,5,1,carente; carentes,usada,1,0.0009696465593268463,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,48,5,1,cede; ceder; cederia; cedeu; cedido; cedê,usada,1,-0.03344880187330189,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,delicadinho,delicado,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,28,5,1,delicada; delicadas; delicado; delicados,usada,1,-0.004822378509001329,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,48,5,1,fracasso; fracassos,usada,1,0.06487933737014517,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,229,5,1,fraca; fracas; fraco; fracos,usada,1,0.02458813188011956,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,72,5,1,fragil; frágil,usada,1,-0.041912441891612126,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,46,5,1,fraqueza; fraquezas,usada,1,-0.04450249398185534,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,fraquinho,fraco,Chen,chen_traduzido,0,5,0,fraquinha; fraquinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,42,5,1,fudida; fudidas; fudido; fudidos,usada,1,0.005763779622236918,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,16,5,1,indefesa; indefesas; indefeso,usada,1,0.026337187561503272,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,medinho,medo,Chen,chen_traduzido,0,5,0,medinho,ausente_ou_abaixo_minimo,0,,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,medo,medo,Chen,chen_traduzido,1910,5,1,meda; medo; medos; mêdo,usada,1,0.02368191505734417,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,13,5,1,perdedor; perdedores,usada,1,0.08619033666285153,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,perder,perder,Chen,chen_traduzido,3255,5,1,perde; perdem; perdemos; perdendo; perder; perdera; perderam; perderem; perderia; perderá; perdesse; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdê,usada,1,-0.009884214679238897,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,26,5,1,recua; recuar,usada,1,0.027944664696367808,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,1154,5,1,segue; seguem; segui; seguia; seguiam; seguidas; seguido; seguidos; seguimos; seguindo; seguir; seguiram; seguirem; seguirá; seguirão; seguisse; seguiu,usada,1,-0.016869737835840955,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,51,5,1,timidez,usada,1,-0.07854043739515851,2010_em_diante,sem_substituicao
+2010_em_diante__sem_substituicao,glove,4,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,6,5,1,vulneráveis; vulnerável,usada,1,0.013939209190094198,2010_em_diante,sem_substituicao

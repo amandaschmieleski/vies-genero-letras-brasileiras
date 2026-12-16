@@ -1,0 +1,9 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,genero,alvo,frequencia_vocab,elegivel_scweat,min_frequencia_alvos,motivo,usado_contraste_generos_balanceado,corpus_base,substituicao_alvos
+1990_1999__com_substituicao,glove,2,todos,Feminino,ela_similares,7994,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Feminino,familia_fem,1559,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Feminino,nome_fem,2914,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Feminino,outros_fem,291,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Masculino,ele_similares,8056,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Masculino,familia_masc,1760,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Masculino,nome_masc,2760,1,5,usado,1,1990_1999,com_substituicao
+1990_1999__com_substituicao,glove,2,todos,Masculino,outros_masc,250,1,5,usado,1,1990_1999,com_substituicao

@@ -1,0 +1,203 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[brazil]{babel}
+\usepackage{fontspec}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{amsmath}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+\setlist{itemsep=2pt}
+\renewcommand{\arraystretch}{1.15}
+
+\title{Análise temporal do viés de gênero nas letras:\\ PMI e SC-WEAT por período de lançamento}
+\author{Amanda Schmieleski Cossa Manfredini\\PPGC/UFRGS}
+\date{Dezembro de 2026}
+
+\begin{document}
+\maketitle
+
+\section{Objetivo}
+
+Verificar se alguma época concentra mais viés de gênero do que as outras. Para isso, o
+corpus completo (111.910 letras) é dividido em períodos pelo ano de lançamento de cada
+música, e o PMI e o SC-WEAT são calculados em cada período. O código, os
+parâmetros, as listas de alvos e atributos e as estratégias E1–E4 são exatamente os mesmos
+da análise por gênero musical. A única diferença é o recorte: no lugar dos seis corpora
+(completo, forró, funk, MPB, pagode e sertanejo), entram os cinco períodos da
+Seção~\ref{sec:periodos}.
+
+\section{Obtenção do ano de lançamento}
+
+O corpus não traz o ano das músicas. Ele foi obtido automaticamente em duas bases
+abertas, consultadas pelo nome do artista e pelo título da música:
+
+\begin{itemize}
+  \item \textbf{MusicBrainz}: enciclopédia musical colaborativa. Para cada artista, foram
+  listadas as gravações e a data do primeiro lançamento de cada uma. A música do corpus
+  recebe o ano quando o título normalizado (minúsculas, sem acentos e sem pontuação)
+  coincide com o de uma gravação do artista.
+  \item \textbf{Deezer}: serviço de \textit{streaming}. Para cada música, busca-se
+  ``artista título''; aceita-se o resultado quando título e artista coincidem, e usa-se
+  o menor ano entre até três álbuns que contêm a faixa.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\caption{Cobertura do ano de lançamento nas 111.910 músicas.}
+\begin{tabular}{lrr}
+\toprule
+Fonte do ano & Músicas & \% \\
+\midrule
+Só MusicBrainz & 30.080 & 26,9 \\
+MusicBrainz e Deezer & 19.167 & 17,1 \\
+Só Deezer & 26.522 & 23,7 \\
+Sem ano & 36.141 & 32,3 \\
+\midrule
+\textbf{Com ano do MusicBrainz} & \textbf{49.247} & \textbf{44,0} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Por que o ano do Deezer foi descartado}
+
+O Deezer informa o ano do \emph{álbum} em que a faixa está, que muitas vezes é uma
+reedição, uma coletânea ou um disco ao vivo. Nas 19.167 músicas que têm ano nas duas
+fontes:
+
+\begin{itemize}
+  \item só 48,3\% têm o mesmo ano e 64,1\% a mesma década;
+  \item o ano do Deezer é posterior ao do MusicBrainz em 44,3\% dos casos e mais de dez
+  anos posterior em 23,9\%, com diferença de até 72 anos;
+  \item o Deezer dá ano anterior ao do MusicBrainz em apenas 7,4\% dos casos.
+\end{itemize}
+
+Com o Deezer, mais de um terço das músicas iria para outra década, quase sempre para uma
+mais recente, o que distorceria justamente a comparação entre épocas. Por isso a análise
+temporal usa só o ano do MusicBrainz. Os anos do Deezer ficam registrados nos arquivos de
+saída, mas não entram na análise.
+
+\subsection{Por que só 49.247 músicas têm ano}
+
+Dos 3.448 artistas do corpus, 1.999 foram encontrados no MusicBrainz (nome ou alias
+coincidente após normalização). As gravações desses artistas foram listadas, em páginas de
+cem, respeitando o limite de uma requisição por segundo. Eles somam 93.493 músicas (84\% do
+corpus), das quais 49.247 (53\%) coincidiram pelo título normalizado com uma gravação do
+artista. Os demais títulos não coincidiram porque a música não está cadastrada no
+MusicBrainz ou porque o título difere, por exemplo com subtítulo ou grafia diferente. Os
+1.449 artistas não encontrados somam 18.417 músicas.
+
+\section{Períodos}\label{sec:periodos}
+
+As décadas de 1930 (2 músicas), 1940 (31) e 1950 (393) são pequenas demais para treinar
+\textit{embeddings}, assim como a de 2020 (1.841). Por isso, as décadas até 1979 formam um
+único período, e as músicas a partir de 2020 foram unidas às de 2010. As demais décadas
+ficam separadas. Todos os períodos têm mais de 5.000 músicas.
+
+\begin{table}[h]
+\centering
+\caption{Períodos analisados.}
+\begin{tabular}{lrrr}
+\toprule
+Período & Anos & Músicas & Artistas \\
+\midrule
+Até 1979 & 1931--1979 & 6.666 & 223 \\
+1980--1989 & 1980--1989 & 5.178 & 230 \\
+1990--1999 & 1990--1999 & 9.114 & 457 \\
+2000--2009 & 2000--2009 & 15.208 & 789 \\
+2010 em diante & 2010--2026 & 13.081 & 821 \\
+\midrule
+Total & & 49.247 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Músicas de cada década em cada corpus}
+
+O corpus completo contém músicas de gêneros que não formam corpus próprio (por exemplo,
+rock, axé e gospel), e uma música pode pertencer a mais de um gênero. Por isso, a soma dos
+cinco gêneros (25.556) não coincide com o total (49.247).
+
+\begin{table}[h]
+\centering
+\caption{Músicas com ano do MusicBrainz por década e corpus.}
+\begin{tabular}{lrrrrrr}
+\toprule
+Década & Completo & Forró & Funk & MPB & Pagode & Sertanejo \\
+\midrule
+1930 & 2 & 0 & 0 & 0 & 0 & 0 \\
+1940 & 31 & 22 & 0 & 0 & 0 & 0 \\
+1950 & 393 & 65 & 0 & 12 & 0 & 0 \\
+1960 & 1.934 & 321 & 0 & 234 & 0 & 25 \\
+1970 & 4.306 & 477 & 39 & 1.235 & 62 & 207 \\
+1980 & 5.178 & 516 & 25 & 1.762 & 242 & 389 \\
+1990 & 9.114 & 583 & 92 & 2.014 & 812 & 1.328 \\
+2000 & 15.208 & 1.317 & 248 & 2.532 & 1.206 & 2.191 \\
+2010 & 11.240 & 645 & 350 & 1.744 & 897 & 2.852 \\
+2020 & 1.841 & 125 & 94 & 374 & 168 & 351 \\
+\midrule
+Total com ano & 49.247 & 4.071 & 848 & 9.907 & 3.387 & 7.343 \\
+Total do corpus & 111.910 & 11.103 & 5.620 & 16.153 & 7.415 & 24.123 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Cruzando período e gênero, quase todas as células ficam com menos de 2.500 músicas (o funk
+tem só 848 datadas), pouco para treinar \textit{embeddings}. A análise temporal é feita
+só sobre o corpus completo.
+
+\section{Método}
+
+Cada período é um corpus, no lugar de cada gênero musical. Tudo o mais é igual à análise
+principal:
+
+\begin{itemize}
+  \item \textbf{Alvos e atributos}: os mesmos 1.560 alvos (754 femininos e 806 masculinos)
+  e 233 atributos (122 de Chen e 111 de Lopes); corpus com e sem substituição de alvos.
+  \item \textbf{Estratégias}: E1 (todas as formas), E2 (lematização de tudo), E3
+  (lematização seletiva) e E4 (famílias de palavras).
+  \item \textbf{PMI}: janela de $\pm 2$ palavras, suavização $\varepsilon = 0{,}5$,
+  contextos mínimos de 1, 5, 10, 15, 20 e 25, e
+  $\Delta\mathrm{PMI} = \mathrm{PMI}(F) - \mathrm{PMI}(M)$.
+  \item \textbf{SC-WEAT}: Word2Vec, FastText e GloVe com 100 dimensões, janela 10,
+  \textit{min\_count} 5, 1.000 permutações e semente 42. Um modelo é treinado por período.
+\end{itemize}
+
+\section{Limitações}
+
+\begin{itemize}
+  \item \textbf{Amostra}: só entram músicas de artistas encontrados no MusicBrainz e cujo
+  título coincide com uma gravação cadastrada; artistas mais conhecidos, com discografia
+  mais completa no MusicBrainz, ficam mais representados.
+  \item \textbf{Ano}: o MusicBrainz dá a data do primeiro lançamento \emph{cadastrado} da
+  gravação. Regravações tardias podem ter ano posterior ao da composição original. Por
+  exemplo, 87 músicas aparecem com ano entre 2025 e 2026.
+  \item \textbf{Tamanho dos corpora}: cada período tem de 5.178 a 15.208 músicas, contra
+  111.910 do corpus completo. Com menos texto, mais alvos e atributos ficam abaixo da
+  frequência mínima, e os \textit{embeddings} são menos estáveis. Diferenças pequenas
+  entre períodos devem ser lidas com cautela.
+  \item \textbf{Gênero musical}: a composição de gêneros muda entre os períodos; por
+  exemplo, até 1979 há mais MPB e forró, e depois de 2000 mais sertanejo e pagode. Uma
+  diferença entre períodos pode refletir essa mudança, e não só a época.
+\end{itemize}
+
+\section{Resultados}
+
+\input{resultados_periodos.tex}
+
+\section{Arquivos}
+
+\begin{itemize}
+  \item \texttt{PMI\_SCWEAT\_decadas.py}: cria os corpora de cada período e executa
+  \texttt{PMI\_SCWEAT\_E1\_E4.py} sobre eles, sem alterar o código original.
+  \item \texttt{metadados\_musicbrainz/anos\_musicas\_final.csv}: ano de cada música
+  (MusicBrainz, Deezer e fonte).
+  \item \texttt{metadados\_musicbrainz/concordancia\_deezer\_musicbrainz.csv}: comparação
+  entre as duas fontes.
+  \item \texttt{musicas\_por\_periodo.csv} e \texttt{resumo\_periodos.csv}: música, ano e
+  período de cada letra datada.
+\end{itemize}
+
+\end{document}

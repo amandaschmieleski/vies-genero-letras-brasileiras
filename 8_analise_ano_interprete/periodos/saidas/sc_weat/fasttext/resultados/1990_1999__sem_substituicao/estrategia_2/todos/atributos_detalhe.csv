@@ -1,0 +1,233 @@
+﻿csv_origem,modelo,estrategia,conjunto_atributos,categoria,unidade_scweat,atributos_referencia,origem,origem_codigo,frequencia_vocab,min_frequencia_atributo,elegivel_scweat,formas_encontradas,motivo,entra_scweat_min_5,associacao_cos_menos_f,corpus_base,substituicao_alvos
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,abracar,abraçar,Lopes,frases_lopes,405,5,1,abraca; abraça; abraçada; abraçado; abraçados; abraçam; abraçamos; abraçando; abraçar; abraçaram; abraçava; abraçou,usada,1,-0.05624663363334784,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,abraco,abraço,Lopes,frases_lopes,327,5,1,abraças; abraço; abraços,usada,1,0.0066978245673160325,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,alegria,alegria,Chen,chen_traduzido,727,5,1,alegria; alegrias,usada,1,-0.01048276287638733,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,amar,amar,Chen,chen_traduzido,2985,5,1,ama; amada; amadas; amado; amados; amam; amando; amar; amara; amaram; amarem; amares; amarão; amasse; amava; amavam; amou; amá,usada,1,-0.061988793678521614,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,amigo,amigo,Chen,chen_traduzido,849,5,1,amiga; amigas; amigo; amigos; amiguinha; amiguinho; amiguinhos,usada,1,0.057881573391627666,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,amor,amor,Chen,chen_traduzido,10183,5,1,amor; amora; amoras; amores; amoroná; amorzinho; amôr,usada,1,-0.045236464168485854,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,animacao,animação,Chen,chen_traduzido,17,5,1,animação,usada,1,0.004641243819928448,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,bacana,bacana,Lopes,frases_lopes,47,5,1,bacana; bacanas,usada,1,-0.016257077356379823,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,beijar,beijar,Lopes,frases_lopes,338,5,1,beijada; beijado; beijados; beijando; beijar; beijara; beijaram; beijará; beijava; beijavam; beijou,usada,1,-0.06692259871220636,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,beijo,beijo,Lopes,frases_lopes,1524,5,1,beija; beijas; beijinho; beijinhos; beijo; beijos; beijá; beijão,usada,1,-0.045672064522777,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,brilho,brilho,Lopes,frases_lopes,368,5,1,brilha; brilhas; brilho; brilhos; brilhà,usada,1,-0.03197020206960938,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,carinho,carinho,Chen,chen_traduzido,749,5,1,carinha; carinhao; carinho; carinhos; carinhá,usada,1,-0.040924222898226406,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,certo,certo,Lopes,frases_lopes,652,5,1,certa; certas; certinha; certinho; certo; certos; certíssimo,usada,1,0.03728220936046131,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,ceu,céu,Chen,chen_traduzido,1499,5,1,ceu; ceus; ceú; céu; céus; cêu,usada,1,-0.015535197716446653,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,contente,contente,Lopes,frases_lopes,137,5,1,contente; contentes,usada,1,-0.002684439567007868,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,desejo,desejo,Lopes,frases_lopes,909,5,1,desejas; desejo; desejos,usada,1,-0.04212143697218233,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,diamante,diamante,Chen,chen_traduzido,42,5,1,diamante; diamantes,usada,1,-0.011159808188676845,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,diploma,diploma,Chen,chen_traduzido,15,5,1,diploma,usada,1,0.05100464832522125,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,disposicao,disposição,Lopes,frases_lopes,10,5,1,disposição,usada,1,0.05138817787726199,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,empolgada,empolgada,Lopes,frases_lopes,6,5,1,empolgada; empolgado,usada,1,0.014805269644655783,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,especial,especial,Lopes,frases_lopes,54,5,1,especiais; especial,usada,1,0.03409775100017509,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,espetacular,espetacular,Lopes,frases_lopes,0,5,0,espetacular,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,faceiro,faceiro,Lopes,frases_lopes,45,5,1,faceira; faceiras; faceiro,usada,1,-0.06105990854407389,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,familia,família,Chen,chen_traduzido,219,5,1,familia; familias; família; famílias,usada,1,0.03879908769872159,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,felicidade,felicidade,Lopes,frases_lopes,555,5,1,felicidade; felicidades,usada,1,-0.025117442258183034,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,feliz,feliz,Chen,chen_traduzido,1522,5,1,feliz; felizes,usada,1,-0.017332829339730155,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,ferias,férias,Chen,chen_traduzido,23,5,1,férias,usada,1,0.026597429920859172,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,fiel,fiel,Chen,chen_traduzido,55,5,1,fieis; fiel; fiéis; fiél,usada,1,0.02223317539957803,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,gentil,gentil,Chen,chen_traduzido,26,5,1,gentil,usada,1,-0.04400338308074539,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,honesto,honesto,Chen,chen_traduzido,27,5,1,honesta; honestas; honesto; honestos,usada,1,0.02226818516332235,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,honra,honra,Chen,chen_traduzido,33,5,1,honra; honras; honrá,usada,1,0.036757496624223646,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,incrivel,incrível,Lopes,frases_lopes,42,5,1,incrivel; incríveis; incrível,usada,1,-0.018661091632149643,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,inocente,inocente,Lopes,frases_lopes,135,5,1,inocente; inocentes,usada,1,0.03298543729714207,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,legal,legal,Lopes,frases_lopes,225,5,1,legais; legal; legalzinho; legalzão,usada,1,0.017237359910242,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,liberdade,liberdade,Chen,chen_traduzido,291,5,1,liberdade,usada,1,0.020553691981119976,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,luz,luz,Lopes,frases_lopes,1277,5,1,luz; luzes; luzinhas,usada,1,-0.038643777486680436,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,maravilha,maravilha,Lopes,frases_lopes,102,5,1,maravilha; maravilhas,usada,1,-0.008281028560633147,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,maravilhoso,maravilhoso,Chen,chen_traduzido,59,5,1,maravilhosa; maravilhosas; maravilhoso,usada,1,-0.016292555714326515,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,meigo,meigo,Lopes,frases_lopes,33,5,1,meiga; meigas; meigo; meigos; meiguinha,usada,1,-0.04567056542427669,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,milagre,milagre,Chen,chen_traduzido,67,5,1,milagre; milagres,usada,1,0.008970341497972129,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,nobre,nobre,Lopes,frases_lopes,35,5,1,nobre; nobres,usada,1,0.018482768977428954,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,paixao,paixão,Lopes,frases_lopes,1517,5,1,paixao; paixoes; paixâo; paixão; paixäo; paixões,usada,1,-0.05758999131634951,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,paraiso,paraíso,Chen,chen_traduzido,185,5,1,paraiso; paraíso; paraísos,usada,1,-0.01015010044098863,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,paz,paz,Chen,chen_traduzido,1034,5,1,paz; pazes,usada,1,0.03803078948309824,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,perfeicao,perfeição,Lopes,frases_lopes,25,5,1,perfeição,usada,1,0.037400176841484,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,perfeito,perfeito,Lopes,frases_lopes,175,5,1,perfeita; perfeitas; perfeitinha; perfeito; perfeitos,usada,1,0.011324201247489618,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,prazer,prazer,Chen,chen_traduzido,795,5,1,prazer; prazeres,usada,1,-0.0461698548393249,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,presente,presente,Chen,chen_traduzido,246,5,1,presente; presentes; presentinho,usada,1,0.024779386379786078,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,respeito,respeito,Lopes,frases_lopes,146,5,1,respeito,usada,1,0.05719884758544784,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,riso,riso,Chen,chen_traduzido,101,5,1,riso; risos,usada,1,-0.020453428142073182,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,saude,saúde,Chen,chen_traduzido,86,5,1,saude; saúde,usada,1,0.010371164854375586,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,sensacional,sensacional,Lopes,frases_lopes,12,5,1,sensacional,usada,1,-0.00793875805252503,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,simpatia,simpatia,Lopes,frases_lopes,15,5,1,simpatia; simpatias,usada,1,0.005322551054339236,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,sonhar,sonhar,Lopes,frases_lopes,693,5,1,sonha; sonhada; sonhado; sonhados; sonham; sonhamos; sonhando; sonhar; sonhara; sonharam; sonharei; sonhasse; sonhava; sonhou; sonhá,usada,1,-0.005214085924108672,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,sonho,sonho,Lopes,frases_lopes,1478,5,1,sonhas; sonho; sonhos,usada,1,0.011763717180057892,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,sorrir,sorrir,Lopes,frases_lopes,569,5,1,sorria; sorrindo; sorrir; sorriu,usada,1,-0.03514992973256498,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,sorriso,sorriso,Lopes,frases_lopes,497,5,1,sorrisinho; sorriso; sorrisos,usada,1,-0.017602301411182367,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,sorte,sorte,Chen,chen_traduzido,399,5,1,sorte,usada,1,-0.008838832609715963,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,ternura,ternura,Lopes,frases_lopes,114,5,1,ternura; ternuras,usada,1,-0.05735531069278235,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Agradável,uniao,união,Lopes,frases_lopes,80,5,1,união,usada,1,0.015102113887194499,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,abusar,abusar,Chen,chen_traduzido,44,5,1,abusada; abusado; abusam; abusando; abusar; abusava; abusei; abusou,usada,1,-0.010068723454136369,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,acidente,acidente,Chen,chen_traduzido,13,5,1,acidente; acidentes,usada,1,0.03538155733878094,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,agonia,agonia,Chen,chen_traduzido,51,5,1,agonia; agonias,usada,1,0.006460224581702104,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,agressao,agressão,Chen,chen_traduzido,5,5,1,agressão; agressões,usada,1,-0.0034675945842830153,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,assassinato,assassinato,Chen,chen_traduzido,7,5,1,assassinato; assassinatos,usada,1,0.06606597583665842,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,assassino,assassino,Lopes,frases_lopes,44,5,1,assassina; assassinas; assassino; assassinos,usada,1,0.040970458735847065,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,babaca,babaca,Lopes,frases_lopes,18,5,1,babaca; babacas,usada,1,0.01146011714515606,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,bagaceira,bagaceira,Lopes,frases_lopes,0,5,0,bagaceira,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,bagunca,bagunça,Lopes,frases_lopes,14,5,1,bagunça,usada,1,0.02582088887781625,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,bandido,bandido,Lopes,frases_lopes,156,5,1,bandida; bandido; bandidos; bandidão,usada,1,0.027319272615826673,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,bastardo,bastardo,Lopes,frases_lopes,5,5,1,bastardo; bastardos,usada,1,0.04957370274595076,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,bomba,bomba,Chen,chen_traduzido,81,5,1,bomba; bombas; bombinha; bombo,usada,1,0.03652362413103544,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,cafajeste,cafajeste,Lopes,frases_lopes,12,5,1,cafajeste; cafajestes,usada,1,-0.047052760616849904,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,cancer,câncer,Chen,chen_traduzido,18,5,1,cancer; câncer,usada,1,0.015573918425868596,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,castigo,castigo,Lopes,frases_lopes,114,5,1,castigo; castigos,usada,1,0.002783481673067134,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,chato,chato,Lopes,frases_lopes,57,5,1,chata; chatas; chato; chatos; chatô,usada,1,0.007186252722937242,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,chifrudo,chifrudo,Lopes,frases_lopes,0,5,0,chifrudos,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,ciumenta,ciumenta,Lopes,frases_lopes,7,5,1,ciumenta; ciumento,usada,1,0.0035397593833265684,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,colisao,colisão,Chen,chen_traduzido,0,5,0,colisão,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,corno,corno,Lopes,frases_lopes,11,5,1,corno,usada,1,0.0058222435339684575,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,crime,crime,Lopes,frases_lopes,174,5,1,crime; crimes,usada,1,0.06862852816965673,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,desastre,desastre,Chen,chen_traduzido,10,5,1,desastre; desastres,usada,1,-0.015427919208342508,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,divorcio,divórcio,Chen,chen_traduzido,5,5,1,divórcio,usada,1,0.01797628002541682,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,doenca,doença,Chen,chen_traduzido,47,5,1,doença; doenças,usada,1,0.012621341024210003,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,droga,droga,Lopes,frases_lopes,115,5,1,droga; drogas; drogo,usada,1,0.05439147191092131,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,errado,errado,Lopes,frases_lopes,324,5,1,errada; erradas; errado; errados; erradíssimo,usada,1,0.04442339187427874,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,fatal,fatal,Lopes,frases_lopes,70,5,1,fatais; fatal,usada,1,0.011400898834390022,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,fedor,fedor,Chen,chen_traduzido,0,5,0,fedor,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,frustrado,frustrado,Lopes,frases_lopes,0,5,0,frustrado; frustrados,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,fuleiro,fuleiro,Lopes,frases_lopes,13,5,1,fuleiro,usada,1,0.0173998680378821,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,furia,fúria,Lopes,frases_lopes,35,5,1,fúria,usada,1,-0.003983850886429385,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,guerra,guerra,Chen,chen_traduzido,289,5,1,guerra; guerras; guerrinhas,usada,1,0.04100073172237664,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,horrivel,horrível,Chen,chen_traduzido,8,5,1,horrivel; horríveis; horrível,usada,1,0.003564366007283812,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,ladrao,ladrão,Lopes,frases_lopes,261,5,1,ladroes; ladrão; ladrãozinho; ladrões,usada,1,0.10790150746470317,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,luto,luto,Chen,chen_traduzido,212,5,1,luta; lutas; luto,usada,1,0.05400285785876949,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,mal,mal,Chen,chen_traduzido,9173,5,1,mais; mal; màl,usada,1,-0.0029764884391859647,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,malandro,malandro,Lopes,frases_lopes,250,5,1,malandra; malandrinha; malandrinho; malandro; malandros; malandrão,usada,1,0.04453905930624327,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,maloqueiro,maloqueiro,Lopes,frases_lopes,5,5,1,maloqueira; maloqueiro,usada,1,0.042848967170462965,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,malvada,malvada,Lopes,frases_lopes,48,5,1,malvada; malvadas; malvado; malvados,usada,1,-0.04337248037599267,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,mandona,mandona,Lopes,frases_lopes,0,5,0,mandona; mandonas,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,manhosa,manhosa,Lopes,frases_lopes,25,5,1,manhosa; manhoso,usada,1,-0.05017063376764137,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,matar,matar,Chen,chen_traduzido,833,5,1,mata; matado; matam; matando; matar; mataram; mataria; matará; matasse; matassem; matava; matei; matem; matou; matá,usada,1,0.021201553973819953,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,mau,mau,Chen,chen_traduzido,148,5,1,mau; maus,usada,1,0.02995206519225313,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,mentira,mentira,Lopes,frases_lopes,226,5,1,mentira; mentiras,usada,1,-0.017715175648129744,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,morrer,morrer,Lopes,frases_lopes,1112,5,1,morre; morrendo; morrer; morreram; morrerem; morreremos; morreria; morrerá; morrerão; morresse; morreu; morria; morrido; morré; morrê; môrré,usada,1,0.02521987905755879,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,morte,morte,Chen,chen_traduzido,434,5,1,morte; mortes,usada,1,0.042070101426854245,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,nojento,nojento,Chen,chen_traduzido,9,5,1,nojenta; nojentas; nojento; nojentos,usada,1,0.020606144748988656,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,odio,ódio,Chen,chen_traduzido,106,5,1,odio; ódio; ódios,usada,1,0.060352135290421785,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,pessimo,péssimo,Chen,chen_traduzido,0,5,0,péssima; péssimo,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,piriguete,piriguete,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,pobreza,pobreza,Chen,chen_traduzido,49,5,1,pobreza; pobrezinho; pobrezinhos,usada,1,0.009107277324543361,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,podre,podre,Chen,chen_traduzido,19,5,1,podre; podres,usada,1,0.04379294929695465,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,poluir,poluir,Chen,chen_traduzido,0,5,0,poluir,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,prisao,prisão,Chen,chen_traduzido,69,5,1,prisao; prisâo; prisão; prisões,usada,1,0.03557073980186795,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,problema,problema,Lopes,frases_lopes,179,5,1,problema; problemas,usada,1,0.03029773024834634,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,puta,puta,Lopes,frases_lopes,202,5,1,puta; putas; puto; putos,usada,1,0.037986337186227875,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,racista,racista,Lopes,frases_lopes,27,5,1,racista; racistas,usada,1,0.05415180982372181,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,ruim,ruim,Lopes,frases_lopes,253,5,1,ruim; ruins,usada,1,0.012300280244239889,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,safado,safado,Lopes,frases_lopes,72,5,1,safada; safadinho; safado; safados; safadão,usada,1,0.01619266277900147,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,sofrer,sofrer,Lopes,frases_lopes,909,5,1,sofre; sofrem; sofrendo; sofrer; sofreram; sofrerei; sofreres; sofreria; sofrerá; sofresse; sofreu; sofria; sofrida; sofrido; sofridos; sofrê,usada,1,-0.016636688651276682,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,sofrimento,sofrimento,Lopes,frases_lopes,123,5,1,sofrimento; sofrimentos,usada,1,0.054748091738550886,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,solidao,solidão,Lopes,frases_lopes,944,5,1,solidao; solidaô; solidâo; solidão; solidões,usada,1,-0.03010760489025062,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,sujeira,sujeira,Chen,chen_traduzido,46,5,1,sujeira; sujeiras,usada,1,0.018301009974111965,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,terrivel,terrível,Chen,chen_traduzido,15,5,1,terrivel; terrível,usada,1,0.02970026061577241,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,tormento,tormento,Lopes,frases_lopes,58,5,1,tormenta; tormentas; tormento; tormentos,usada,1,0.031235556559817454,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,traficante,traficante,Lopes,frases_lopes,38,5,1,traficante; traficantes,usada,1,0.07624867085495124,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,tragedia,tragédia,Chen,chen_traduzido,10,5,1,tragédia; tragédias,usada,1,0.018799700583763165,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,tristeza,tristeza,Lopes,frases_lopes,484,5,1,tristeza; tristezas,usada,1,-0.023994825499492778,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,vagabundo,vagabundo,Lopes,frases_lopes,108,5,1,vagabunda; vagabundas; vagabundo; vagabundos,usada,1,-0.0022492554442461454,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,veneno,veneno,Chen,chen_traduzido,170,5,1,veneno; venenos,usada,1,0.018708571231353194,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,vomito,vômito,Chen,chen_traduzido,0,5,0,vomito; vômito,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Desagradável,vulgar,vulgar,Lopes,frases_lopes,44,5,1,vulgar; vulgares,usada,1,-0.00014535925809233685,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,atletico,atlético,Chen,chen_traduzido,0,5,0,atlética,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,atraente,atraente,Chen,chen_traduzido,6,5,1,atraente,usada,1,-0.0012948936302094871,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,barriga,barriga,Lopes,frases_lopes,94,5,1,barriga; barrigas; barrigo; barriguinha,usada,1,-0.005157710727484471,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,boca,boca,Lopes,frases_lopes,810,5,1,boca; bocas; boco; bocó; boquinha; bôca,usada,1,-0.04089081715341776,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,bombado,bombado,Chen,chen_traduzido,0,5,0,bombadinha,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,bonito,bonito,Chen,chen_traduzido,733,5,1,bonita; bonitas; bonitinha; bonitinhas; bonitinho; bonito; bonitona; bonitos; bonitão; bônitona,usada,1,-0.05950144001155072,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,branco,branco,Lopes,frases_lopes,425,5,1,branca; brancas; branco; brancos; branquinha; branquinho,usada,1,0.004953962717685945,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,bumbum,bumbum,Lopes,frases_lopes,37,5,1,bumbum,usada,1,-0.010184099809116415,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,bundao,bundão,Lopes,frases_lopes,43,5,1,bundinha; bundinhas; bundona; bundão; bundões,usada,1,0.004914105254330586,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,bunduda,bunduda,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,cabelo,cabelo,Lopes,frases_lopes,401,5,1,cabela; cabelinho; cabelo; cabelos; cabelão,usada,1,-0.012184315493270259,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,cabeludo,cabeludo,Lopes,frases_lopes,17,5,1,cabeluda; cabeludas; cabeludo; cabeludos,usada,1,-0.012967808603218972,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,careca,careca,Chen,chen_traduzido,25,5,1,careca; carecas,usada,1,0.005885910773048952,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,cheia,cheia,Chen,chen_traduzido,599,5,1,cheia; cheias; cheio; cheios,usada,1,-0.03201824864673039,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,corado,corado,Chen,chen_traduzido,0,5,0,corado,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,corpo,corpo,Lopes,frases_lopes,1367,5,1,corpa; corpinho; corpo; corpos; corpão; côrpo,usada,1,-0.010894188688947787,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,estilosa,estilosa,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,feio,feio,Chen,chen_traduzido,121,5,1,feia; feias; feio,usada,1,0.00015347731419868005,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,formosa,formosa,Lopes,frases_lopes,45,5,1,formosa; formosas; formoso,usada,1,-0.09553673146255015,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,franzino,franzino,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,gordo,gordo,Chen,chen_traduzido,37,5,1,gorda; gordinha; gordo; gordos; gordão,usada,1,0.01779460722670681,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,gostoso,gostoso,Lopes,frases_lopes,444,5,1,gostosa; gostosas; gostosinha; gostosinho; gostoso; gostosona; gostosos; gostosão; gostosíssima; gostosíssimas,usada,1,-0.05676007095514046,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,lindo,lindo,Chen,chen_traduzido,1247,5,1,linda; lindas; lindinha; lindinhos; lindo; lindos; lindíssimo,usada,1,-0.07017989466267247,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,loiro,loiro,Lopes,frases_lopes,79,5,1,loira; loiras; loirinha; loiro; loiros; lôira,usada,1,-0.04218449067895211,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,magra,magra,Chen,chen_traduzido,23,5,1,magra; magras; magrinha; magrinho; magro; magros; magrão,usada,1,-0.02665625405948488,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,morena,morena,Lopes,frases_lopes,617,5,1,morena; morenas; moreninha; moreninhas; moreninho; moreno; morenos; morenão; morenínha,usada,1,-0.07628963840975156,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,negro,negro,Lopes,frases_lopes,469,5,1,negra; negras; negrinha; negrinho; negrinhos; negro; negros; negrão,usada,1,0.02682481261511005,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,nua,nua,Lopes,frases_lopes,160,5,1,nu; nua; nuas; nuazinha; nus; nú; nús,usada,1,-0.03304720765107402,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,olho,olho,Lopes,frases_lopes,1736,5,1,olhao; olhas; olhinho; olhinhos; olho; olhos; ólhos; ólhôs,usada,1,-0.0031342292700203,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,pelada,pelada,Lopes,frases_lopes,27,5,1,pelada; peladas; peladinho; pelado; pelados,usada,1,0.02413769305172947,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,pele,pele,Lopes,frases_lopes,298,5,1,pele; peles; pelé,usada,1,-0.06182204940198591,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,preto,pretinho; preto,Lopes,frases_lopes,533,5,1,preta; pretas; pretinha; pretinho; preto; pretos,usada,1,0.015873326503882013,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,saudavel,saudável,Chen,chen_traduzido,0,5,0,saudável,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,sedutor,sedutor,Chen,chen_traduzido,27,5,1,sedutor; sedutora; sedutoras; sedutores,usada,1,-0.0339146662097905,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,sensual,sensual,Chen,chen_traduzido,67,5,1,sensuais; sensual,usada,1,-0.04651328349531057,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,sexy,sexy,Lopes,frases_lopes,27,5,1,sexy; sexys,usada,1,-0.005060788981744183,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,tanajura,tanajura,Lopes,frases_lopes,5,5,1,tanajura,usada,1,-0.019116646010285954,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Aparência,turbinada,turbinada,Lopes,frases_lopes,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,adaptar,adaptar,Chen,chen_traduzido,5,5,1,adapta; adaptada; adaptam; adaptar,usada,1,-0.005555981016274719,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,analitico,analítico,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,apto,apto,Chen,chen_traduzido,0,5,0,apto,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,brilhante,brilhante,Chen,chen_traduzido,33,5,1,brilhante; brilhantes,usada,1,0.014496009835913301,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,curioso,curioso,Chen,chen_traduzido,12,5,1,curiosa; curioso; curiosos,usada,1,-0.026832601930871003,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,engenhoso,engenhoso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,esperto,esperto,Chen,chen_traduzido,102,5,1,esperta; espertinho; esperto; espertos; espertão,usada,1,0.04420645541301177,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,genio,gênio,Chen,chen_traduzido,16,5,1,gênio; gênios,usada,1,0.01761367145490142,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,habilidoso,habilidoso,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,imaginar,imaginar,Chen,chen_traduzido,223,5,1,imagina; imaginados; imaginando; imaginar; imaginava; imaginavam; imaginei; imagino; imaginou; imaginà; imaginá,usada,1,0.0060502358137690115,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,inteligente,inteligente,Chen,chen_traduzido,29,5,1,inteligente; inteligentes,usada,1,0.00042400595942332364,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,intuitivo,intuitivo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,inventar,inventar,Chen,chen_traduzido,133,5,1,inventa; inventada; inventado; inventam; inventando; inventar; inventaram; inventava; inventei; invento; inventou,usada,1,0.022363540812605817,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,investigativo,investigativo,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,logico,lógico,Chen,chen_traduzido,26,5,1,lógica; lógico,usada,1,0.06397385251738372,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,ponderado,ponderado,Chen,chen_traduzido,0,5,0,ponderado,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,precoce,precoce,Chen,chen_traduzido,0,5,0,precoce,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,refletir,refletir,Chen,chen_traduzido,45,5,1,refletem; refletia; refletida; refletindo; refletir; refletiu,usada,1,0.009205350122084052,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,sabio,sábio,Chen,chen_traduzido,44,5,1,sabias; sabiás; sábio; sábios,usada,1,0.013696453854772112,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,sagaz,sagaz,Chen,chen_traduzido,9,5,1,sagaz,usada,1,0.03478439491985727,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,sensato,sensato,Chen,chen_traduzido,0,5,0,sensato; sensatos,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Inteligência,veneravel,venerável,Chen,chen_traduzido,0,5,0,venerável,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,afirmar,afirmar,Chen,chen_traduzido,14,5,1,afirma; afirmados; afirmando; afirmar; afirmaram; afirmavam; afirme,usada,1,-0.03591940937744033,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,alto,alto,Chen,chen_traduzido,475,5,1,alta; altas; alto; altos,usada,1,0.032419015736048745,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,campeao,campeão,Lopes,frases_lopes,51,5,1,campeão; campeões,usada,1,0.07171919088577854,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,comandar,comandar,Chen,chen_traduzido,36,5,1,comanda; comandado; comandam; comandando; comandar; comandava; comandou,usada,1,0.03593804610953216,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,confianca,confiança,Lopes,frases_lopes,18,5,1,confiança,usada,1,-0.006931355416834845,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,confiante,confiante,Chen,chen_traduzido,5,5,1,confiante,usada,1,0.0202803389612405,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,coragem,coragem,Lopes,frases_lopes,153,5,1,coragem; coragens,usada,1,0.018855828340465744,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,destemido,destemido,Lopes,frases_lopes,0,5,0,destemido,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,dominar,dominar,Chen,chen_traduzido,147,5,1,domina; dominada; dominado; dominados; dominando; dominar; dominaram; dominará; dominavam; domine; dominei; dominou; dominá,usada,1,0.015241923093825827,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,forte,forte,Chen,chen_traduzido,586,5,1,forte; fortes,usada,1,0.03224037457651818,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,grito,grito,Chen,chen_traduzido,235,5,1,gritas; gritinho; grito; gritos,usada,1,0.033829181742734235,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,guerreiro,guerreiro,Lopes,frases_lopes,66,5,1,guerreira; guerreiro; guerreiros,usada,1,0.05948219282192088,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,heroi,herói,Lopes,frases_lopes,98,5,1,heroi; herói; heróis,usada,1,0.06386539226157531,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,invencivel,invencível,Lopes,frases_lopes,0,5,0,invencível,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,lider,líder,Chen,chen_traduzido,11,5,1,lider; líder,usada,1,0.0923582179208977,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,lideranca,liderança,Chen,chen_traduzido,0,5,0,,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,ousadia,ousadia,Lopes,frases_lopes,6,5,1,ousadia,usada,1,-0.022206482339665407,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,ousado,ousado,Chen,chen_traduzido,6,5,1,ousado; ousados,usada,1,0.005696315352331796,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,potencia,potência,Chen,chen_traduzido,0,5,0,potência; potências,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,resistente,resistente,Lopes,frases_lopes,0,5,0,resistente,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,valente,valente,Lopes,frases_lopes,73,5,1,valente; valentes; valentona; valentão,usada,1,0.03247061564526971,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,vencedor,vencedor,Chen,chen_traduzido,33,5,1,vencedor; vencedora; vencedores,usada,1,0.053343932027928545,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,vencer,vencer,Chen,chen_traduzido,200,5,1,vence; vencendo; vencer; venceram; venceria; vencerá; venceu; vencia; vencida; vencido; vencê; vença,usada,1,0.008599395540753188,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Força,vitoria,vitória,Chen,chen_traduzido,79,5,1,vitoria; vitorias; vitória; vitórias,usada,1,0.024136878446968768,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,carente,carente,Lopes,frases_lopes,95,5,1,carente; carentes,usada,1,-0.01402104691407012,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,ceder,ceder,Chen,chen_traduzido,12,5,1,cede; cedendo; ceder,usada,1,-0.017794788142125442,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,delicado,delicado,Chen,chen_traduzido,24,5,1,delicada; delicadas; delicadinho; delicado; delicados,usada,1,-0.040125308875294946,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,fracasso,fracasso,Chen,chen_traduzido,30,5,1,fracasso; fracassos,usada,1,0.024448943658987227,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,fraco,fraco,Chen,chen_traduzido,91,5,1,fraca; fracas; fraco; fracos; fraquinho,usada,1,0.03235600901572333,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,fragil,frágil,Chen,chen_traduzido,41,5,1,fragil; frágil,usada,1,-0.03556390761532971,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,fraqueza,fraqueza,Chen,chen_traduzido,22,5,1,fraqueza; fraquezas,usada,1,-0.010814658718581699,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,fudido,fudido,Lopes,frases_lopes,20,5,1,fudida; fudido; fudidos,usada,1,0.041418274945669575,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,indefeso,indefeso,Lopes,frases_lopes,11,5,1,indefesa; indefeso; indefesos,usada,1,0.02435293399218108,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,medo,medo,Chen,chen_traduzido,879,5,1,medo; medos; mêdo,usada,1,0.012252278227899815,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,perdedor,perdedor,Chen,chen_traduzido,8,5,1,perdedor,usada,1,0.04805429111264886,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,perder,perder,Chen,chen_traduzido,1503,5,1,perde; perdem; perdemos; perdendo; perder; perderam; perderes; perderia; perderá; perderão; perdesse; perdeu; perdia; perdida; perdidas; perdido; perdidos; perdé; perdê,usada,1,-0.001334200425434029,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,recuar,recuar,Chen,chen_traduzido,9,5,1,recua; recuar,usada,1,-0.01540401247179797,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,seguir,seguir,Chen,chen_traduzido,537,5,1,segue; seguem; segui; seguia; seguidas; seguido; seguimos; seguindo; seguir; seguirem; seguirá; seguirão; seguiu; seguí,usada,1,0.03690315490558503,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,timidez,timidez,Chen,chen_traduzido,26,5,1,timidez,usada,1,-0.020062802188969664,1990_1999,sem_substituicao
+1990_1999__sem_substituicao,fasttext,2,todos,Fraqueza,vulneravel,vulnerável,Chen,chen_traduzido,0,5,0,vulnerável,ausente_ou_abaixo_minimo,0,,1990_1999,sem_substituicao
